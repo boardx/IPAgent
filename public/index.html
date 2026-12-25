@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>IPAgent · 从技术问题到专利策略 | Patent research and filing preparation</title>
+<meta name="description" content="从研发问题生成检索式，去全球专利数据库核对文献，比较技术路线、规划实验与多国申请，核验专业人士资质。Search patent literature, compare approaches and plan a professional consultation.">
+<link rel="canonical" href="https://ipagent.boardx.workers.dev/">
+<link rel="icon" type="image/svg+xml" href="/mark.svg">
+<link rel="alternate" type="application/rss+xml" title="IPAgent" href="/daily/feed.xml">
+<link rel="stylesheet" href="/patents/home.css">
+<script type="module" src="/patents/home.js"></script>
+</head>
+<body>
+<header><div class="wrap bar">
+  <a href="/" class="brand"><img src="/mark.svg" width="32" height="32" alt="">IPAgent</a>
+  <nav><a href="/evidence/" data-en="Compare patents">对比专利</a><a href="/protect/" data-en="Plan protection">规划保护</a><a href="/experts/" data-en="Find a professional">找专业人士</a></nav>
+  <a id="language" href="/?lang=en" data-en="中文">EN</a>
+</div></header>
+<main class="wrap">
+<section class="hero">
+  <div class="intro">
+    <div class="label" data-en="Patent research for R&amp;D">专利情报与研发决策</div>
+    <h1 data-en="What are you trying to solve?">你想解决什么技术问题？</h1>
+    <p class="lead" data-en="See how others have tackled the problem. Compare their approaches and decide what to test next.">先看前人怎么做，比较不同技术路线，再决定下一步做哪个实验。</p>
+    <form id="search" autocomplete="off">
+      <label class="sr" for="problem" data-en="Public keywords or publication number">公开技术关键词或专利公开号</label>
+      <input type="search" required pattern=".*\S.*" maxlength="270" id="problem" spellcheck="false" placeholder="例如，怎样减少行李箱滚轮的噪音？" enterkeyhint="search">
+      <button class="primary" type="submit" data-en="Build search →">生成检索式 →</button>
+    </form>
+    <p class="hint" data-en="Enter public keywords or a publication ID. Check 25 selected publications locally. Review your query before opening a global database.">只填公开关键词或公开号。先在本机核对 25 篇预选文献，再确认是否去外部专利库检索。</p>
+    <div id="examples"><span data-en="Try an example">试试案例</span></div>
+  </div>
+  <aside>
+    <img src="/art/robotics.svg" width="272" height="220" alt="">
+    <div>
+      <h2 data-en="Already have an invention?">已经有了自己的创新？</h2>
+      <p data-en="Review disclosure risks, priority markets and what to ask a professional before filing.">梳理公开风险、目标市场和申请路径，带着问题去咨询。</p>
+      <a href="/protect/" class="link" data-en="Prepare a filing strategy →">准备专利策略 →</a>
+    </div>
+  </aside>
+</section>
+<section class="research-cta">
+  <div><b data-en="One project · US$199, paid once">单项目专利研究包 · 一次性 US$199</b>
+    <p data-en="Choose a five-publication topic or compare 3–8 public passages you supply. Get a cited comparison, a test plan and a checklist for your adviser.">选一个含五篇文献的课题，或自带 3–8 篇公开摘录。获取带出处的路线对比、试验方案和咨询清单。</p>
+  </div>
+  <div class="project-links">
+   <a id="paid-project" href="/project/?src=home" data-en="Get a free quote →">获取免费报价 →</a>
+   <a id="public-report" href="/project/sample/zh/" data-en="Read the full free report →">免费阅读完整样例 →</a>
+  </div>
+</section>
+<section class="industry" aria-labelledby="industry-title">
+  <h2 id="industry-title" data-en="Try a free engineering review">免费试算工程方案</h2>
+  <div>
+    <a data-industry="battery" href="/decisions/zh/battery/"><b data-en="Ultrasonic battery inspection →">电芯超声检测 →</b><span data-en="Compare inspection constraints before choosing a station.">对照产线约束，选择先评估的检测工位。</span></a>
+    <a data-industry="torque" href="/decisions/zh/torque/"><b data-en="Robot joint torque sensing →">机器人关节扭矩传感 →</b><span data-en="Compare sensing options before a joint redesign.">改动关节结构前，先核对不同传感方案的取舍。</span></a>
+  </div>
+</section>
+<noscript>请启用 JavaScript 使用本地工具。Enable JavaScript for local research tools.</noscript>
+<section id="results" hidden aria-labelledby="result-heading">
+  <div class="section-title"><h2 id="result-heading" tabindex="-1" data-en="Check coverage and search terms">核对文献范围和检索式</h2><div class="actions"><a href="#terms" class="link" data-en="Edit search terms ↓">编辑检索式 ↓</a><button id="reset" data-en="Clear">清空</button></div></div>
+  <div class="scope-wrap"><div id="source-match" hidden></div><a id="review-match" class="link" hidden></a></div>
+  <div class="searchgrid">
+    <div>
+      <label for="terms" data-en="Review and edit public search terms">先核对并编辑要发送的检索式</label>
+      <textarea spellcheck="false" id="terms" rows="3" maxlength="700" autocomplete="off"></textarea>
+      <div class="actions"><button class="primary" id="open" data-en="Open Google Patents ↗">去 Google Patents 检索 ↗</button><button id="copy" data-en="Copy">复制</button><button id="switch" data-en="Alternate terms">切换检索式</button></div>
+      <p role="status" id="status"></p>
+      <p class="hint" data-en="Editing terms here does not change the topic above. Check synonyms and missing constraints. Only the Google button sends the edited text to Google and may add it to browser history.">上方文献按原问题匹配。编辑检索式不会改变上方结果，请核对同义词并补全条件。点 Google 按钮才会把上面的文字发送给 Google，并可能留在浏览记录中。</p>
+    </div>
+    <div class="import">
+      <b data-en="Bring the results back">从检索结果回到研发决策</b>
+      <p data-en="Download a CSV from Google Patents or paste publication numbers. A search may show just one member of a patent family. Verify the claims before comparing.">在 Google Patents 下载 CSV，或复制公开号。结果可能只展示一个同族成员。回来后逐项核对权利要求，记录差异。</p>
+      <a class="link" href="/evidence/" data-en="Import results and compare →">导入结果并对比 →</a>
+    </div>
+  </div>
+  <div class="other"><span data-en="Or adapt your terms for a second source">也可按各库语法调整后交叉核对</span>
+    <a href="https://www.epo.org/en/searching-for-patents/technical/espacenet" target="_blank" rel="noreferrer">EPO Espacenet ↗</a>
+    <a href="https://www.wipo.int/en/web/patentscope" target="_blank" rel="noreferrer">WIPO PATENTSCOPE ↗</a>
+    <a href="https://support.google.com/faqs/answer/7049588?hl=en" target="_blank" rel="noreferrer" data-en="CSV &amp; family limits ↗">导出与同族限制 ↗</a>
+  </div>
+</section>
+<section id="library">
+  <div class="section-title"><div><div class="label" data-en="Worked examples · 9 publications">实战案例 · 9 篇专利文献</div><h2 data-en="One problem, three approaches">同一个问题，三种解法</h2></div><a class="link" href="/evidence/" data-en="Import your own results →">导入自己的检索结果 →</a></div>
+  <div class="tabs" id="tabs" aria-label="Cases"></div>
+  <h3 id="question"></h3>
+  <div class="reading"><a class="link" id="article" href="/cases/zh/luggage/" data-en="Read the full case →">阅读完整案例 →</a></div>
+  <div class="cards" id="cards"></div>
+  <div id="trial"></div>
+  <p class="hint" data-en="These curated examples are not live search results. Public disclosure does not grant permission to use an invention. Check national registers and current claims with a qualified professional before launch.">这些是预先核对的案例，不是实时检索结果。公开文献不等于实施许可。上市前请与专业人士核对目标地区的登记簿和有效权利要求。</p>
+</section>
+<section class="next">
+  <a href="/protect/"><b data-en="Where should you seek protection? →">哪些市场值得申请？ →</b><span data-en="Compare sales, manufacturing and disclosure plans.">从销售地、生产地和公开计划梳理优先级。</span></a>
+  <a href="/experts/"><b data-en="Who can advise you? →">找谁接手？ →</b><span data-en="Check registers and prepare a quote request.">查执业名录，准备询价和核验清单。</span></a>
+</section>
+</main>
+<footer><div class="wrap"><strong>IPAgent · BoardX</strong><a id="recover-project" href="/project/#recover" data-en="Recover patent order">找回专利研究包订单</a><a id="daily" href="/daily/zh/" data-en="Daily exercise">每日练习</a><a href="/lab/" data-en="NASA technology catalog">NASA 技术目录</a><a href="/plans/" data-en="NASA reports and pricing">NASA 报告与价格</a><a href="/research" data-en="NASA orders">NASA 历史订单</a>
+<p data-en="Free research tools. No automatic filing or legal opinions. We count aggregate actions without collecting your search text.">免费研究工具，不提供法律意见或自动递交申请。仅按操作类型汇总次数，不收集检索词。</p></div></footer>
+</body></html>

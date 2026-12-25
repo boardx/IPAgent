@@ -1,0 +1,22 @@
+{
+  "MSC-TOPS-40": {"patents":["8183870","8570047"],"pending":false,"checked":"2026-12-24"},
+  "MSC-TOPS-35": {"patents":["8896315"],"pending":false,"checked":"2026-12-24"},
+  "LAR-TOPS-378": {"patents":[],"pending":true,"checked":"2026-12-24"},
+  "MSC-TOPS-136": {"patents":[],"pending":true,"checked":"2026-12-24"},
+  "MFS-TOPS-75": {"patents":["10325724","9745481","10573464","10573465","10453621"],"pending":false,"checked":"2026-12-24"},
+  "MSC-TOPS-141": {"patents":[],"pending":true,"checked":"2026-12-24"},
+  "LAR-TOPS-395": {"patents":[],"pending":true,"checked":"2026-12-24"},
+  "MSC-TOPS-119": {"patents":[],"pending":true,"checked":"2026-12-24"},
+  "MSC-TOPS-75": {"patents":["9142829"],"pending":false,"checked":"2026-12-24"},
+  "LEW-TOPS-187": {"patents":[],"pending":true,"checked":"2026-12-24"},
+  "LEW-TOPS-167": {"patents":[],"pending":true,"checked":"2026-12-24"},
+  "LEW-TOPS-188": {"patents":[],"pending":true,"checked":"2026-12-24"},
+  "LAR-TOPS-375": {"patents":["12832972"],"pending":false,"checked":"2026-12-24"},
+  "LEW-TOPS-186": {"patents":[],"pending":true,"checked":"2026-12-24"},
+  "MSC-TOPS-77": {"patents":["11201358"],"pending":false,"checked":"2026-12-24"},
+  "LAR-TOPS-302": {"patents":["10836137","11413850"],"pending":false,"checked":"2026-12-24"},
+  "GSC-TOPS-360": {"patents":["12139279"],"pending":false,"checked":"2026-12-24"},
+  "MSC-TOPS-70": {"patents":["9739411"],"pending":false,"checked":"2026-12-24"},
+  "MSC-TOPS-81": {"patents":["10293481"],"pending":false,"checked":"2026-12-24"},
+  "MSC-TOPS-104": {"patents":["8244402","8371177","8056423","8280837","7784363","8265792","8442684","8412378"],"pending":false,"checked":"2026-12-24"}
+}

@@ -1,0 +1,17 @@
+.issue{width:min(88%,765px);margin:auto}main .issue{padding:clamp(34px,6vw,72px) 0}
+.issue h1{font-size:clamp(34px,5vw,53px);letter-spacing:-.048em;line-height:1.13;margin:17px 0}
+.issue h2{font-size:23px;line-height:1.25;letter-spacing:-.025em}
+.issue p{color:#475550;line-height:1.7;margin:12px 0;font-size:17px}
+.stamp,.refs{font:13px/1.7 var(--mono);color:#a13614}
+.issue section{display:grid;grid-template-columns:1fr 28%;align-items:center;padding:clamp(20px,4vw,36px);gap:18px 26px;background:var(--paper);border:1px solid var(--line);border-radius:18px;margin:30px 0}
+.issue section small{grid-column:1/-1;color:#58685f}.issue section p{font:14px/1.6 var(--mono)}
+.issue section img{width:100%;height:auto}.issue section strong{font-size:32px}
+.issue dl div{display:flex;justify-content:space-between;border-bottom:1px solid var(--line);font-size:15px;gap:10px;padding:6px 0}
+.issue dd{font:600 16px/1.5 var(--mono);margin:0}
+.issue details{border-left:3px solid var(--fire);padding:8px 16px;margin:24px 0}
+.issue summary{font-weight:650;cursor:pointer}
+.issue .refs{display:flex;gap:8px 18px;flex-wrap:wrap;color:var(--muted)}
+.issue .row,.issue.row{display:flex;flex-wrap:wrap;align-items:center;gap:15px 24px;font-size:15px}.issue .row{margin-top:30px}
+.issue a.dark{text-decoration:none}header .logo{color:var(--ink)}.actions{flex-wrap:wrap}
+@media(max-width:620px){.issue section{display:block}.issue section img{display:none}.issue section small{display:block;margin-top:16px}.bar{justify-content:space-between;flex-wrap:wrap;height:auto;padding:15px 0;gap:14px}.actions{gap:14px;font-size:14px}.logo{font-size:21px}.issue p{font-size:16px}}
+@media print{header,footer,.issue .row{display:none}main .issue{padding:0;width:100%}.issue section{margin:12px 0;padding:16px}.issue h1{font-size:26px}.issue p{font-size:13px}.issue details>p{display:block}}
