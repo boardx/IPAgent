@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Robot joint torque sensor design review · IPAgent</title>
+<meta name="description" content="Even matching readings can drift together. Use bench records or assembly costs to decide what to test before funding another prototype.">
+<link rel="canonical" href="https://ipagent.boardx.workers.dev/decisions/torque/">
+<link rel="alternate" hreflang="en" href="https://ipagent.boardx.workers.dev/decisions/torque/">
+<link rel="alternate" hreflang="zh-CN" href="https://ipagent.boardx.workers.dev/decisions/zh/torque/">
+<link rel="icon" href="/mark.svg">
+<link rel="stylesheet" href="/decisions/style.css">
+<script type="module" src="/decisions/calc.js"></script>
+</head>
+<body>
+<header><div class="wrap">
+<a class="brand" href="/?lang=en"><img src="/mark.svg" width="31" height="31" alt="">IPAgent</a>
+<nav><a href="/project/?lang=en&amp;src=decision&amp;topic=torque">Research pack</a>
+<a id="language" lang="zh-CN" href="/decisions/zh/torque/">中文</a></nav></div></header>
+<main class="wrap">
+<div class="hero">
+ <div><span class="tag">Robot joint torque sensing</span>
+ <h1>Can you trust a robot joint’s torque reading?</h1><p>Even matching readings can drift together. Use bench records or assembly costs to decide what to test before funding another prototype.</p></div>
+ <figure><img alt="Strain gauges on four spokes provide multiple bridge readings." src="/decisions/torque.svg" width="420" height="240">
+ <figcaption>Concept sketch · US10352793B2 · Strain gauges on four spokes provide multiple bridge readings.</figcaption></figure>
+</div>
+<fieldset>
+ <legend>What is holding up your decision?</legend>
+ <input type="radio" name="constraint" id="c0" value="US10352793B2" aria-controls="r0" checked>
+<label for="c0"><span>01</span>Both readings drift</label>
+<input type="radio" name="constraint" id="c1" value="EP4043164A1" aria-controls="r1">
+<label for="c1"><span>02</span>Only one cable fits</label>
+<input type="radio" name="constraint" id="c2" value="US11892364B2" aria-controls="r2">
+<label for="c2"><span>03</span>Gauge bonding costs too much</label>
+ <article class="result" id="r0" aria-labelledby="title0">
+<div class="split">
+ <div class="source">
+  <h2 id="title0">Do matching channels prove accuracy?</h2>
+  <p>Comparing bridges can reveal disagreement. A shared offset can leave that difference unchanged. Compare the average reading with an independent reference at the same instant.</p>
+  <div class="citation">
+   <strong>Patent evidence</strong>
+   <a href="https://patents.google.com/patent/US10352793B2/en" rel="noopener noreferrer" target="_blank">US10352793B2 ↗</a>
+   <p>Claim 1, four spokes, adjacent gauges per half-bridge and voltage comparison</p>
+   <p>Gauges on opposite faces of four radial spokes feed half-bridges that pair adjacent spokes. Comparing outputs from at least two bridges provides a check for torque measurement errors.</p>
+  </div>
+ </div>
+ <div class="math" data-floor="none" data-unit=" N·m">
+  <div class="top"><strong>Illustrative calculation</strong><button type="button" hidden>Reset</button></div>
+  <p class="fine">Illustrative values only. No patent or lab measurements. Edits stay on this page.</p>
+  <div class="fields"><label>Mean reading (N·m)<input type="number" id="x00" required disabled min="-100000" max="100000" step="0.01" value="12.4" autocomplete="off" aria-describedby="limits0"></label><label>Reference (N·m)<input type="number" id="x01" required disabled min="-100000" max="100000" step="0.01" value="12" autocomplete="off" aria-describedby="limits0"></label></div>
+  <small id="limits0">-100000–100000 · up to 2 decimals</small>
+  <div class="delta"><span>Signed error vs reference</span><output for="x00 x01">0.4 N·m</output></div>
+  <small>First value minus second. A negative result reverses the direction.</small>
+ </div>
+</div>
+<p class="step"><b>Before the next review</b>Record both the channel difference and reference error. If readings agree but reference error exceeds budget, investigate shared drift. Without a reference, report repeatability only.</p>
+<div class="offer">
+ <div><span class="tag">One project · US$199 · one time</span>
+ <h3>Compare five approaches side by side</h3>
+ <p>Get a ranked bilingual comparison of five preselected publications from distinct families, with claim references, a test plan and questions for an adviser. Access for 30 days after payment.</p></div>
+ <div><a class="choose" href="/project/?lang=en&amp;src=decision&amp;topic=torque&amp;priority=reliability&amp;secondary=performance&amp;stage=review&amp;market=US">Review scope &amp; get a free quote →</a>
+ <p>Editable starting point · Reliability / Performance / Technical review / US</p></div>
+</div>
+</article>
+<article class="result" id="r1" aria-labelledby="title1">
+<div class="split">
+ <div class="source">
+  <h2 id="title1">Is simpler wiring worth tighter timing?</h2>
+  <p>Two encoders can share a cable. When estimating torque from angle differences, time skew between the channels can look like actual shaft twist.</p>
+  <div class="citation">
+   <strong>Patent evidence</strong>
+   <a href="https://patents.google.com/patent/EP4043164A1/en" rel="noopener noreferrer" target="_blank">EP4043164A1 ↗</a>
+   <p>Claims 1–2, encoders 5 and 21, coupling 15 and single-cable interface 9</p>
+   <p>Encoders read the motor drive output and joint output on either side of a torque coupling. One cable carries position data. Claim 2 includes the option of calculating torque between the shafts from those data.</p>
+  </div>
+ </div>
+ <div class="math" data-floor="none" data-unit=" N·m">
+  <div class="top"><strong>Illustrative calculation</strong><button type="button" hidden>Reset</button></div>
+  <p class="fine">Illustrative values only. No patent or lab measurements. Edits stay on this page.</p>
+  <div class="fields"><label>Offset peak (N·m)<input type="number" id="x10" required disabled min="0" max="100000" step="0.01" value="0.64" autocomplete="off" aria-describedby="limits1"></label><label>Aligned peak (N·m)<input type="number" id="x11" required disabled min="0" max="100000" step="0.01" value="0.21" autocomplete="off" aria-describedby="limits1"></label></div>
+  <small id="limits1">0–100000 · up to 2 decimals</small>
+  <div class="delta"><span>Increase in peak error</span><output for="x10 x11">0.43 N·m</output></div>
+  <small>First value minus second. A negative result reverses the direction.</small>
+ </div>
+</div>
+<p class="step"><b>Before the next review</b>Replay a reversal with synchronized logs and again with a one-frame offset. Compare peak absolute errors. Price synchronization hardware if the shifted trace exceeds the error budget.</p>
+<div class="offer">
+ <div><span class="tag">One project · US$199 · one time</span>
+ <h3>Compare five approaches side by side</h3>
+ <p>Get a ranked bilingual comparison of five preselected publications from distinct families, with claim references, a test plan and questions for an adviser. Access for 30 days after payment.</p></div>
+ <div><a class="choose" href="/project/?lang=en&amp;src=decision&amp;topic=torque&amp;priority=retrofit&amp;secondary=cost&amp;stage=prototype&amp;market=US">Review scope &amp; get a free quote →</a>
+ <p>Editable starting point · Retrofit compatibility / Cost / Prototyping / US</p></div>
+</div>
+</article>
+<article class="result" id="r2" aria-labelledby="title2">
+<div class="split">
+ <div class="source">
+  <h2 id="title2">Does using fewer gauges cut unit cost?</h2>
+  <p>A slotted beam may reduce bonding work while demanding more machining or calibration. Compare costs per accepted joint under the same error limit.</p>
+  <div class="citation">
+   <strong>Patent evidence</strong>
+   <a href="https://patents.google.com/patent/US11892364B2/en" rel="noopener noreferrer" target="_blank">US11892364B2 ↗</a>
+   <p>Claims 1 and 17, radial slot, instrumentation beam and joint actuator</p>
+   <p>Cutouts and radial slots in a circular plate define a sensing beam with the plate’s thickness. A strain gauge on the beam converts resistance changes into a voltage through its circuit. Claim 17 identifies the joint actuator and arm segment mounting arrangement.</p>
+  </div>
+ </div>
+ <div class="math" data-floor="none" data-unit=" USD">
+  <div class="top"><strong>Illustrative calculation</strong><button type="button" hidden>Reset</button></div>
+  <p class="fine">Illustrative values only. No patent or lab measurements. Edits stay on this page.</p>
+  <div class="fields"><label>Bonding saved (US$)<input type="number" id="x20" required disabled min="0" max="1000000" step="0.01" value="8.5" autocomplete="off" aria-describedby="limits2"></label><label>Extra cost (US$)<input type="number" id="x21" required disabled min="0" max="1000000" step="0.01" value="6.25" autocomplete="off" aria-describedby="limits2"></label></div>
+  <small id="limits2">0–1000000 · up to 2 decimals</small>
+  <div class="delta"><span>Net savings per accepted joint</span><output for="x20 x21">2.25 USD</output></div>
+  <small>First value minus second. A negative result reverses the direction.</small>
+ </div>
+</div>
+<p class="step"><b>Before the next review</b>Add the extra machining, calibration and rework costs. Keep the current design if they consume the bonding savings.</p>
+<div class="offer">
+ <div><span class="tag">One project · US$199 · one time</span>
+ <h3>Compare five approaches side by side</h3>
+ <p>Get a ranked bilingual comparison of five preselected publications from distinct families, with claim references, a test plan and questions for an adviser. Access for 30 days after payment.</p></div>
+ <div><a class="choose" href="/project/?lang=en&amp;src=decision&amp;topic=torque&amp;priority=cost&amp;secondary=performance&amp;stage=production&amp;market=US">Review scope &amp; get a free quote →</a>
+ <p>Editable starting point · Cost / Performance / Production / US</p></div>
+</div>
+</article>
+</fieldset>
+<p class="fine note">IPAgent proposes the trade-offs and checks. Publication does not grant permission to use an invention. No live global search or legal advice.</p>
+</main>
+<footer><div class="wrap"><strong>BoardX · IPAgent</strong>
+<a href="/evidence/?lang=en">Free comparison tool</a>
+<a href="/decisions/battery/">Ultrasonic battery cell inspection →</a></div></footer>
+</body>
+</html>

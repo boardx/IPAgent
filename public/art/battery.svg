@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="272" height="220" viewBox="0 0 272 220" fill="none" stroke="#293733" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(33)"><path d="M0 0V6" stroke-width="1" opacity=".65"/></pattern>
+    <g id="post">
+      <path fill="#bfc5bf" d="M-8 0v-7h16v7c0 5.2-16 5.2-16 0Z"/>
+      <ellipse cy="-7" rx="8" ry="3.7" fill="#f9f9f4"/>
+      <ellipse cy="-7" rx="3" ry="1.35" fill="#293733" stroke="none"/>
+    </g>
+    <g id="cell">
+      <path d="M0 0 105-49l20 10v88L20 98 0 88Z" fill="#fafaf6"/>
+      <path d="M0 0 20 10v88L0 88Z" fill="#c9cec9"/>
+      <path d="M0 0 20 10v88L0 88Z" fill="url(#hatch)"/>
+      <path d="M20 10 125-39M0 6l20 10 105-49M0 82l20 10 105-49" stroke-width="1.3"/>
+      <path d="M4 11v67l12 6M16 17v60" stroke-width=".9"/>
+      <path d="m44-11 27-13 7 4-27 13Z" fill="#d1d5cf" stroke-width="1.15"/>
+      <use xlink:href="#post" x="27" y="-3"/>
+      <use xlink:href="#post" x="97" y="-36"/>
+    </g>
+  </defs>
+  <g stroke-width="1.2" opacity=".53" stroke-dasharray="8 6 1 6">
+    <path d="M9 149 154 81M112 210l150-70M13 53l156 78M110 6l153 77"/>
+  </g>
+  <g transform="translate(28 65)">
+    <use xlink:href="#cell"/>
+    <use xlink:href="#cell" x="21" y="10.5"/>
+    <use xlink:href="#cell" x="42" y="21"/>
+    <use xlink:href="#cell" x="63" y="31.5"/>
+    <use xlink:href="#cell" x="84" y="42"/>
+    <path d="m111 65 90-42v62l-90 42Z" fill="#e7eae4" stroke-width="1.3"/>
+    <path d="m116 68 80-37v51l-80 37Z" fill="#fbfaf5" stroke-width="1.1"/>
+    <g stroke-width="1.25">
+      <path d="m124 72 36-17m-36 23 23-11m-23 17 29-14m19 16 17-8m-17 3 17-8m-17 2 17-8"/>
+    </g>
+    <path d="M21-6Q17-14 29-14L53-2Q57 5 46 6Z" fill="#ef5829"/>
+    <path d="M63 15Q59 7 71 7l24 12q4 7-7 8Z" fill="#ef5829"/>
+    <path d="M112-29q-4-8 8-8l24 12q4 7-7 8ZM154-8q-4-8 8-8l24 12q4 7-7 8Z" fill="#ef5829"/>
+    <path stroke="#fff9ed" stroke-width="2" d="m25-11 24 12m18 9 24 12m25-56 24 12m18 9 24 12"/>
+    <circle cx="181" cy="-.9" r="2" fill="#293733"/>
+    <circle cx="97" cy="-43" r="2"/>
+  </g>
+</svg>

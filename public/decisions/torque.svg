@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 240" fill="none" stroke="#11483c" stroke-linejoin="round" stroke-linecap="round" stroke-width="2">
+  <defs>
+    <g id="mount">
+      <circle cx="0" cy="-94" r="6" fill="#fff"/>
+      <circle cx="0" cy="-94" r="2.8" fill="#80b1a3" stroke="none"/>
+    </g>
+    <g id="arm">
+      <path d="M-13-34v-48q13-2 26 0v48z" fill="#dbede6" stroke="none"/>
+      <path d="M-13-82v48m26-48v48"/>
+      <path d="M-7-79v40" stroke="#fff" stroke-width="3"/>
+    </g>
+    <g id="sensor">
+      <rect x="-4" y="-12" width="8" height="24" rx="1.7" stroke-width="1.6"/>
+      <path d="M-1-8v16M1 8V-8" stroke="white" stroke-width="1"/>
+    </g>
+    <g id="element">
+      <rect x="-14" y="-23" width="28" height="46" rx="3" fill="#fff" stroke-width="1.5"/>
+      <path d="M0-23v7h-7v5H7v6H-7v6H7v6H-7v6h7v10" stroke="#e85625" stroke-width="3"/>
+    </g>
+  </defs>
+  <g transform="translate(141 120)">
+    <circle r="106" fill="#bcddcf" stroke-width="2.8"/>
+    <circle r="101" stroke="white"/>
+    <circle r="82" fill="#eff4ed"/>
+    <use href="#mount" transform="rotate(22.5)"/>
+    <use href="#mount" transform="rotate(67.5)"/>
+    <use href="#mount" transform="rotate(112.5)"/>
+    <use href="#mount" transform="rotate(157.5)"/>
+    <use href="#mount" transform="rotate(202.5)"/>
+    <use href="#mount" transform="rotate(247.5)"/>
+    <use href="#mount" transform="rotate(292.5)"/>
+    <use href="#mount" transform="rotate(337.5)"/>
+    <circle r="37" fill="#a8d4c3"/>
+    <use href="#arm"/>
+    <use href="#arm" transform="rotate(90)"/>
+    <use href="#arm" transform="rotate(180)"/>
+    <use href="#arm" transform="rotate(270)"/>
+    <circle r="28" stroke-width="1.4" fill="#fff"/>
+    <circle r="21" fill="#eff4ed"/>
+    <path d="M-15 0h30M0-15v30" stroke-width="1.2" stroke-dasharray="2 3"/>
+    <g fill="#498577">
+      <use href="#sensor" x="-13" y="-59"/>
+      <use href="#sensor" x="13" y="-59" transform="rotate(90)"/>
+      <use href="#sensor" x="-13" y="-59" transform="rotate(180)"/>
+      <use href="#sensor" x="13" y="-59" transform="rotate(180)"/>
+      <use href="#sensor" x="-13" y="-59" transform="rotate(270)"/>
+      <use href="#sensor" x="13" y="-59" transform="rotate(270)"/>
+    </g>
+    <g fill="#e85625">
+      <use href="#sensor" x="13" y="-59"/>
+      <use href="#sensor" x="-13" y="-59" transform="rotate(90)"/>
+    </g>
+    <path d="M-81-76q-31 32-30 75l-6-11m6 11 6-11m186 91q-20 17-48 24l10-9m-10 9 14 2" stroke-width="2.7"/>
+  </g>
+  <rect x="293" y="16" width="108" height="208" rx="13" fill="#e0eee8" stroke="#a2c6b8" stroke-width="1.5"/>
+  <path d="M158 61h40l18-22h54l30 37h22M200 108v-17h67l31 73h24" stroke="white" stroke-width="5"/>
+  <path d="M158 61h40l18-22h54l30 37h22M200 108v-17h67l31 73h24" stroke="#c84b23" stroke-width="2.3" stroke-dasharray="4 5"/>
+  <path d="M338 33v174m0-87h43" stroke-width="2.6"/>
+  <use href="#element" x="338" y="76"/>
+  <use href="#element" x="338" y="164"/>
+  <circle cx="338" cy="120" r="4.7" fill="#11483c"/>
+  <g fill="white">
+    <circle cx="338" cy="33" r="4.7"/>
+    <circle cx="338" cy="207" r="4.7"/>
+    <circle cx="381" cy="120" r="4.7"/>
+  </g>
+</svg>

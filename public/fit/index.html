@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>Free engineering review checklist | IPAgent</title>
+  <meta name="description" content="Prepare a one-page checklist for battery cell inspection, robotic joint torque sensing or an engineering portfolio review. Check what public evidence can answer before buying research.">
+  <link rel="canonical" href="https://ipagent.boardx.workers.dev/fit/">
+  <link rel="icon" href="/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/fit/fit.css">
+  <script type="module" src="/fit/fit.js"></script>
+</head>
+<body>
+  <header>
+    <nav class="wrap" aria-label="Main">
+      <a href="/?lang=en" class="brand"><img src="/mark.svg" width="30" height="30" alt="">IPAgent <span>by BoardX</span></a>
+      <a href="/field-notes/">Field notes</a>
+    </nav>
+  </header>
+  <main class="wrap">
+    <div class="intro">
+      <p class="tag">Free engineering checklist</p>
+      <h1>What should you verify first<span>?</span></h1>
+      <p>Choose a task and the evidence you need. Take a one-page checklist to your next design review.</p>
+    </div>
+    <noscript>Enable JavaScript to build a checklist or browse the <a href="/field-notes/">free worked examples</a>.</noscript>
+    <div class="layout" id="tool" hidden>
+      <div class="choices">
+        <fieldset>
+          <legend><span>01</span> What are you reviewing?</legend>
+          <label><input type="radio" name="track" value="cell" checked>Battery cell inspection</label>
+          <label><input type="radio" name="track" value="joint">Robot joint torque sensing</label>
+          <label><input type="radio" name="track" value="portfolio">Both topics across projects</label>
+          <label><input type="radio" name="track" value="other">Another technology</label>
+        </fieldset>
+        <fieldset>
+          <legend><span>02</span> What do you need?</legend>
+          <label><input type="radio" name="need" value="compare">A comparison of public evidence</label>
+          <label><input type="radio" name="need" value="discover">A first look at available ideas</label>
+          <label><input type="radio" name="need" value="test">Measured performance in use</label>
+          <label><input type="radio" name="need" value="legal">Patent clearance or license rights</label>
+        </fieldset>
+        <p class="fine">No account or upload. Evidence and team choices stay in this tab. We count topics, link actions and successful copies in aggregate.</p>
+      </div>
+      <div>
+        <article aria-labelledby="title">
+          <div class="heading">
+            <div>
+              <p class="tag">Review checklist</p>
+              <h2 id="title"></h2>
+            </div>
+            <img id="diagram" width="112" height="90" alt="">
+          </div>
+          <p id="finding"></p>
+          <div id="steps"></div>
+          <div class="references" id="links"></div>
+          <section aria-live="polite" aria-atomic="true">
+            <h3 id="advice"></h3>
+            <p id="reason"></p>
+            <div id="next"></div>
+          </section>
+          <details id="handoff" hidden>
+            <summary>Prepare a note for your project lead</summary>
+            <fieldset>
+              <legend>Who will review the purchase?</legend>
+              <label><input type="radio" name="team" value="consulting" checked>Technical consulting team</label>
+              <label><input type="radio" name="team" value="funded">Funded R&amp;D team</label>
+            </fieldset>
+            <p id="note" aria-live="polite"></p>
+            <button type="button" id="copy-note" aria-describedby="note-status">Copy purchase note</button>
+            <p class="fine" id="note-status" role="status"></p>
+          </details>
+          <p class="fine" id="scope">BoardX offers a $49 worksheet, $490 for either fixed report with 30 days of monitoring, or US$2,500 for both with 90 days. All are one-time purchases with automated access. <a href="/plans/?lang=en">Compare plans</a></p>
+          <p class="paper">IPAgent by BoardX · ipagent.boardx.workers.dev/fit/</p>
+        </article>
+        <div class="tools">
+          <button type="button" id="print">Print / Save PDF</button>
+          <button type="button" id="copy" aria-describedby="sharing">Copy topic link</button>
+        </div>
+        <p class="fine" id="sharing" role="status"></p>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

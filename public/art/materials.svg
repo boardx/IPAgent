@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="272" height="220" viewBox="0 0 272 220" fill="none" stroke="#293733" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round">
+  <defs>
+    <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(28)"><path d="M0 0V6" stroke-width="1.6"/></pattern>
+    <pattern id="weave" width="22" height="10" patternUnits="userSpaceOnUse">
+      <path d="M0 0 22 10M22 0 0 10" stroke-width="1.05" opacity=".76"/>
+    </pattern>
+    <pattern id="holes" width="20" height="10" patternUnits="userSpaceOnUse">
+      <g fill="#293733" stroke="none"><ellipse cx="5" cy="2.5" rx="1.8" ry=".95"/><ellipse cx="15" cy="7.5" rx="1.8" ry=".95"/></g>
+    </pattern>
+    <path id="plane" d="m27 55 93-45 125 57-93 45Z"/>
+    <g id="slab">
+      <path d="m27 55 125 57 93-45v8l-93 45L27 63Z" fill="#f9faf5"/>
+      <path d="m152 112 93-45v8l-93 45Z" fill="#b9c1bc"/>
+      <path d="m27 55 125 57v8L27 63Z" fill="url(#hatch)" stroke-width="1.25"/>
+      <use xlink:href="#plane" fill="#f9faf5"/>
+    </g>
+  </defs>
+  <g stroke-width="1.15" opacity=".65" stroke-dasharray="7 5 1 5">
+    <path d="M27 30v144M245 39v145M120 5v102M152 97v114M8 151l151 69m-25-2 131-63"/>
+  </g>
+  <use xlink:href="#slab" y="90"/>
+  <use xlink:href="#plane" y="90" fill="url(#weave)"/>
+  <use xlink:href="#slab" y="61"/>
+  <use xlink:href="#plane" y="61" fill="url(#holes)" stroke-width="1.4"/>
+  <g transform="translate(0 33)" stroke="#b53e1b">
+    <path d="m27 55 125 57 93-45v5l-93 45L27 60Z" fill="#d84a21"/>
+    <use xlink:href="#plane" fill="#ef5829"/>
+    <path d="m39 55 81-39 113 51-81 39Z" stroke-width="1.3" stroke="#ffbf9c"/>
+  </g>
+  <use xlink:href="#slab"/>
+  <path d="m41 55 79-38 111 50-79 38Z" fill="#e6e9e3" stroke-width="1.3"/>
+  <path d="m54 55 66-32 98 44-66 32Z" fill="url(#holes)" stroke-width="1.2"/>
+  <g stroke-width="1">
+    <path d="m78 57 44-21 68 30-44 21Z" fill="#fafaf6"/>
+    <path d="m89 57 33-16 57 25-33 16ZM102 57l20-10 44 19-20 10Z"/>
+  </g>
+  <path d="M8 55h13m-6.5-6.5v13M250 67h13m-6.5-6.5v13M152 122v76" stroke-width="1.05" stroke-dasharray="4 4" opacity=".85"/>
+</svg>

@@ -1,0 +1,118 @@
+* { box-sizing: border-box }
+:root {
+  --ink: #192d32;
+  --text: #304946;
+  --sub: #4f6763;
+  --teal: #006e65;
+  --rule: #cfdbdf;
+  --mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  font: 16px/1.52 -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", Arial, sans-serif;
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+}
+body, p, h1, h2, h3, dl, dd { margin: 0 }
+body { background: #edf3f3; padding: 3.5vw 0 }
+main {
+  width: min(94%, 940px);
+  margin: auto;
+  background: white;
+  padding: 30px clamp(28px, 5vw, 62px) 34px;
+  box-shadow: 0 8px 44px #1438460e, 0 0 0 1px #183d4b0a;
+}
+a { color: var(--teal); text-underline-offset: .2em; text-decoration-thickness: 1px }
+a:hover { color: var(--ink) }
+a:focus-visible { outline: 3px solid #26a598; outline-offset: 4px }
+header, .brand, .summary, .details { display: flex; align-items: center }
+header { justify-content: space-between; border-bottom: 2px solid var(--ink); padding-bottom: 18px }
+.brand { gap: 8px; font-size: 24px; line-height: 1; color: var(--ink); font-weight: 740; letter-spacing: -.05em }
+.brand svg { color: #ee531e }
+.brand span { font-size: 14px; margin-left: 5px; color: var(--sub); letter-spacing: 0; font-weight: 500 }
+.language { font-weight: 600; font-size: 14px; padding: 6px 0 }
+.summary { gap: 20px; justify-content: space-between; margin: 32px 0 36px }
+.label { font: 650 .78em/1.45 var(--mono); text-transform: uppercase; color: var(--teal); letter-spacing: .045em }
+.summary .label { letter-spacing: .13em; margin-bottom: 10px }
+html:lang(zh) .summary .label { font-size: .88em; letter-spacing: .18em }
+h1, h2, h3, dt, b { color: var(--ink); font-weight: 680 }
+h1 { font-size: clamp(34px, 5vw, 49px); letter-spacing: -.047em; line-height: 1.04; text-wrap: balance }
+h1:lang(zh) { line-height: 1.2; letter-spacing: -.035em }
+h2 { margin-bottom: 14px; font-size: 1.32em; line-height: 1.3; letter-spacing: -.026em }
+h3 { font-size: 1.17em; line-height: 1.25; margin: 6px 0 10px; letter-spacing: -.022em }
+.amount { flex: none; border-left: 3px solid #ee531e; padding: 1px 0 1px 23px; font-size: .92em }
+.amount strong {
+  display: block;
+  margin: 5px 0;
+  color: var(--teal);
+  font-size: 2.62em;
+  line-height: 1.1;
+  letter-spacing: -.055em;
+}
+.pair { display: grid; grid-template-columns: 1fr 1fr; background: #f0f7f6; border-top: 2px solid var(--teal) }
+article { padding: 20px 22px; font-size: .955em; text-wrap: pretty }
+article + article { border-left: 1px solid #bed8d6 }
+p + p { margin-top: .6em }
+.scope, .purchase, footer { margin-top: 28px }
+dl { border-bottom: 1px solid var(--rule) }
+dl div { display: grid; grid-template-columns: 24% 1fr; gap: 14px; padding: 12px 0; border-top: 1px solid var(--rule); font-size: .955em }
+.fine { color: var(--sub); font-size: .895em }
+.purchase h2 { margin-bottom: 8px }
+footer { border-top: 2px solid var(--ink); padding-top: 18px }
+.action {
+  display: inline-block;
+  text-decoration: none;
+  background: var(--teal);
+  border-radius: 6px;
+  color: white;
+  padding: 10px 16px;
+  font-size: .93em;
+  font-weight: 600;
+}
+.action:hover { background: var(--ink); color: white }
+.action span { margin-left: .45em }
+.address { display: inline; margin-left: 15px; font: .82em/1.5 var(--mono); overflow-wrap: anywhere }
+.details { flex-wrap: wrap; gap: 8px 18px; margin-top: 16px; color: var(--sub); font-size: .82em }
+.details span { margin-left: auto }
+@media screen and (max-width: 740px) {
+  body { padding: 0 }
+  main { width: 100%; padding: 18px 5.5vw 28px; box-shadow: none }
+  .brand { font-size: 21px; gap: 5px }
+  .brand span { font-size: 12px }
+  .brand svg { width: 24px }
+  .summary { flex-direction: column; align-items: stretch; margin: 24px 0 28px }
+  h1 { font-size: clamp(30px, 7.9vw, 44px) }
+  .amount { padding-left: 14px; font-size: .88em }
+  .amount strong { font-size: 2.1em }
+  .pair, dl div { grid-template-columns: 1fr }
+  article { padding: 18px }
+  article + article { border-left: 0; border-top: 1px solid #bed8d6 }
+  dl div { gap: 4px }
+  .address { display: block; margin: 12px 0 0 }
+  .details span { flex-basis: 100%; margin: 0 }
+}
+@page { size: auto; margin: 13mm 14mm }
+@media print {
+  :root { font-size: 10.4pt; line-height: 1.37 }
+  body { padding: 0; background: white }
+  main { width: 100%; padding: 0; box-shadow: none }
+  header { padding-bottom: 8pt }
+  .brand { font-size: 16pt }
+  .brand svg { width: 18pt; height: 18pt }
+  .brand span { font-size: 10pt }
+  .language, .action span { display: none }
+  .summary { margin: 14pt 0 16pt }
+  .summary .label { margin-bottom: 5pt }
+  h1 { font-size: 27pt }
+  h2 { margin-bottom: 7pt }
+  h3 { margin: 3pt 0 5pt }
+  .amount { padding-left: 14pt }
+  .pair { background: white; border-bottom: 1px solid var(--rule) }
+  article { padding: 9pt 12pt 9pt 0 }
+  article + article { padding: 9pt 0 9pt 12pt }
+  .scope, .purchase, footer { margin-top: 14pt }
+  dl div { padding: 6pt 0; gap: 5pt }
+  .purchase h2 { margin-bottom: 4pt }
+  footer { padding-top: 9pt }
+  .action { color: var(--ink); background: none; padding: 0; font-weight: 700 }
+  .address { font-size: 9pt; margin-left: 7pt }
+  .details { margin-top: 6pt; gap: 4pt 10pt }
+  footer, article, dl div { break-inside: avoid }
+}

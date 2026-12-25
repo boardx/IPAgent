@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>机器人关节扭矩传感器的设计评审 · IPAgent</title>
+<meta name="description" content="两路读数一致也可能同时漂移。选一项评审难点，用现有台架记录或成本数据，决定下一笔样机经费花在哪里。">
+<link rel="canonical" href="https://ipagent.boardx.workers.dev/decisions/zh/torque/">
+<link rel="alternate" hreflang="en" href="https://ipagent.boardx.workers.dev/decisions/torque/">
+<link rel="alternate" hreflang="zh-CN" href="https://ipagent.boardx.workers.dev/decisions/zh/torque/">
+<link rel="icon" href="/mark.svg">
+<link rel="stylesheet" href="/decisions/style.css">
+<script type="module" src="/decisions/calc.js"></script>
+</head>
+<body>
+<header><div class="wrap">
+<a class="brand" href="/?lang=zh"><img src="/mark.svg" width="31" height="31" alt="">IPAgent</a>
+<nav><a href="/project/?lang=zh&amp;src=decision&amp;topic=torque">研究包</a>
+<a id="language" lang="en" href="/decisions/torque/">English</a></nav></div></header>
+<main class="wrap">
+<div class="hero">
+ <div><span class="tag">机器人关节扭矩传感</span>
+ <h1>关节扭矩读数，哪一步最值得复核？</h1><p>两路读数一致也可能同时漂移。选一项评审难点，用现有台架记录或成本数据，决定下一笔样机经费花在哪里。</p></div>
+ <figure><img alt="四根辐条上的应变片提供多路桥压读数。" src="/decisions/torque.svg" width="420" height="240">
+ <figcaption>原理示意 · US10352793B2 · 四根辐条上的应变片提供多路桥压读数。</figcaption></figure>
+</div>
+<fieldset>
+ <legend>哪项制约最影响你的决策？</legend>
+ <input type="radio" name="constraint" id="c0" value="US10352793B2" aria-controls="r0" checked>
+<label for="c0"><span>01</span>两路读数同时漂移</label>
+<input type="radio" name="constraint" id="c1" value="EP4043164A1" aria-controls="r1">
+<label for="c1"><span>02</span>只能保留一根线缆</label>
+<input type="radio" name="constraint" id="c2" value="US11892364B2" aria-controls="r2">
+<label for="c2"><span>03</span>应变片贴装成本高</label>
+ <article class="result" id="r0" aria-labelledby="title0">
+<div class="split">
+ <div class="source">
+  <h2 id="title0">两路读数一致，能证明测得准吗？</h2>
+  <p>交叉比较能帮助发现两路差异，但共同零漂可能不改变这个差值。将同一时刻的平均读数与独立参考扭矩对照。</p>
+  <div class="citation">
+   <strong>公开依据</strong>
+   <a href="https://patents.google.com/patent/US10352793B2/en" rel="noopener noreferrer" target="_blank">US10352793B2 ↗</a>
+   <p>权利要求 1，四个测量辐条、相邻半桥与桥压比较</p>
+   <p>四个径向辐条两侧布置应变片。相邻辐条上的应变片组成半桥，至少两组桥路的输出交叉比较，用来发现扭矩测量误差。</p>
+  </div>
+ </div>
+ <div class="math" data-floor="none" data-unit=" N·m">
+  <div class="top"><strong>假设算例</strong><button type="button" hidden>还原</button></div>
+  <p class="fine">数值仅供演示，不来自专利或实测。改动仅在本页计算。</p>
+  <div class="fields"><label>两路均值 (N·m)<input type="number" id="x00" required disabled min="-100000" max="100000" step="0.01" value="12.4" autocomplete="off" aria-describedby="limits0"></label><label>参考值 (N·m)<input type="number" id="x01" required disabled min="-100000" max="100000" step="0.01" value="12" autocomplete="off" aria-describedby="limits0"></label></div>
+  <small id="limits0">-100000–100000 · 最多两位小数</small>
+  <div class="delta"><span>带符号的参考误差</span><output for="x00 x01">0.4 N·m</output></div>
+  <small>第一项减第二项。负值表示方向相反。</small>
+ </div>
+</div>
+<p class="step"><b>下次评审前</b>分开记录桥间差值和相对参考的误差。若桥间差值小但参考误差超限，将共同漂移列为待验证风险。缺少参考时只评重复性。</p>
+<div class="offer">
+ <div><span class="tag">单项目研究包 · US$199 · 一次性</span>
+ <h3>横向比较五条技术路线</h3>
+ <p>对比五个专利族各一篇预选文献，获取双语排序、原文定位、试验计划与咨询清单。支付后可访问 30 天。</p></div>
+ <div><a class="choose" href="/project/?lang=zh&amp;src=decision&amp;topic=torque&amp;priority=reliability&amp;secondary=performance&amp;stage=review&amp;market=US">查看范围与免费报价 →</a>
+ <p>可调整的预设 · 可靠性 / 性能 / 技术评审 / 美国</p></div>
+</div>
+</article>
+<article class="result" id="r1" aria-labelledby="title1">
+<div class="split">
+ <div class="source">
+  <h2 id="title1">省下的布线空间，值得增加同步成本吗？</h2>
+  <p>两组编码器共用接口可以简化布线。若用位置差估算扭矩，两个通道的时间偏差也可能看起来像轴的扭转。</p>
+  <div class="citation">
+   <strong>公开依据</strong>
+   <a href="https://patents.google.com/patent/EP4043164A1/en" rel="noopener noreferrer" target="_blank">EP4043164A1 ↗</a>
+   <p>权利要求 1–2，编码器 5 与 21、联接件 15、单缆接口 9</p>
+   <p>两个编码器分别读取驱动输出轴与关节输出轴，轴间由扭矩联接件连接。接口经单根线缆传输位置数据。第二项包括由这些数据计算轴间扭矩的选项。</p>
+  </div>
+ </div>
+ <div class="math" data-floor="none" data-unit=" N·m">
+  <div class="top"><strong>假设算例</strong><button type="button" hidden>还原</button></div>
+  <p class="fine">数值仅供演示，不来自专利或实测。改动仅在本页计算。</p>
+  <div class="fields"><label>错帧峰值误差 (N·m)<input type="number" id="x10" required disabled min="0" max="100000" step="0.01" value="0.64" autocomplete="off" aria-describedby="limits1"></label><label>同步峰值误差 (N·m)<input type="number" id="x11" required disabled min="0" max="100000" step="0.01" value="0.21" autocomplete="off" aria-describedby="limits1"></label></div>
+  <small id="limits1">0–100000 · 最多两位小数</small>
+  <div class="delta"><span>换向峰值误差增量</span><output for="x10 x11">0.43 N·m</output></div>
+  <small>第一项减第二项。负值表示方向相反。</small>
+ </div>
+</div>
+<p class="step"><b>下次评审前</b>在离线日志中对比同步与错开一帧的换向峰值绝对误差。若达不到误差要求，先给同步硬件询价。</p>
+<div class="offer">
+ <div><span class="tag">单项目研究包 · US$199 · 一次性</span>
+ <h3>横向比较五条技术路线</h3>
+ <p>对比五个专利族各一篇预选文献，获取双语排序、原文定位、试验计划与咨询清单。支付后可访问 30 天。</p></div>
+ <div><a class="choose" href="/project/?lang=zh&amp;src=decision&amp;topic=torque&amp;priority=retrofit&amp;secondary=cost&amp;stage=prototype&amp;market=US">查看范围与免费报价 →</a>
+ <p>可调整的预设 · 改装兼容 / 成本 / 原型验证 / 美国</p></div>
+</div>
+</article>
+<article class="result" id="r2" aria-labelledby="title2">
+<div class="split">
+ <div class="source">
+  <h2 id="title2">减少贴片，能降低每个合格件的成本吗？</h2>
+  <p>开槽测量梁可能减少贴片工序，也可能对加工精度和标定提出更高要求。用同一验收误差限核算每个合格件。</p>
+  <div class="citation">
+   <strong>公开依据</strong>
+   <a href="https://patents.google.com/patent/US11892364B2/en" rel="noopener noreferrer" target="_blank">US11892364B2 ↗</a>
+   <p>权利要求 1、17，径向槽、测量梁与关节执行器</p>
+   <p>在圆板中心与外缘之间开孔及径向槽，形成与板等厚的测量梁。梁上应变片的电阻变化转成电压信号。第 17 项明确了关节执行器和臂段之间的安装关系。</p>
+  </div>
+ </div>
+ <div class="math" data-floor="none" data-unit=" 美元">
+  <div class="top"><strong>假设算例</strong><button type="button" hidden>还原</button></div>
+  <p class="fine">数值仅供演示，不来自专利或实测。改动仅在本页计算。</p>
+  <div class="fields"><label>贴片节省 (US$)<input type="number" id="x20" required disabled min="0" max="1000000" step="0.01" value="8.5" autocomplete="off" aria-describedby="limits2"></label><label>新增成本 (US$)<input type="number" id="x21" required disabled min="0" max="1000000" step="0.01" value="6.25" autocomplete="off" aria-describedby="limits2"></label></div>
+  <small id="limits2">0–1000000 · 最多两位小数</small>
+  <div class="delta"><span>每个合格件净节省</span><output for="x20 x21">2.25 美元</output></div>
+  <small>第一项减第二项。负值表示方向相反。</small>
+ </div>
+</div>
+<p class="step"><b>下次评审前</b>把新增加工、标定和返工费用合计，与省下的贴片费用对照。节省不足以覆盖新增费用时，保留原设计。</p>
+<div class="offer">
+ <div><span class="tag">单项目研究包 · US$199 · 一次性</span>
+ <h3>横向比较五条技术路线</h3>
+ <p>对比五个专利族各一篇预选文献，获取双语排序、原文定位、试验计划与咨询清单。支付后可访问 30 天。</p></div>
+ <div><a class="choose" href="/project/?lang=zh&amp;src=decision&amp;topic=torque&amp;priority=cost&amp;secondary=performance&amp;stage=production&amp;market=US">查看范围与免费报价 →</a>
+ <p>可调整的预设 · 成本 / 性能 / 生产准备 / 美国</p></div>
+</div>
+</article>
+</fieldset>
+<p class="fine note">技术取舍与验证建议来自 IPAgent 的解读。公开文献不代表实施许可。本工具不进行实时全球检索，也不提供法律意见。</p>
+</main>
+<footer><div class="wrap"><strong>BoardX · IPAgent</strong>
+<a href="/evidence/?lang=zh">免费对比工具</a>
+<a href="/decisions/zh/battery/">电芯超声检测 →</a></div></footer>
+</body>
+</html>

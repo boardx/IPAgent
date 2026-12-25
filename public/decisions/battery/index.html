@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Ultrasonic battery inspection on an existing line · IPAgent</title>
+<meta name="description" content="Before you quote a new ultrasonic station, check the sorting queue, sensor alignment and reference data. Pick one constraint for your next design review.">
+<link rel="canonical" href="https://ipagent.boardx.workers.dev/decisions/battery/">
+<link rel="alternate" hreflang="en" href="https://ipagent.boardx.workers.dev/decisions/battery/">
+<link rel="alternate" hreflang="zh-CN" href="https://ipagent.boardx.workers.dev/decisions/zh/battery/">
+<link rel="icon" href="/mark.svg">
+<link rel="stylesheet" href="/decisions/style.css">
+<script type="module" src="/decisions/calc.js"></script>
+</head>
+<body>
+<header><div class="wrap">
+<a class="brand" href="/?lang=en"><img src="/mark.svg" width="31" height="31" alt="">IPAgent</a>
+<nav><a href="/project/?lang=en&amp;src=decision&amp;topic=battery">Research pack</a>
+<a id="language" lang="zh-CN" href="/decisions/zh/battery/">中文</a></nav></div></header>
+<main class="wrap">
+<div class="hero">
+ <div><span class="tag">Ultrasonic battery cell inspection</span>
+ <h1>Too many battery retests. Do you need new probes?</h1><p>Before you quote a new ultrasonic station, check the sorting queue, sensor alignment and reference data. Pick one constraint for your next design review.</p></div>
+ <figure><img alt="A cell passes between a transmitter and receiver before sorting." src="/decisions/battery.svg" width="420" height="240">
+ <figcaption>Concept sketch · US12025586B2 · A cell passes between a transmitter and receiver before sorting.</figcaption></figure>
+</div>
+<fieldset>
+ <legend>What is holding up your decision?</legend>
+ <input type="radio" name="constraint" id="c0" value="US12025586B2" aria-controls="r0" checked>
+<label for="c0"><span>01</span>Retest queue backs up</label>
+<input type="radio" name="constraint" id="c1" value="WO2025052491A1" aria-controls="r1">
+<label for="c1"><span>02</span>Fixture alignment varies</label>
+<input type="radio" name="constraint" id="c2" value="US10132781B2" aria-controls="r2">
+<label for="c2"><span>03</span>False alarms vary by lot</label>
+ <article class="result" id="r0" aria-labelledby="title0">
+<div class="split">
+ <div class="source">
+  <h2 id="title0">Faster readings or more buffer space?</h2>
+  <p>Faster acquisition can still leave the sorting buffer full when retests arrive in bursts. Replay the arrivals and departures in one shift, in timestamp order.</p>
+  <div class="citation">
+   <strong>Patent evidence</strong>
+   <a href="https://patents.google.com/patent/US12025586B2/en" rel="noopener noreferrer" target="_blank">US12025586B2 ↗</a>
+   <p>Claim 1, platform, opposing receiver and steps (a)–(b)</p>
+   <p>A conveyor brings a cell to a test platform with at least one opposed source and receiver measuring transmitted ultrasound. The controller evaluates cell state from the signals and directs onward transport accordingly.</p>
+  </div>
+ </div>
+ <div class="math" data-floor="zero" data-unit="">
+  <div class="top"><strong>Illustrative calculation</strong><button type="button" hidden>Reset</button></div>
+  <p class="fine">Illustrative values only. No patent or lab measurements. Edits stay on this page.</p>
+  <div class="fields"><label>Peak slots needed<input type="number" id="x00" required disabled min="0" max="100000" step="1" value="8" autocomplete="off" aria-describedby="limits0"></label><label>Available slots<input type="number" id="x01" required disabled min="0" max="100000" step="1" value="5" autocomplete="off" aria-describedby="limits0"></label></div>
+  <small id="limits0">0–100000 · integers</small>
+  <div class="delta"><span>Additional slots needed</span><output for="x00 x01">3</output></div>
+  <small>Peak demand minus available slots, floored at zero.</small>
+ </div>
+</div>
+<p class="step"><b>Before the next review</b>Count overflows and peak slots needed. If overflow coincides with bursts, compare the cost of extra slots with the cost of faster acquisition.</p>
+<div class="offer">
+ <div><span class="tag">One project · US$199 · one time</span>
+ <h3>Compare five approaches side by side</h3>
+ <p>Get a ranked bilingual comparison of five preselected publications from distinct families, with claim references, a test plan and questions for an adviser. Access for 30 days after payment.</p></div>
+ <div><a class="choose" href="/project/?lang=en&amp;src=decision&amp;topic=battery&amp;priority=performance&amp;secondary=retrofit&amp;stage=production&amp;market=US">Review scope &amp; get a free quote →</a>
+ <p>Editable starting point · Performance / Retrofit compatibility / Production / US</p></div>
+</div>
+</article>
+<article class="result" id="r1" aria-labelledby="title1">
+<div class="split">
+ <div class="source">
+  <h2 id="title1">Does the weak patch move with the fixture?</h2>
+  <p>A noncontact layout avoids contact fixtures but requires two arrays to align. Compare valid pixel coverage on the same simulated inert panel at centered and offset positions.</p>
+  <div class="citation">
+   <strong>Patent evidence</strong>
+   <a href="https://patents.google.com/patent/WO2025052491A1/en" rel="noopener noreferrer" target="_blank">WO2025052491A1 ↗</a>
+   <p>Claims 1–2, arrays 102a and 102b, node 106</p>
+   <p>Matching two-dimensional arrays face opposite sides of a battery. One transmits and the other measures the attenuated signals for a spatial display. Claim 2 adds an edge computing node.</p>
+  </div>
+ </div>
+ <div class="math" data-floor="none" data-unit=" percentage points">
+  <div class="top"><strong>Illustrative calculation</strong><button type="button" hidden>Reset</button></div>
+  <p class="fine">Illustrative values only. No patent or lab measurements. Edits stay on this page.</p>
+  <div class="fields"><label>Centered (%)<input type="number" id="x10" required disabled min="0" max="100" step="0.01" value="98" autocomplete="off" aria-describedby="limits1"></label><label>Offset (%)<input type="number" id="x11" required disabled min="0" max="100" step="0.01" value="91" autocomplete="off" aria-describedby="limits1"></label></div>
+  <small id="limits1">0–100 · up to 2 decimals</small>
+  <div class="delta"><span>Loss in coverage</span><output for="x10 x11">7 percentage points</output></div>
+  <small>First value minus second. A negative result reverses the direction.</small>
+ </div>
+</div>
+<p class="step"><b>Before the next review</b>Hold the pixel acceptance rule constant. If weak patches move with the offset, review fixture tolerances before attributing them to the cell.</p>
+<div class="offer">
+ <div><span class="tag">One project · US$199 · one time</span>
+ <h3>Compare five approaches side by side</h3>
+ <p>Get a ranked bilingual comparison of five preselected publications from distinct families, with claim references, a test plan and questions for an adviser. Access for 30 days after payment.</p></div>
+ <div><a class="choose" href="/project/?lang=en&amp;src=decision&amp;topic=battery&amp;priority=retrofit&amp;secondary=performance&amp;stage=prototype&amp;market=US">Review scope &amp; get a free quote →</a>
+ <p>Editable starting point · Retrofit compatibility / Performance / Prototyping / US</p></div>
+</div>
+</article>
+<article class="result" id="r2" aria-labelledby="title2">
+<div class="split">
+ <div class="source">
+  <h2 id="title2">Change the reference set or the hardware?</h2>
+  <p>The timing comparison depends on its reference data. Replay one held-out lot with independent labels against a pooled reference and then one split by state of charge.</p>
+  <div class="citation">
+   <strong>Patent evidence</strong>
+   <a href="https://patents.google.com/patent/US10132781B2/en" rel="noopener noreferrer" target="_blank">US10132781B2 ↗</a>
+   <p>Claims 1, 3 and 5, transmission or reflection timing against reference data</p>
+   <p>Travel times through a battery or back from its opposite face are compared with reference timings to infer a battery characteristic. Dependent claims identify state of charge and state of health. The cited sound-based approach is broader than ultrasound.</p>
+  </div>
+ </div>
+ <div class="math" data-floor="none" data-unit="">
+  <div class="top"><strong>Illustrative calculation</strong><button type="button" hidden>Reset</button></div>
+  <p class="fine">Illustrative values only. No patent or lab measurements. Edits stay on this page.</p>
+  <div class="fields"><label>Pooled per 1,000<input type="number" id="x20" required disabled min="0" max="1000" step="0.01" value="23" autocomplete="off" aria-describedby="limits2"></label><label>Grouped per 1,000<input type="number" id="x21" required disabled min="0" max="1000" step="0.01" value="15" autocomplete="off" aria-describedby="limits2"></label></div>
+  <small id="limits2">0–1000 · up to 2 decimals</small>
+  <div class="delta"><span>Fewer false alarms per 1,000</span><output for="x20 x21">8</output></div>
+  <small>First value minus second. A negative result reverses the direction.</small>
+ </div>
+</div>
+<p class="step"><b>Before the next review</b>Count false alarms, misses and uncovered cases separately per thousand. Keep the baseline if misses rise. Without independent labels you cannot establish false alarms.</p>
+<div class="offer">
+ <div><span class="tag">One project · US$199 · one time</span>
+ <h3>Compare five approaches side by side</h3>
+ <p>Get a ranked bilingual comparison of five preselected publications from distinct families, with claim references, a test plan and questions for an adviser. Access for 30 days after payment.</p></div>
+ <div><a class="choose" href="/project/?lang=en&amp;src=decision&amp;topic=battery&amp;priority=reliability&amp;secondary=cost&amp;stage=review&amp;market=US">Review scope &amp; get a free quote →</a>
+ <p>Editable starting point · Reliability / Cost / Technical review / US</p></div>
+</div>
+</article>
+</fieldset>
+<p class="fine note">IPAgent proposes the trade-offs and checks. Publication does not grant permission to use an invention. No live global search or legal advice.</p>
+</main>
+<footer><div class="wrap"><strong>BoardX · IPAgent</strong>
+<a href="/evidence/?lang=en">Free comparison tool</a>
+<a href="/decisions/torque/">Robot joint torque sensing →</a></div></footer>
+</body>
+</html>

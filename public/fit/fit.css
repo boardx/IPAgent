@@ -1,0 +1,88 @@
+* { box-sizing: border-box }
+.layout[hidden], button[hidden], .paper { display: none }
+:root {
+  --ink: #192d32;
+  --teal: #006e65;
+  --rule: #cfdbd9;
+  --mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  color: #304946;
+  font: 16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+body, p, h1, h2, h3, fieldset, legend { margin: 0; padding: 0 }
+body { background: #f3f6f5 }
+a { color: var(--teal); text-underline-offset: .2em }
+a:hover { color: var(--ink) }
+:focus-visible { outline: 3px solid #13877c; outline-offset: 4px }
+.wrap { width: min(1100px, 91%); margin-inline: auto }
+header { background: white; border-bottom: 1px solid var(--rule) }
+nav, .brand, .heading, .tools, label, #next, .references { display: flex; align-items: center }
+nav { height: 72px; justify-content: space-between; font-size: .92rem; font-weight: 600 }
+.brand { color: var(--ink); font-weight: 750; font-size: 24px; text-decoration: none; letter-spacing: -.05em; gap: 8px }
+.brand span { margin-left: 4px; color: #526b66; font-weight: 500; letter-spacing: 0; font-size: .85rem }
+.intro { margin: 44px 0 32px }
+.tag, legend span { color: var(--teal); font: 650 .76rem/1.4 var(--mono); letter-spacing: .1em; text-transform: uppercase }
+h1, h2, h3, legend { color: var(--ink); font-weight: 680 }
+h1 { font-size: clamp(36px, 5vw, 56px); letter-spacing: -.055em; line-height: 1.04; margin: 10px 0 14px; text-wrap: balance }
+h1 span { color: #e65521 }
+.intro p:last-child { font-size: 1.05rem }
+.layout { display: grid; grid-template-columns: minmax(310px, 34fr) minmax(0, 66fr); gap: clamp(28px, 5vw, 66px); padding-bottom: 54px }
+fieldset { min-inline-size: 0; border: none; margin-bottom: 24px }
+legend { font-size: 1.07rem; letter-spacing: -.02em; margin-bottom: 10px }
+legend span { padding-right: 6px }
+label { gap: 10px; cursor: pointer; font-size: .95rem; line-height: 1.4 }
+input { width: 17px; height: 17px; margin: 0; accent-color: var(--teal); flex: none; cursor: pointer }
+fieldset label { min-height: 44px; border: 1px solid var(--rule); border-radius: 6px; margin-top: 5px; padding: 9px 12px; background: white }
+fieldset label:hover { border-color: var(--teal) }
+fieldset label:has(:checked) { color: #074b46; background: #e0f1ec; border-color: var(--teal) }
+.fine { color: #4f6763; font-size: .84rem }
+article { padding: 22px clamp(22px, 3vw, 40px) 28px; background: white; box-shadow: 0 4px 24px #173e390d; border-top: 3px solid var(--teal) }
+.heading { gap: 8px; justify-content: space-between }
+h2 { font-size: clamp(25px, 3vw, 34px); line-height: 1.1; margin: 6px 0; letter-spacing: -.045em; text-wrap: balance }
+#diagram { width: min(26%, 112px); height: auto }
+#finding { margin: 10px 0 16px; text-wrap: pretty }
+#steps label { border-top: 1px solid var(--rule); align-items: flex-start; padding: 12px 0 }
+#steps input { margin-top: .15em }
+.references, .tools, #next { flex-wrap: wrap; gap: 10px 16px }
+.references { font-size: .85rem; margin-top: 5px }
+section { background: #eff6f4; padding: 16px 18px; margin-top: 22px; font-size: .94rem }
+h3 { font-size: 1.1rem; letter-spacing: -.02em; margin-bottom: 4px }
+button, .action { cursor: pointer; font-family: inherit; font-size: .9rem; line-height: 1.35; font-weight: 600; border: 1px solid var(--teal); color: var(--teal); background: transparent; padding: 11px 14px; border-radius: 6px; text-decoration: none }
+#next:not(:empty), #scope, .tools { margin-top: 16px }
+.action, button:hover { color: white; background: var(--teal) }
+.action:hover { color: white; background: var(--ink) }
+#sharing { margin-top: 8px; overflow-wrap: anywhere }
+#handoff { margin-top: 16px; font-size: .92rem }
+#handoff summary { color: var(--teal); font-weight: 600; cursor: pointer }
+#handoff fieldset { margin: 16px 0 12px }
+#handoff legend { font-size: .95rem; margin-bottom: 4px }
+#note { border-left: 3px solid var(--rule); padding-left: 14px; white-space: pre-line; overflow-wrap: anywhere; margin-bottom: 14px }
+#note-status { margin-top: 8px }
+@media screen and (max-width: 780px) {
+  .wrap { width: min(92%, 600px) }
+  nav { height: 60px }
+  .brand { font-size: 21px; gap: 5px }
+  .brand img { width: 25px; height: 25px }
+  .brand span { font-size: .74rem }
+  .intro { margin: 28px 0 }
+  .layout { grid-template-columns: minmax(0, 1fr); gap: 20px }
+  article { padding: 16px 5vw 20px }
+  .tools { gap: 8px }
+  button { padding-inline: 10px }
+}
+@page { size: auto; margin: 15mm }
+@media print {
+  :root { font-size: 11pt; line-height: 1.4 }
+  header, .intro, .choices, .tools, #sharing, #next, #handoff { display: none }
+  .wrap { width: 100% }
+  body, section { background: white }
+  .layout, .paper { display: block; padding: 0 }
+  article { padding: 10pt 0 0; box-shadow: none }
+  h2 { font-size: 22pt }
+  #diagram { width: 68pt }
+  #steps label { padding-block: 8pt }
+  input { width: 12pt; height: 12pt }
+  section { padding: 10pt 0; border-block: 1px solid var(--rule); margin-top: 14pt }
+  .references { gap: 3pt 12pt }
+  .paper { margin-top: 22pt; font: 9pt/1.4 var(--mono) }
+}

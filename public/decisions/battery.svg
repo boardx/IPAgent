@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 240" fill="none" stroke="#11483c" stroke-linejoin="round" stroke-linecap="round" stroke-width="2">
+  <defs>
+    <g id="roller">
+      <rect x="-4" y="-29" width="8" height="58" rx="3" fill="#c0ddd2" stroke-width="1.4"/>
+      <path d="M-1-25v50" stroke="white"/>
+    </g>
+    <g id="probe">
+      <path d="M141 30h40l5 6v26h-50V36z" fill="#bbdace"/>
+      <path d="M144 30h34v32h-34z" fill="#fff"/>
+      <path d="M152 21h18v9h-18z" fill="#85bdac"/>
+      <path d="M153 39v14m8-14v14m8-14v14" stroke-width="1.4"/>
+      <rect x="133" y="61" width="56" height="10" rx="2" fill="#e85625"/>
+    </g>
+  </defs>
+  <path d="M20 86h378v68h-68l18 18h50v57h-63q-12 0-22-10l-65-65H20z" fill="#dfefe7" stroke="none"/>
+  <use href="#roller" transform="translate(37 120)"/>
+  <use href="#roller" transform="translate(61 120)"/>
+  <use href="#roller" transform="translate(85 120)"/>
+  <use href="#roller" transform="translate(109 120)"/>
+  <use href="#roller" transform="translate(212 120)"/>
+  <use href="#roller" transform="translate(236 120)"/>
+  <use href="#roller" transform="translate(309 120)"/>
+  <use href="#roller" transform="translate(333 120)"/>
+  <use href="#roller" transform="translate(357 120)"/>
+  <use href="#roller" transform="translate(381 120)"/>
+  <use href="#roller" transform="translate(294 160) rotate(-45)"/>
+  <use href="#roller" transform="translate(311 177) rotate(-45)"/>
+  <use href="#roller" transform="translate(328 194) rotate(-45)"/>
+  <path d="M21 86h377M21 154h227l65 65q10 10 22 10h63m0-57h-50l-18-18h68"/>
+  <path d="M21 91h93m100 0h184M21 149h92m102 0h36l66 66q9 9 19 9h62m0-47h-52l-27-28h79" stroke-width="1.15"/>
+  <path d="M161 21v-7h70v28h35M161 219v6h-45V67h-8V9h131v23h27M304 62v11h-48v32" stroke-dasharray="4 4" stroke-width="1.6"/>
+  <rect x="266" y="20" width="88" height="42" rx="6" fill="#154d42"/>
+  <path d="M276 42h12l4-7 6 18 7-26 6 20 4-5h14" stroke="white"/>
+  <circle cx="343" cy="32" r="3" fill="#ff8252" stroke="none"/>
+  <circle cx="343" cy="42" r="3" fill="#a2cbbb" stroke="none"/>
+  <use href="#probe"/>
+  <use href="#probe" transform="rotate(180 161 120)"/>
+  <rect x="199" y="104" width="10" height="12" rx="1" fill="#8bb4a5"/>
+  <rect x="199" y="125" width="10" height="12" rx="1" fill="#8bb4a5"/>
+  <rect x="122" y="95" width="79" height="50" rx="5" fill="white" stroke-width="2.5"/>
+  <path d="M128 101h67v38h-67z" fill="#c2e2d6" stroke-width="1.3"/>
+  <path d="M132 106h59m-59 7h59m-59 7h59m-59 7h59m-59 7h59" stroke-width="1.2" opacity=".64"/>
+  <path d="M148 72h26l9 96h-44z" fill="#fff0d9" stroke="none" opacity=".92"/>
+  <g stroke="#e85625" stroke-width="2.6">
+    <path d="M161 77v83m-5-7 5 7 5-7M150 82q11 6 22 0m-25 9q14 7 28 0m-30 41q16 9 32 0m-34 10q18 10 36 0"/>
+  </g>
+  <path d="M221 120h166M271 120l73 81h43M27 120h71" stroke="white" stroke-width="10"/>
+  <path d="M221 120h166l-10-8m10 8-10 8M27 120h71l-10-8m10 8-10 8" stroke-width="3.6"/>
+  <path d="M271 120l73 81h43l-10-8m10 8-10 8" stroke="#e85625" stroke-width="4"/>
+  <circle cx="271" cy="120" r="6" fill="#fff"/>
+  <circle cx="271" cy="120" r="3" fill="#e85625" stroke="none"/>
+</svg>

@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>电芯超声检测的产线改造决策 · IPAgent</title>
+<meta name="description" content="先查分流、对准和参照数据。为下次研发评审选一项制约条件，看看哪个环节值得花钱验证。">
+<link rel="canonical" href="https://ipagent.boardx.workers.dev/decisions/zh/battery/">
+<link rel="alternate" hreflang="en" href="https://ipagent.boardx.workers.dev/decisions/battery/">
+<link rel="alternate" hreflang="zh-CN" href="https://ipagent.boardx.workers.dev/decisions/zh/battery/">
+<link rel="icon" href="/mark.svg">
+<link rel="stylesheet" href="/decisions/style.css">
+<script type="module" src="/decisions/calc.js"></script>
+</head>
+<body>
+<header><div class="wrap">
+<a class="brand" href="/?lang=zh"><img src="/mark.svg" width="31" height="31" alt="">IPAgent</a>
+<nav><a href="/project/?lang=zh&amp;src=decision&amp;topic=battery">研究包</a>
+<a id="language" lang="en" href="/decisions/battery/">English</a></nav></div></header>
+<main class="wrap">
+<div class="hero">
+ <div><span class="tag">电芯超声检测</span>
+ <h1>电芯复测太多，该换探头吗？</h1><p>先查分流、对准和参照数据。为下次研发评审选一项制约条件，看看哪个环节值得花钱验证。</p></div>
+ <figure><img alt="电芯经过对置超声收发器，再按读数分流。" src="/decisions/battery.svg" width="420" height="240">
+ <figcaption>原理示意 · US12025586B2 · 电芯经过对置超声收发器，再按读数分流。</figcaption></figure>
+</div>
+<fieldset>
+ <legend>哪项制约最影响你的决策？</legend>
+ <input type="radio" name="constraint" id="c0" value="US12025586B2" aria-controls="r0" checked>
+<label for="c0"><span>01</span>复测队列堆积</label>
+<input type="radio" name="constraint" id="c1" value="WO2025052491A1" aria-controls="r1">
+<label for="c1"><span>02</span>夹具定位有偏差</label>
+<input type="radio" name="constraint" id="c2" value="US10132781B2" aria-controls="r2">
+<label for="c2"><span>03</span>换批后误报增加</label>
+ <article class="result" id="r0" aria-labelledby="title0">
+<div class="split">
+ <div class="source">
+  <h2 id="title0">加快读数，还是增加缓存位？</h2>
+  <p>即使采集更快，复测集中到达时也可能堵在分流处。先固定一个时间段，按时间戳回放进出队列的记录。</p>
+  <div class="citation">
+   <strong>公开依据</strong>
+   <a href="https://patents.google.com/patent/US12025586B2/en" rel="noopener noreferrer" target="_blank">US12025586B2 ↗</a>
+   <p>权利要求 1，检测平台、对置接收器与步骤 (a)–(b)</p>
+   <p>输送系统把电芯送入检测平台。至少一组对置收发器测量透射超声。控制器根据传感信号评估电芯状态，并据此指挥后续输送。</p>
+  </div>
+ </div>
+ <div class="math" data-floor="zero" data-unit=" 个">
+  <div class="top"><strong>假设算例</strong><button type="button" hidden>还原</button></div>
+  <p class="fine">数值仅供演示，不来自专利或实测。改动仅在本页计算。</p>
+  <div class="fields"><label>峰值所需位数<input type="number" id="x00" required disabled min="0" max="100000" step="1" value="8" autocomplete="off" aria-describedby="limits0"></label><label>现有位数<input type="number" id="x01" required disabled min="0" max="100000" step="1" value="5" autocomplete="off" aria-describedby="limits0"></label></div>
+  <small id="limits0">0–100000 · 整数</small>
+  <div class="delta"><span>缺少的缓存位</span><output for="x00 x01">3 个</output></div>
+  <small>峰值所需位数减去现有位数，足够时显示 0。</small>
+ </div>
+</div>
+<p class="step"><b>下次评审前</b>记录所需缓存位的峰值和溢出次数。若只在复测成批到达时溢出，先比较增加缓存位与缩短读数时间的成本。</p>
+<div class="offer">
+ <div><span class="tag">单项目研究包 · US$199 · 一次性</span>
+ <h3>横向比较五条技术路线</h3>
+ <p>对比五个专利族各一篇预选文献，获取双语排序、原文定位、试验计划与咨询清单。支付后可访问 30 天。</p></div>
+ <div><a class="choose" href="/project/?lang=zh&amp;src=decision&amp;topic=battery&amp;priority=performance&amp;secondary=retrofit&amp;stage=production&amp;market=US">查看范围与免费报价 →</a>
+ <p>可调整的预设 · 性能 / 改装兼容 / 生产准备 / 美国</p></div>
+</div>
+</article>
+<article class="result" id="r1" aria-labelledby="title1">
+<div class="split">
+ <div class="source">
+  <h2 id="title1">低信号区会随夹具移动吗？</h2>
+  <p>非接触布置减少接触工装，却要求两组阵列对准。用同一块惰性参考板的模拟数据，对照居中与偏移时的有效像素比例。</p>
+  <div class="citation">
+   <strong>公开依据</strong>
+   <a href="https://patents.google.com/patent/WO2025052491A1/en" rel="noopener noreferrer" target="_blank">WO2025052491A1 ↗</a>
+   <p>权利要求 1–2，阵列 102a 与 102b、节点 106</p>
+   <p>两个匹配的二维阵列分居电池两侧，一侧发射，另一侧接收透射后的衰减信号。显示模块呈现各区域信息。权利要求 2 另加入边缘计算节点。</p>
+  </div>
+ </div>
+ <div class="math" data-floor="none" data-unit=" 个百分点">
+  <div class="top"><strong>假设算例</strong><button type="button" hidden>还原</button></div>
+  <p class="fine">数值仅供演示，不来自专利或实测。改动仅在本页计算。</p>
+  <div class="fields"><label>居中覆盖率 (%)<input type="number" id="x10" required disabled min="0" max="100" step="0.01" value="98" autocomplete="off" aria-describedby="limits1"></label><label>偏移覆盖率 (%)<input type="number" id="x11" required disabled min="0" max="100" step="0.01" value="91" autocomplete="off" aria-describedby="limits1"></label></div>
+  <small id="limits1">0–100 · 最多两位小数</small>
+  <div class="delta"><span>覆盖率下降幅度</span><output for="x10 x11">7 个百分点</output></div>
+  <small>第一项减第二项。负值表示方向相反。</small>
+ </div>
+</div>
+<p class="step"><b>下次评审前</b>用相同的像素判定规则。若低信号区随偏移而移动，先排查夹具公差，再讨论电芯异常。</p>
+<div class="offer">
+ <div><span class="tag">单项目研究包 · US$199 · 一次性</span>
+ <h3>横向比较五条技术路线</h3>
+ <p>对比五个专利族各一篇预选文献，获取双语排序、原文定位、试验计划与咨询清单。支付后可访问 30 天。</p></div>
+ <div><a class="choose" href="/project/?lang=zh&amp;src=decision&amp;topic=battery&amp;priority=retrofit&amp;secondary=performance&amp;stage=prototype&amp;market=US">查看范围与免费报价 →</a>
+ <p>可调整的预设 · 改装兼容 / 性能 / 原型验证 / 美国</p></div>
+</div>
+</article>
+<article class="result" id="r2" aria-labelledby="title2">
+<div class="split">
+ <div class="source">
+  <h2 id="title2">改参照数据，还是改设备？</h2>
+  <p>声波时延会被拿来与参照数据比较。用同一留出批次和独立标注，比较统一参照与按荷电状态分组的参照。</p>
+  <div class="citation">
+   <strong>公开依据</strong>
+   <a href="https://patents.google.com/patent/US10132781B2/en" rel="noopener noreferrer" target="_blank">US10132781B2 ↗</a>
+   <p>权利要求 1、3、5，透射或反射飞行时间与参照数据</p>
+   <p>比较声波穿过电池的时间或对侧回波返回的时间与参考值，据此推断电池特征。荷电状态与健康状态分别出现在从属项。该处声波方法的表述宽于超声。</p>
+  </div>
+ </div>
+ <div class="math" data-floor="none" data-unit=" 件">
+  <div class="top"><strong>假设算例</strong><button type="button" hidden>还原</button></div>
+  <p class="fine">数值仅供演示，不来自专利或实测。改动仅在本页计算。</p>
+  <div class="fields"><label>统一参照 · 误报/千件<input type="number" id="x20" required disabled min="0" max="1000" step="0.01" value="23" autocomplete="off" aria-describedby="limits2"></label><label>分组参照 · 误报/千件<input type="number" id="x21" required disabled min="0" max="1000" step="0.01" value="15" autocomplete="off" aria-describedby="limits2"></label></div>
+  <small id="limits2">0–1000 · 最多两位小数</small>
+  <div class="delta"><span>每千件减少的误报</span><output for="x20 x21">8 件</output></div>
+  <small>第一项减第二项。负值表示方向相反。</small>
+ </div>
+</div>
+<p class="step"><b>下次评审前</b>分别记下每千件误报、漏检和缺少参照的件数。假如误报减少却漏检增加，先保留原方案。没有独立标注时不能评估误报。</p>
+<div class="offer">
+ <div><span class="tag">单项目研究包 · US$199 · 一次性</span>
+ <h3>横向比较五条技术路线</h3>
+ <p>对比五个专利族各一篇预选文献，获取双语排序、原文定位、试验计划与咨询清单。支付后可访问 30 天。</p></div>
+ <div><a class="choose" href="/project/?lang=zh&amp;src=decision&amp;topic=battery&amp;priority=reliability&amp;secondary=cost&amp;stage=review&amp;market=US">查看范围与免费报价 →</a>
+ <p>可调整的预设 · 可靠性 / 成本 / 技术评审 / 美国</p></div>
+</div>
+</article>
+</fieldset>
+<p class="fine note">技术取舍与验证建议来自 IPAgent 的解读。公开文献不代表实施许可。本工具不进行实时全球检索，也不提供法律意见。</p>
+</main>
+<footer><div class="wrap"><strong>BoardX · IPAgent</strong>
+<a href="/evidence/?lang=zh">免费对比工具</a>
+<a href="/decisions/zh/torque/">机器人关节扭矩传感 →</a></div></footer>
+</body>
+</html>
