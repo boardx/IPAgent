@@ -1,0 +1,73 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "ipagent",
+  "minify": true,
+  "main": "src/worker.js",
+  "compatibility_date": "2026-12-24",
+  "workers_dev": true,
+  "preview_urls": false,
+  "vars": {
+    "PROJECT_OPEN": "no",
+    "PROJECT_LINK_ID": "plink_demoproject",
+    "PROJECT_PAY_URL": "https://buy.stripe.com/demoproject",
+    "LINK_ID": "plink_demobundle",
+    "PAY_URL": "https://buy.stripe.com/demobundle",
+    "SHEET_LINK_ID": "plink_demosheet",
+    "SHEET_PAY_URL": "https://buy.stripe.com/demosheet",
+    "BATTERY_LINK_ID": "plink_demobattery",
+    "BATTERY_PAY_URL": "https://buy.stripe.com/demobattery",
+    "TORQUE_LINK_ID": "plink_demotorque",
+    "TORQUE_PAY_URL": "https://buy.stripe.com/demotorque",
+    "RESEARCH_RELEASE": "demo"
+  },
+  "send_email": [
+    {
+      "name": "EMAIL",
+      "allowed_sender_addresses": [
+        "orders@mail.ipagent.boardx.us"
+      ]
+    }
+  ],
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": [
+      "/api/*",
+      "/daily",
+      "/daily/*"
+    ]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "ipagent-data",
+      "database_id": "00000000-0000-4000-8000-000000000000"
+    }
+  ],
+  "triggers": {
+    "crons": [
+      "*/5 * * * *"
+    ]
+  },
+  "ratelimits": [
+    {
+      "name": "FORM_LIMIT",
+      "namespace_id": "2217611",
+      "simple": {
+        "limit": 6,
+        "period": 60
+      }
+    },
+    {
+      "name": "METRIC_LIMIT",
+      "namespace_id": "2217612",
+      "simple": {
+        "limit": 30,
+        "period": 60
+      }
+    }
+  ],
+  "observability": {
+    "enabled": false
+  }
+}

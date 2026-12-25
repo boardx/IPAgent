@@ -1,0 +1,27 @@
+{
+  "name": "ipagent",
+  "private": true,
+  "type": "module",
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "wrangler dev --local --test-scheduled",
+    "test": "node --test test/*.test.mjs",
+    "build": "wrangler deploy --dry-run",
+    "deploy": "wrangler deploy",
+    "types": "wrangler types",
+    "check:live": "node scripts/health.mjs",
+    "test:browser": "node scripts/browser.mjs",
+    "ops": "node scripts/ops.mjs",
+    "ops:cloud": "node scripts/ops-cloud.mjs",
+    "build:ops": "wrangler deploy --dry-run --config wrangler.ops.jsonc",
+    "model": "node scripts/revenue.mjs && node scripts/profit.mjs",
+    "progress": "node scripts/progress.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.66.1",
+    "wrangler": "^4.177.0"
+  },
+  "dependencies": {
+    "stripe": "^23.4.0"
+  }
+}
