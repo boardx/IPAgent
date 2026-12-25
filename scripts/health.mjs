@@ -4,6 +4,8 @@ import {scout} from '../public/match.js';
 import { campaigns } from '../src/campaigns.js';
 import {plans} from '../src/plans.js';
 import {guidePaths} from './guides.mjs';
+import {buildLibrary} from './project-index.mjs';
+import {library} from '../public/patents/library.js';
 const base='https://ipagent.boardx.workers.dev';
 async function get(path){
   const response=await fetch(base+path,{redirect:'error',signal:AbortSignal.timeout(18000)});
@@ -24,6 +26,13 @@ const project=await get('/api/project');
 if(!project.available || project.amount!==19900||project.days!==30||project.topics?.length!==5||
    project.topics.some(t=>t.count!==5||t.records?.some(r=>/DRAFT|TODO/.test(r.title)))||
    project.sample?.topic?.records?.length!==5)issues.push('Review project offering, delivery or snapshot.');
+const coverage=await fetch(base+'/patents/library.js',{redirect:'error',signal:AbortSignal.timeout(18000)});
+if(!coverage.ok||await coverage.text()!==buildLibrary())issues.push('Public source index differs from the fixed research sets.');
+for(const t of library){
+  const offerTopic=project.topics?.find(v=>v.id===t.id);
+  if(!offerTopic||t.records.some((r,i)=>r.id!==offerTopic.records?.[i]?.id||r.url!==offerTopic.records?.[i]?.url))
+    issues.push('Check publication IDs and URLs for '+t.id);
+}
 for(const [id,plan] of Object.entries(plans)){
   const live=offer.plans?.[id];
   if(!live?.available || live.amount!==plan.amount || live.days!==plan.days)issues.push('Check plan '+id);
@@ -44,7 +53,7 @@ for(let i=0;i<paths.length;i+=5)await Promise.all(paths.slice(i,i+5).map(async p
   const content=await res.text();
   if(!res.ok || !content.includes('IPAgent') || /noindex/i.test(res.headers.get('x-robots-tag')||''))issues.push('Check public page '+path);
   if(path.startsWith('/field-notes/') && !content.includes('/research?lang=en'))issues.push('No research link on '+path);
-  if(path==='/' && !content.includes('/patents/home.js'))issues.push('Missing patent search');
+  if(path==='/' && (!content.includes('/patents/home.js')||!content.includes('id="source-match"')))issues.push('Missing patent search or scope check');
   if(path.startsWith('/decisions/')&&(!content.includes('src=decision')||
       !content.includes('https://patents.google.com/patent/')||!content.includes('199')))issues.push('Missing interactive review '+path);
   if(path==='/project/' && (!content.includes('199')||!content.includes('app.js')))issues.push('Missing project client');
