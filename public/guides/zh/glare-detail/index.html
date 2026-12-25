@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer">
+<title>眩光下图像能分辨划痕吗？ | IPAgent</title>
+<meta name="description" content="NASA 收录了减少窗口反射的照明方案、测量成像传递特性的靶标和适应操作限制的相机组件。几何关系只能估算采样情况。">
+<link rel="canonical" href="https://ipagent.boardx.workers.dev/guides/zh/glare-detail/">
+<link rel="alternate" hreflang="en" href="https://ipagent.boardx.workers.dev/guides/glare-detail/"><link rel="alternate" hreflang="zh" href="https://ipagent.boardx.workers.dev/guides/zh/glare-detail/">
+<link rel="alternate" type="application/rss+xml" title="IPAgent" href="/guides/zh/feed.xml">
+<link rel="icon" href="/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/guides/style.css"><script type="module" src="/guides/reader.js"></script></head>
+<body><header><nav>
+<a class="brand" href="/?lang=zh"><img src="/mark.svg" width="28" height="28" alt="">IPAgent <small>by BoardX</small></a>
+<a href="/guides/zh/">全部手册</a>
+<a href="/plans/?lang=zh">价格</a>
+<a id="alternate" href="/guides/glare-detail/" lang="en" hreflang="en">English</a></nav></header>
+<main><section class="intro">
+<div><div class="kicker">07 &nbsp; / &nbsp; 测量评估 &nbsp; / &nbsp; 机器视觉集成商</div>
+<h1>眩光下图像能分辨划痕吗？</h1><p>NASA 收录了减少窗口反射的照明方案、测量成像传递特性的靶标和适应操作限制的相机组件。几何关系只能估算采样情况。</p></div><img src="/art/sensor.svg" alt="" width="150" height="120"></section>
+<div class="frame"><article>
+<div class="toolbar"><h2>代入你的数据</h2><button type="button" id="reset" hidden>恢复示例</button></div>
+<p class="fine">输入值为假设示例，仅在当前页面计算，不代表 NASA 技术实测性能。</p>
+<div id="numbers" data-rule="glare-detail"><label><span><b>A</b>横向像素数</span><input type="number" autocomplete="off" step="1" min="1" max="1000000000" required value="2400" readonly></label><label><span><b>B</b>视场宽度（mm）</span><input type="number" autocomplete="off" step="any" min="0.000001" max="1000000000" required value="120" readonly></label><label><span><b>C</b>划痕宽度（mm）</span><input type="number" autocomplete="off" step="any" min="0.000001" max="1000000000" required value="0.15" readonly></label></div>
+<div class="answer"><span>划痕名义像素宽度</span><output id="answer" data-unit="像素">3 像素</output>
+<code>A × C ÷ B</code></div>
+<h2>下一步怎么验证</h2><p>将带已知划痕的试片分别置于中央和边缘，在不同照明角度统计漏检。眩光冲淡对比度时，跨越多个像素的划痕也可能消失。</p>
+<div id="tools" hidden><button id="copy" type="button">复制手册链接</button>
+<button type="button" id="print">打印 / PDF</button>
+<span role="status" id="message"></span></div></article>
+<aside><div class="kicker">NASA 技术原文</div>
+<ol><li><a href="https://technology.nasa.gov/patent/LAR-TOPS-347" target="_blank" rel="noreferrer"><small>LAR-TOPS-347 ↗</small><span lang="en">Reflection-Reducing Imaging System for Machine Vision Applications</span></a></li><li><a href="https://technology.nasa.gov/patent/LAR-TOPS-398" target="_blank" rel="noreferrer"><small>LAR-TOPS-398 ↗</small><span lang="en">Multi-Edge Slant Target for Non-Localized MTF Measurement</span></a></li><li><a href="https://technology.nasa.gov/patent/MFS-TOPS-133" target="_blank" rel="noreferrer"><small>MFS-TOPS-133 ↗</small><span lang="en">Adaptive Camera Assembly</span></a></li></ol>
+<div class="fine">目录快照 2026-12-24</div>
+<div class="handoff"><h2>对比这三项技术</h2>
+<p>将三个编号带入免费预览。生成自选工作表需一次支付 49 美元，提供 7 天访问。</p>
+<a class="button" id="workbook" href="/workbook/?ids=LAR-TOPS-347,LAR-TOPS-398,MFS-TOPS-133&amp;lang=zh">打开工作表 →</a></div>
+</aside></div>
+<a class="more" href="/guides/zh/fiber-storage/"><small>相关手册</small><span>光纤传感试验会装满记录仪吗？ →</span></a></main>
+<footer><div>BoardX 独立分析。TOPS 编号对应技术目录条目，许可与专利状态需另行核实。</div>
+<a href="/guides/zh/feed.xml">RSS</a></footer></body></html>
