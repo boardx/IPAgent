@@ -1,0 +1,10 @@
+#ip-feedback{display:block;background:#f3f6f1;border:1px solid #c4d3ca;border-radius:12px;padding:17px;color:#1e3531;font:14px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;margin:14px 0;max-width:100%}
+#ip-feedback strong{display:block;margin:14px 0 5px}
+#ip-feedback p{margin:0;color:#445a52;font-size:14px}
+#ip-feedback button{height:auto;max-width:100%;min-width:0;white-space:normal;display:inline-block;text-align:start;font-size:14px;padding:8px 10px;margin:0 5px 5px 0;background:white;border:1px solid #8a9e92;border-radius:8px;color:#194035}
+#ip-feedback button:hover{background:#dce9e1}
+#ip-feedback button:disabled{opacity:.65;cursor:default}
+#ip-feedback span{display:block}
+#ip-feedback #exploreProject{display:inline-block;margin:.5rem 0;color:#104b40;font-weight:650;text-decoration:underline;text-underline-offset:.2em}
+#ip-feedback[hidden]{display:none}
+@media print{#ip-feedback{display:none}}
