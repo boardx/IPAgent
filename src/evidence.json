@@ -1,0 +1,300 @@
+{
+  "battery": [
+    {
+      "id": "LAR-TOPS-395",
+      "role": "direct",
+      "title": {
+        "en": "Map internal changes with ultrasonic resonance",
+        "zh": "用超声共振绘制电芯内部变化"
+      },
+      "fact": {
+        "en": "NASA describes direct-contact and water-column scans. A related bench study mapped changes in cells seeded with lithium chips to simulate plating. The listing cites detection below 500 µm.",
+        "zh": "NASA 介绍了接触式与水柱耦合两种扫描方式。相关台架研究在放入锂片模拟析锂的电芯上定位了结构变化。技术页称可检出小于 500 微米的缺陷。"
+      },
+      "gap": {
+        "en": "A reported feature size alone cannot establish detection probability for naturally occurring defects. Field accuracy, false rejects and full-cell scan time remain open.",
+        "zh": "仅凭所报缺陷尺寸无法推断真实缺陷的检出概率。仍缺实际工况下的定位精度、误剔率和整芯扫描用时。"
+      },
+      "test": {
+        "en": "Ask for blinded results grouped by cell format and defect class. Advance to an inline evaluation only if position error, false rejects and total cycle time meet the line’s limits. Otherwise assess offline sampling.",
+        "zh": "索取按电芯形态和缺陷类型分组的盲测数据。仅当定位误差、误剔率和总节拍都满足产线要求时，才进入在线评估。否则评估离线抽检。"
+      },
+      "sources": [
+        {
+          "label": "NASA T2 · LAR-20376-1",
+          "url": "https://technology.nasa.gov/patent/LAR-TOPS-395"
+        },
+        {
+          "label": "NTRS 20230002031 · Ultrasonic battery inspection",
+          "url": "https://ntrs.nasa.gov/citations/20230002031"
+        }
+      ],
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "LAR-TOPS-378",
+      "role": "direct",
+      "title": {
+        "zh": "示例 · 技术目录 LAR-TOPS-378",
+        "en": "Demo · Fingerprinting for Rapid Battery Inspection (LAR-TOPS-378)"
+      },
+      "fact": {
+        "zh": "示例 · 请在 NASA 目录核对 LAR-TOPS-378 的公开摘要。",
+        "en": "Demo · The NASA catalog includes a public summary for LAR-TOPS-378."
+      },
+      "gap": {
+        "zh": "示例 · 这个指标是否仅指图像拼接？",
+        "en": "Demo · Does this metric cover image assembly only?"
+      },
+      "test": {
+        "zh": "示例 · 为 LAR-TOPS-378 列出一项可测量的指标和一个对照方案。",
+        "en": "Demo · List one measurable outcome and a comparison design for LAR-TOPS-378."
+      },
+      "sources": [
+        {
+          "label": "NASA T2 · LAR-20275-1",
+          "url": "https://technology.nasa.gov/patent/LAR-TOPS-378"
+        },
+        {
+          "label": "NTRS 20230001996 · Multimodal image registration",
+          "url": "https://ntrs.nasa.gov/citations/20230001996"
+        }
+      ],
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "MSC-TOPS-40",
+      "role": "adjacent",
+      "title": {
+        "zh": "示例 · 技术目录 MSC-TOPS-40",
+        "en": "Demo · Battery Management System (MSC-TOPS-40)"
+      },
+      "fact": {
+        "zh": "示例 · 请在 NASA 目录核对 MSC-TOPS-40 的公开摘要。",
+        "en": "Demo · The NASA catalog includes a public summary for MSC-TOPS-40."
+      },
+      "gap": {
+        "zh": "示例 · 应用条件是否与 MSC-TOPS-40 的公开说明一致？",
+        "en": "Demo · Do the operating conditions match the description of MSC-TOPS-40?"
+      },
+      "test": {
+        "zh": "示例 · 为 MSC-TOPS-40 列出一项可测量的指标和一个对照方案。",
+        "en": "Demo · List one measurable outcome and a comparison design for MSC-TOPS-40."
+      },
+      "sources": [
+        {
+          "label": "NASA T2 · US 8,183,870 / 8,570,047",
+          "url": "https://technology.nasa.gov/patent/MSC-TOPS-40"
+        },
+        {
+          "label": "NTRS 20230002031 · Electrical screening limitations",
+          "url": "https://ntrs.nasa.gov/citations/20230002031"
+        }
+      ],
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "MSC-TOPS-77",
+      "role": "control",
+      "title": {
+        "zh": "示例 · 技术目录 MSC-TOPS-77",
+        "en": "Demo · Li-ion Cell Calorimeter (MSC-TOPS-77)"
+      },
+      "fact": {
+        "zh": "示例 · 请在 NASA 目录核对 MSC-TOPS-77 的公开摘要。",
+        "en": "Demo · The NASA catalog includes a public summary for MSC-TOPS-77."
+      },
+      "gap": {
+        "zh": "示例 · 应用条件是否与 MSC-TOPS-77 的公开说明一致？",
+        "en": "Demo · Do the operating conditions match the description of MSC-TOPS-77?"
+      },
+      "test": {
+        "zh": "示例 · 为 MSC-TOPS-77 列出一项可测量的指标和一个对照方案。",
+        "en": "Demo · List one measurable outcome and a comparison design for MSC-TOPS-77."
+      },
+      "sources": [
+        {
+          "label": "NASA T2 · US 11,201,358",
+          "url": "https://technology.nasa.gov/patent/MSC-TOPS-77"
+        },
+        {
+          "label": "NTRS 20205010312 · Battery Failure Databank",
+          "url": "https://ntrs.nasa.gov/citations/20205010312"
+        }
+      ],
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "MSC-TOPS-140",
+      "role": "adjacent",
+      "title": {
+        "zh": "示例 · 技术目录 MSC-TOPS-140",
+        "en": "Demo · Adaptive Pouch Cell Chamber (MSC-TOPS-140)"
+      },
+      "fact": {
+        "zh": "示例 · 请在 NASA 目录核对 MSC-TOPS-140 的公开摘要。",
+        "en": "Demo · The NASA catalog includes a public summary for MSC-TOPS-140."
+      },
+      "gap": {
+        "zh": "示例 · 如何对照旧方案的结果？",
+        "en": "Demo · What would make a comparison with the predecessor fair?"
+      },
+      "test": {
+        "zh": "示例 · 为 MSC-TOPS-140 列出一项可测量的指标和一个对照方案。",
+        "en": "Demo · List one measurable outcome and a comparison design for MSC-TOPS-140."
+      },
+      "sources": [
+        {
+          "label": "NASA T2 · MSC-27602-1",
+          "url": "https://technology.nasa.gov/patent/MSC-TOPS-140"
+        }
+      ],
+      "checked": "2026-12-24"
+    }
+  ],
+  "torque": [
+    {
+      "id": "MSC-TOPS-81",
+      "role": "direct",
+      "title": {
+        "en": "Fit a split-ring optical sensor to a limited-travel joint",
+        "zh": "为有限行程关节筛选开口环光学传感器"
+      },
+      "fact": {
+        "en": "Two optical readers track the relative motion of two coplanar arcs. NASA limits this arrangement to 180° and describes a third arc and reader as a route to 360° coverage.",
+        "zh": "两个光学读头跟踪两段共面弧的相对运动。NASA 将该配置的行程限定为 180°，另提出增加第三段弧和读头以覆盖 360°。"
+      },
+      "gap": {
+        "en": "A 150° requirement leaves 30° of total nominal margin before tolerances. The page does not establish clearance at each end, installed height, calibrated torque error or continuous rotation through zero.",
+        "zh": "若要求总行程 150°，扣除公差前的名义总余量为 30°。两端各自余量、安装总高度、扭矩标定误差和连续跨零表现尚不明确。"
+      },
+      "test": {
+        "en": "Request a drawing including reader mounts and cables, plus bidirectional torque residuals over the full stroke. Hold any continuous-turn project until a three-reader prototype demonstrates repeatable output through the transition.",
+        "zh": "索取含读头支架和线缆的尺寸图，以及全行程双向扭矩标定残差。连续旋转项目须先取得三读头样机跨零重复性数据，再继续评估。"
+      },
+      "sources": [
+        {
+          "label": "NASA T2 · US 10,293,481",
+          "url": "https://technology.nasa.gov/patent/MSC-TOPS-81"
+        }
+      ],
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "MSC-TOPS-101",
+      "role": "direct",
+      "title": {
+        "zh": "示例 · 技术目录 MSC-TOPS-101",
+        "en": "Demo · Advanced Humanoid Robotic Arm Technologies (MSC-TOPS-101)"
+      },
+      "fact": {
+        "zh": "示例 · 请在 NASA 目录核对 MSC-TOPS-101 的公开摘要。",
+        "en": "Demo · The NASA catalog includes a public summary for MSC-TOPS-101."
+      },
+      "gap": {
+        "zh": "示例 · 10 kHz 采样频率能否说明控制回路的带宽？",
+        "en": "Demo · Can a 10 kHz sample rate establish control loop bandwidth?"
+      },
+      "test": {
+        "zh": "示例 · 为 MSC-TOPS-101 列出一项可测量的指标和一个对照方案。",
+        "en": "Demo · List one measurable outcome and a comparison design for MSC-TOPS-101."
+      },
+      "sources": [
+        {
+          "label": "NASA T2 · R2 arm assembly",
+          "url": "https://technology.nasa.gov/patent/MSC-TOPS-101"
+        },
+        {
+          "label": "NTRS 20120016330 · US 8,291,788",
+          "url": "https://ntrs.nasa.gov/citations/20120016330"
+        }
+      ],
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "MSC-TOPS-104",
+      "role": "adjacent",
+      "title": {
+        "zh": "示例 · 技术目录 MSC-TOPS-104",
+        "en": "Demo · Advanced Robotic Sensing Technologies (MSC-TOPS-104)"
+      },
+      "fact": {
+        "zh": "示例 · 请在 NASA 目录核对 MSC-TOPS-104 的公开摘要。",
+        "en": "Demo · The NASA catalog includes a public summary for MSC-TOPS-104."
+      },
+      "gap": {
+        "zh": "示例 · 两个传感器的测量范围是否重叠？",
+        "en": "Demo · Do the measurement ranges overlap?"
+      },
+      "test": {
+        "zh": "示例 · 为 MSC-TOPS-104 列出一项可测量的指标和一个对照方案。",
+        "en": "Demo · List one measurable outcome and a comparison design for MSC-TOPS-104."
+      },
+      "sources": [
+        {
+          "label": "NASA T2 · R2 sensing portfolio",
+          "url": "https://technology.nasa.gov/patent/MSC-TOPS-104"
+        },
+        {
+          "label": "NTRS 20110023122 · R2 hand architecture",
+          "url": "https://ntrs.nasa.gov/citations/20110023122"
+        }
+      ],
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "MSC-TOPS-76",
+      "role": "adjacent",
+      "title": {
+        "zh": "示例 · 技术目录 MSC-TOPS-76",
+        "en": "Demo · Precision Low Speed Motor Controller (MSC-TOPS-76)"
+      },
+      "fact": {
+        "zh": "示例 · 请在 NASA 目录核对 MSC-TOPS-76 的公开摘要。",
+        "en": "Demo · The NASA catalog includes a public summary for MSC-TOPS-76."
+      },
+      "gap": {
+        "zh": "示例 · 应用条件是否与 MSC-TOPS-76 的公开说明一致？",
+        "en": "Demo · Do the operating conditions match the description of MSC-TOPS-76?"
+      },
+      "test": {
+        "zh": "示例 · 为 MSC-TOPS-76 列出一项可测量的指标和一个对照方案。",
+        "en": "Demo · List one measurable outcome and a comparison design for MSC-TOPS-76."
+      },
+      "sources": [
+        {
+          "label": "NASA T2 · US 10,884,012",
+          "url": "https://technology.nasa.gov/patent/MSC-TOPS-76"
+        }
+      ],
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "GSC-TOPS-351",
+      "role": "control",
+      "title": {
+        "zh": "示例 · 技术目录 GSC-TOPS-351",
+        "en": "Demo · New motors for next-generation in-space servicing (GSC-TOPS-351)"
+      },
+      "fact": {
+        "zh": "示例 · 请在 NASA 目录核对 GSC-TOPS-351 的公开摘要。",
+        "en": "Demo · The NASA catalog includes a public summary for GSC-TOPS-351."
+      },
+      "gap": {
+        "zh": "示例 · 应用条件是否与 GSC-TOPS-351 的公开说明一致？",
+        "en": "Demo · Do the operating conditions match the description of GSC-TOPS-351?"
+      },
+      "test": {
+        "zh": "示例 · 为 GSC-TOPS-351 列出一项可测量的指标和一个对照方案。",
+        "en": "Demo · List one measurable outcome and a comparison design for GSC-TOPS-351."
+      },
+      "sources": [
+        {
+          "label": "NASA T2 · GSC-16872-1",
+          "url": "https://technology.nasa.gov/patent/GSC-TOPS-351"
+        }
+      ],
+      "checked": "2026-12-24"
+    }
+  ]
+}
