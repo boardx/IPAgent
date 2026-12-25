@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer">
+<title>When is a print defect caught early enough? | IPAgent</title>
+<meta name="description" content="NASA lists camera-based dimensional checks, a powder-bed defect prediction method and transient thermal imaging. A final defect map can arrive too late to free a machine.">
+<link rel="canonical" href="https://ipagent.boardx.workers.dev/guides/print-intervention/">
+<link rel="alternate" hreflang="en" href="https://ipagent.boardx.workers.dev/guides/print-intervention/"><link rel="alternate" hreflang="zh" href="https://ipagent.boardx.workers.dev/guides/zh/print-intervention/">
+<link rel="alternate" type="application/rss+xml" title="IPAgent" href="/guides/feed.xml">
+<link rel="icon" href="/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/guides/style.css"><script type="module" src="/guides/reader.js"></script></head>
+<body><header><nav>
+<a class="brand" href="/?lang=en"><img src="/mark.svg" width="28" height="28" alt="">IPAgent <small>by BoardX</small></a>
+<a href="/guides/">All guides</a>
+<a href="/plans/?lang=en">Plans</a>
+<a id="alternate" href="/guides/zh/print-intervention/" lang="zh" hreflang="zh">中文</a></nav></header>
+<main><section class="intro">
+<div><div class="kicker">02 &nbsp; / &nbsp; Manufacturing &nbsp; / &nbsp; Print shop owner</div>
+<h1>When is a print defect caught early enough?</h1><p>NASA lists camera-based dimensional checks, a powder-bed defect prediction method and transient thermal imaging. A final defect map can arrive too late to free a machine.</p></div><img src="/art/materials.svg" alt="" width="150" height="120"></section>
+<div class="frame"><article>
+<div class="toolbar"><h2>Try your numbers</h2><button type="button" id="reset" hidden>Reset example</button></div>
+<p class="fine">The inputs are hypothetical. They stay in this tab and do not describe NASA performance.</p>
+<div id="numbers" data-rule="print-intervention"><label><span><b>A</b>Planned hours per build</span><input type="number" autocomplete="off" step="any" min="0.000001" max="1000000000" required value="12" readonly></label><label><span><b>B</b>Decision at hour</span><input type="number" autocomplete="off" step="any" min="0" max="1000000000" required value="7.5" readonly></label><label><span><b>C</b>Confirmed failed jobs</span><input type="number" autocomplete="off" step="1" min="0" max="1000000000" required value="4" readonly></label></div>
+<div class="answer"><span>Machine time potentially freed</span><output id="answer" data-unit="h">18 h</output>
+<code>(A − B) × C</code></div>
+<h2>Before you decide</h2><p>Replay failed jobs against their final inspections. Use the first actionable alarm for each confirmed failure. Subtract time spent on false stops before pricing a trial.</p>
+<div id="tools" hidden><button id="copy" type="button">Copy guide link</button>
+<button type="button" id="print">Print / PDF</button>
+<span role="status" id="message"></span></div></article>
+<aside><div class="kicker">NASA source records</div>
+<ol><li><a href="https://technology.nasa.gov/patent/MFS-TOPS-70" target="_blank" rel="noreferrer"><small>MFS-TOPS-70 ↗</small><span lang="en">Interim, In Situ Additive Manufacturing Inspection</span></a></li><li><a href="https://technology.nasa.gov/patent/LAR-TOPS-406" target="_blank" rel="noreferrer"><small>LAR-TOPS-406 ↗</small><span lang="en">Predicting Defects in Additive Manufacturing</span></a></li><li><a href="https://technology.nasa.gov/patent/LAR-TOPS-265" target="_blank" rel="noreferrer"><small>LAR-TOPS-265 ↗</small><span lang="en">In-situ Characterization and Inspection of Additive Manufacturing Deposits using Transient Infrared Thermography</span></a></li></ol>
+<div class="fine">Catalog snapshot 2026-12-24</div>
+<div class="handoff"><h2>Compare these three</h2>
+<p>Open the free preview with these IDs. A custom worksheet costs $49 once and includes seven days of access.</p>
+<a class="button" id="workbook" href="/workbook/?ids=MFS-TOPS-70,LAR-TOPS-406,LAR-TOPS-265&amp;lang=en">Open workbook →</a></div>
+</aside></div>
+<a class="more" href="/guides/cure-window/"><small>Related guide</small><span>Will cure monitoring capture a short transition? →</span></a></main>
+<footer><div>Independent analysis by BoardX. TOPS IDs identify technology listings. Licensing and patent status require separate review.</div>
+<a href="/guides/feed.xml">RSS</a></footer></body></html>

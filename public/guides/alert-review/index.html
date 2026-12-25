@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer">
+<title>Can a small team keep up with sensor alerts? | IPAgent</title>
+<meta name="description" content="NASA lists a check for installed accelerometers, a system that learns normal patterns and a tool for interpreting deviation scores. Equipment trouble and a faulty sensor may generate similar tickets.">
+<link rel="canonical" href="https://ipagent.boardx.workers.dev/guides/alert-review/">
+<link rel="alternate" hreflang="en" href="https://ipagent.boardx.workers.dev/guides/alert-review/"><link rel="alternate" hreflang="zh" href="https://ipagent.boardx.workers.dev/guides/zh/alert-review/">
+<link rel="alternate" type="application/rss+xml" title="IPAgent" href="/guides/feed.xml">
+<link rel="icon" href="/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/guides/style.css"><script type="module" src="/guides/reader.js"></script></head>
+<body><header><nav>
+<a class="brand" href="/?lang=en"><img src="/mark.svg" width="28" height="28" alt="">IPAgent <small>by BoardX</small></a>
+<a href="/guides/">All guides</a>
+<a href="/plans/?lang=en">Plans</a>
+<a id="alternate" href="/guides/zh/alert-review/" lang="zh" hreflang="zh">中文</a></nav></header>
+<main><section class="intro">
+<div><div class="kicker">20 &nbsp; / &nbsp; Operations &nbsp; / &nbsp; Maintenance software founder</div>
+<h1>Can a small team keep up with sensor alerts?</h1><p>NASA lists a check for installed accelerometers, a system that learns normal patterns and a tool for interpreting deviation scores. Equipment trouble and a faulty sensor may generate similar tickets.</p></div><img src="/art/sensor.svg" alt="" width="150" height="120"></section>
+<div class="frame"><article>
+<div class="toolbar"><h2>Try your numbers</h2><button type="button" id="reset" hidden>Reset example</button></div>
+<p class="fine">The inputs are hypothetical. They stay in this tab and do not describe NASA performance.</p>
+<div id="numbers" data-rule="alert-review"><label><span><b>A</b>Alerts per shift</span><input type="number" autocomplete="off" step="1" min="1" max="1000000000" required value="96" readonly></label><label><span><b>B</b>Confirmed duplicates</span><input type="number" autocomplete="off" step="1" min="0" max="1000000000" required value="36" readonly></label><label><span><b>C</b>Minutes per unique case</span><input type="number" autocomplete="off" step="any" min="0.000001" max="1000000000" required value="4" readonly></label></div>
+<div class="answer"><span>Review hours per shift</span><output id="answer" data-unit="h">4 h</output>
+<code>(A − B) × C ÷ 60</code></div>
+<h2>Before you decide</h2><p>Count duplicate alerts only after linking them to the same incident. Compare the remaining review hours with staffed hours. Audit a sample of merged cases for unrelated faults.</p>
+<div id="tools" hidden><button id="copy" type="button">Copy guide link</button>
+<button type="button" id="print">Print / PDF</button>
+<span role="status" id="message"></span></div></article>
+<aside><div class="kicker">NASA source records</div>
+<ol><li><a href="https://technology.nasa.gov/patent/SSC-TOPS-1" target="_blank" rel="noreferrer"><small>SSC-TOPS-1 ↗</small><span lang="en">In Situ Performance Monitoring of Piezoelectric Sensors and Accelerometers</span></a></li><li><a href="https://technology.nasa.gov/patent/TOP2-175" target="_blank" rel="noreferrer"><small>TOP2-175 ↗</small><span lang="en">Inductive Monitoring System</span></a></li><li><a href="https://technology.nasa.gov/patent/TOP2-306" target="_blank" rel="noreferrer"><small>TOP2-306 ↗</small><span lang="en">Meta Monitoring System (MMS)</span></a></li></ol>
+<div class="fine">Catalog snapshot 2026-12-24</div>
+<div class="handoff"><h2>Compare these three</h2>
+<p>Open the free preview with these IDs. A custom worksheet costs $49 once and includes seven days of access.</p>
+<a class="button" id="workbook" href="/workbook/?ids=SSC-TOPS-1,TOP2-175,TOP2-306&amp;lang=en">Open workbook →</a></div>
+</aside></div>
+<a class="more" href="/guides/rfid-audit/"><small>Related guide</small><span>How much manual work follows an RFID scan? →</span></a></main>
+<footer><div>Independent analysis by BoardX. TOPS IDs identify technology listings. Licensing and patent status require separate review.</div>
+<a href="/guides/feed.xml">RSS</a></footer></body></html>

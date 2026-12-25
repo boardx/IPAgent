@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer">
+<title>Will a scratch survive glare and sampling? | IPAgent</title>
+<meta name="description" content="NASA describes illumination to reduce window reflections, a target for measuring image transfer and a camera assembly for difficult handling conditions. Geometry alone gives a sampling estimate.">
+<link rel="canonical" href="https://ipagent.boardx.workers.dev/guides/glare-detail/">
+<link rel="alternate" hreflang="en" href="https://ipagent.boardx.workers.dev/guides/glare-detail/"><link rel="alternate" hreflang="zh" href="https://ipagent.boardx.workers.dev/guides/zh/glare-detail/">
+<link rel="alternate" type="application/rss+xml" title="IPAgent" href="/guides/feed.xml">
+<link rel="icon" href="/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/guides/style.css"><script type="module" src="/guides/reader.js"></script></head>
+<body><header><nav>
+<a class="brand" href="/?lang=en"><img src="/mark.svg" width="28" height="28" alt="">IPAgent <small>by BoardX</small></a>
+<a href="/guides/">All guides</a>
+<a href="/plans/?lang=en">Plans</a>
+<a id="alternate" href="/guides/zh/glare-detail/" lang="zh" hreflang="zh">中文</a></nav></header>
+<main><section class="intro">
+<div><div class="kicker">07 &nbsp; / &nbsp; Measurement &nbsp; / &nbsp; Machine vision integrator</div>
+<h1>Will a scratch survive glare and sampling?</h1><p>NASA describes illumination to reduce window reflections, a target for measuring image transfer and a camera assembly for difficult handling conditions. Geometry alone gives a sampling estimate.</p></div><img src="/art/sensor.svg" alt="" width="150" height="120"></section>
+<div class="frame"><article>
+<div class="toolbar"><h2>Try your numbers</h2><button type="button" id="reset" hidden>Reset example</button></div>
+<p class="fine">The inputs are hypothetical. They stay in this tab and do not describe NASA performance.</p>
+<div id="numbers" data-rule="glare-detail"><label><span><b>A</b>Horizontal pixels</span><input type="number" autocomplete="off" step="1" min="1" max="1000000000" required value="2400" readonly></label><label><span><b>B</b>Field width in mm</span><input type="number" autocomplete="off" step="any" min="0.000001" max="1000000000" required value="120" readonly></label><label><span><b>C</b>Scratch width in mm</span><input type="number" autocomplete="off" step="any" min="0.000001" max="1000000000" required value="0.15" readonly></label></div>
+<div class="answer"><span>Nominal pixels across scratch</span><output id="answer" data-unit="px">3 px</output>
+<code>A × C ÷ B</code></div>
+<h2>Before you decide</h2><p>Place a marked coupon at the center and edges. Count misses at multiple lighting angles. Even a mark spanning several pixels can disappear when glare washes out contrast.</p>
+<div id="tools" hidden><button id="copy" type="button">Copy guide link</button>
+<button type="button" id="print">Print / PDF</button>
+<span role="status" id="message"></span></div></article>
+<aside><div class="kicker">NASA source records</div>
+<ol><li><a href="https://technology.nasa.gov/patent/LAR-TOPS-347" target="_blank" rel="noreferrer"><small>LAR-TOPS-347 ↗</small><span lang="en">Reflection-Reducing Imaging System for Machine Vision Applications</span></a></li><li><a href="https://technology.nasa.gov/patent/LAR-TOPS-398" target="_blank" rel="noreferrer"><small>LAR-TOPS-398 ↗</small><span lang="en">Multi-Edge Slant Target for Non-Localized MTF Measurement</span></a></li><li><a href="https://technology.nasa.gov/patent/MFS-TOPS-133" target="_blank" rel="noreferrer"><small>MFS-TOPS-133 ↗</small><span lang="en">Adaptive Camera Assembly</span></a></li></ol>
+<div class="fine">Catalog snapshot 2026-12-24</div>
+<div class="handoff"><h2>Compare these three</h2>
+<p>Open the free preview with these IDs. A custom worksheet costs $49 once and includes seven days of access.</p>
+<a class="button" id="workbook" href="/workbook/?ids=LAR-TOPS-347,LAR-TOPS-398,MFS-TOPS-133&amp;lang=en">Open workbook →</a></div>
+</aside></div>
+<a class="more" href="/guides/fiber-storage/"><small>Related guide</small><span>Will a fiber sensing trial fit the recorder? →</span></a></main>
+<footer><div>Independent analysis by BoardX. TOPS IDs identify technology listings. Licensing and patent status require separate review.</div>
+<a href="/guides/feed.xml">RSS</a></footer></body></html>

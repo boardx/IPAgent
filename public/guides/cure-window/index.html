@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer">
+<title>Will cure monitoring capture a short transition? | IPAgent</title>
+<meta name="description" content="One NASA approach scans for defects during cure. A second reports a guided-wave change near vitrification. AERoBOND concerns how structures are made. A transition in a waveform alone cannot locate a void.">
+<link rel="canonical" href="https://ipagent.boardx.workers.dev/guides/cure-window/">
+<link rel="alternate" hreflang="en" href="https://ipagent.boardx.workers.dev/guides/cure-window/"><link rel="alternate" hreflang="zh" href="https://ipagent.boardx.workers.dev/guides/zh/cure-window/">
+<link rel="alternate" type="application/rss+xml" title="IPAgent" href="/guides/feed.xml">
+<link rel="icon" href="/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/guides/style.css"><script type="module" src="/guides/reader.js"></script></head>
+<body><header><nav>
+<a class="brand" href="/?lang=en"><img src="/mark.svg" width="28" height="28" alt="">IPAgent <small>by BoardX</small></a>
+<a href="/guides/">All guides</a>
+<a href="/plans/?lang=en">Plans</a>
+<a id="alternate" href="/guides/zh/cure-window/" lang="zh" hreflang="zh">中文</a></nav></header>
+<main><section class="intro">
+<div><div class="kicker">03 &nbsp; / &nbsp; Manufacturing &nbsp; / &nbsp; Composite process engineer</div>
+<h1>Will cure monitoring capture a short transition?</h1><p>One NASA approach scans for defects during cure. A second reports a guided-wave change near vitrification. AERoBOND concerns how structures are made. A transition in a waveform alone cannot locate a void.</p></div><img src="/art/materials.svg" alt="" width="150" height="120"></section>
+<div class="frame"><article>
+<div class="toolbar"><h2>Try your numbers</h2><button type="button" id="reset" hidden>Reset example</button></div>
+<p class="fine">The inputs are hypothetical. They stay in this tab and do not describe NASA performance.</p>
+<div id="numbers" data-rule="cure-window"><label><span><b>A</b>Window in minutes</span><input type="number" autocomplete="off" step="any" min="0.000001" max="1000000000" required value="10" readonly></label><label><span><b>B</b>Samples including endpoints</span><input type="number" autocomplete="off" step="1" min="1" max="1000000000" required value="31" readonly></label></div>
+<div class="answer"><span>Uniform sample interval</span><output id="answer" data-unit="s">20 s</output>
+<code>60 × A ÷ (B − 1)</code></div>
+<h2>Before you decide</h2><p>Include both endpoints. Compare the largest actual timestamp gap with the shortest event of interest. Pair the waveform with an independent inspection of the same laminate.</p>
+<div id="tools" hidden><button id="copy" type="button">Copy guide link</button>
+<button type="button" id="print">Print / PDF</button>
+<span role="status" id="message"></span></div></article>
+<aside><div class="kicker">NASA source records</div>
+<ol><li><a href="https://technology.nasa.gov/patent/LAR-TOPS-327" target="_blank" rel="noreferrer"><small>LAR-TOPS-327 ↗</small><span lang="en">System for In-situ Defect Detection in Composites During Cure</span></a></li><li><a href="https://technology.nasa.gov/patent/LAR-TOPS-271" target="_blank" rel="noreferrer"><small>LAR-TOPS-271 ↗</small><span lang="en">Automated Guided Wave System for In-process Cure Monitoring of CFRP Composite Laminates</span></a></li><li><a href="https://technology.nasa.gov/patent/LAR-TOPS-357" target="_blank" rel="noreferrer"><small>LAR-TOPS-357 ↗</small><span lang="en">AERoBOND: Large-scale Composite Manufacturing</span></a></li></ol>
+<div class="fine">Catalog snapshot 2026-12-24</div>
+<div class="handoff"><h2>Compare these three</h2>
+<p>Open the free preview with these IDs. A custom worksheet costs $49 once and includes seven days of access.</p>
+<a class="button" id="workbook" href="/workbook/?ids=LAR-TOPS-327,LAR-TOPS-271,LAR-TOPS-357&amp;lang=en">Open workbook →</a></div>
+</aside></div>
+<a class="more" href="/guides/solar-yield/"><small>Related guide</small><span>What does one accepted solar unit cost? →</span></a></main>
+<footer><div>Independent analysis by BoardX. TOPS IDs identify technology listings. Licensing and patent status require separate review.</div>
+<a href="/guides/feed.xml">RSS</a></footer></body></html>

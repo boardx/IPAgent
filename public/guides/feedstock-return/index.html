@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer">
+<title>How much fresh feedstock does a repeat batch need? | IPAgent</title>
+<meta name="description" content="NASA describes recyclable feedstocks, contact-free support for overhangs and process metrics. Their relevance differs by printing process. Material recovery and eligibility for reuse need separate records.">
+<link rel="canonical" href="https://ipagent.boardx.workers.dev/guides/feedstock-return/">
+<link rel="alternate" hreflang="en" href="https://ipagent.boardx.workers.dev/guides/feedstock-return/"><link rel="alternate" hreflang="zh" href="https://ipagent.boardx.workers.dev/guides/zh/feedstock-return/">
+<link rel="alternate" type="application/rss+xml" title="IPAgent" href="/guides/feed.xml">
+<link rel="icon" href="/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/guides/style.css"><script type="module" src="/guides/reader.js"></script></head>
+<body><header><nav>
+<a class="brand" href="/?lang=en"><img src="/mark.svg" width="28" height="28" alt="">IPAgent <small>by BoardX</small></a>
+<a href="/guides/">All guides</a>
+<a href="/plans/?lang=en">Plans</a>
+<a id="alternate" href="/guides/zh/feedstock-return/" lang="zh" hreflang="zh">中文</a></nav></header>
+<main><section class="intro">
+<div><div class="kicker">19 &nbsp; / &nbsp; Materials &nbsp; / &nbsp; Circular manufacturing investor</div>
+<h1>How much fresh feedstock does a repeat batch need?</h1><p>NASA describes recyclable feedstocks, contact-free support for overhangs and process metrics. Their relevance differs by printing process. Material recovery and eligibility for reuse need separate records.</p></div><img src="/art/materials.svg" alt="" width="150" height="120"></section>
+<div class="frame"><article>
+<div class="toolbar"><h2>Try your numbers</h2><button type="button" id="reset" hidden>Reset example</button></div>
+<p class="fine">The inputs are hypothetical. They stay in this tab and do not describe NASA performance.</p>
+<div id="numbers" data-rule="feedstock-return"><label><span><b>A</b>Batch mass in kg</span><input type="number" autocomplete="off" step="any" min="0.000001" max="1000000000" required value="80" readonly></label><label><span><b>B</b>Prior batch recovered in %</span><input type="number" autocomplete="off" step="any" min="0" max="100" required value="75" readonly></label><label><span><b>C</b>Recovered stock accepted in %</span><input type="number" autocomplete="off" step="any" min="0" max="100" required value="80" readonly></label></div>
+<div class="answer"><span>Fresh material required</span><output id="answer" data-unit="kg">32 kg</output>
+<code>A × (1 − B × C ÷ 10,000)</code></div>
+<h2>Before you decide</h2><p>Assume equal batch sizes and no other stock. Track the fraction recovered from the prior batch, then the fraction of that material accepted for reuse. Verify limits on recycled content separately.</p>
+<div id="tools" hidden><button id="copy" type="button">Copy guide link</button>
+<button type="button" id="print">Print / PDF</button>
+<span role="status" id="message"></span></div></article>
+<aside><div class="kicker">NASA source records</div>
+<ol><li><a href="https://technology.nasa.gov/patent/LAR-TOPS-337" target="_blank" rel="noreferrer"><small>LAR-TOPS-337 ↗</small><span lang="en">Recyclable Feedstocks for Additive Manufacturing</span></a></li><li><a href="https://technology.nasa.gov/patent/MFS-TOPS-41" target="_blank" rel="noreferrer"><small>MFS-TOPS-41 ↗</small><span lang="en">Novel Overhang Support Designs for Powder-Based Electron Beam Additive Manufacturing (EBAM)</span></a></li><li><a href="https://technology.nasa.gov/patent/LAR-TOPS-368" target="_blank" rel="noreferrer"><small>LAR-TOPS-368 ↗</small><span lang="en">Additive Manufacturing Model-based Process Metrics (AM-PM)</span></a></li></ol>
+<div class="fine">Catalog snapshot 2026-12-24</div>
+<div class="handoff"><h2>Compare these three</h2>
+<p>Open the free preview with these IDs. A custom worksheet costs $49 once and includes seven days of access.</p>
+<a class="button" id="workbook" href="/workbook/?ids=LAR-TOPS-337,MFS-TOPS-41,LAR-TOPS-368&amp;lang=en">Open workbook →</a></div>
+</aside></div>
+<a class="more" href="/guides/aerogel-wrap/"><small>Related guide</small><span>How much does a wrapped insulator really weigh? →</span></a></main>
+<footer><div>Independent analysis by BoardX. TOPS IDs identify technology listings. Licensing and patent status require separate review.</div>
+<a href="/guides/feed.xml">RSS</a></footer></body></html>

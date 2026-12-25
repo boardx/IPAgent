@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer">
+<title>How many mapping strips cover the test floor? | IPAgent</title>
+<meta name="description" content="NASA describes rover sensing, a shorter linear detector array and reconstruction across flash lidar frames. Usable strip width must be measured at the trial distance.">
+<link rel="canonical" href="https://ipagent.boardx.workers.dev/guides/lidar-overlap/">
+<link rel="alternate" hreflang="en" href="https://ipagent.boardx.workers.dev/guides/lidar-overlap/"><link rel="alternate" hreflang="zh" href="https://ipagent.boardx.workers.dev/guides/zh/lidar-overlap/">
+<link rel="alternate" type="application/rss+xml" title="IPAgent" href="/guides/feed.xml">
+<link rel="icon" href="/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/guides/style.css"><script type="module" src="/guides/reader.js"></script></head>
+<body><header><nav>
+<a class="brand" href="/?lang=en"><img src="/mark.svg" width="28" height="28" alt="">IPAgent <small>by BoardX</small></a>
+<a href="/guides/">All guides</a>
+<a href="/plans/?lang=en">Plans</a>
+<a id="alternate" href="/guides/zh/lidar-overlap/" lang="zh" hreflang="zh">中文</a></nav></header>
+<main><section class="intro">
+<div><div class="kicker">15 &nbsp; / &nbsp; Measurement &nbsp; / &nbsp; Mapping product manager</div>
+<h1>How many mapping strips cover the test floor?</h1><p>NASA describes rover sensing, a shorter linear detector array and reconstruction across flash lidar frames. Usable strip width must be measured at the trial distance.</p></div><img src="/art/robotics.svg" alt="" width="150" height="120"></section>
+<div class="frame"><article>
+<div class="toolbar"><h2>Try your numbers</h2><button type="button" id="reset" hidden>Reset example</button></div>
+<p class="fine">The inputs are hypothetical. They stay in this tab and do not describe NASA performance.</p>
+<div id="numbers" data-rule="lidar-overlap"><label><span><b>A</b>Floor width in m</span><input type="number" autocomplete="off" step="any" min="0.000001" max="1000000000" required value="10" readonly></label><label><span><b>B</b>Usable strip in m</span><input type="number" autocomplete="off" step="any" min="0.000001" max="1000000000" required value="3" readonly></label><label><span><b>C</b>Overlap below 100%</span><input type="number" autocomplete="off" step="any" min="0" max="100" required value="25" readonly></label></div>
+<div class="answer"><span>Parallel strips required</span><output id="answer" data-unit="strips">5 strips</output>
+<code>1 + ⌈max(0, A − B) ÷ [B × (1 − C ÷ 100)]⌉ · ⌈ ⌉ rounds up</code></div>
+<h2>Before you decide</h2><p>Credit the first strip at full width. Every additional parallel strip contributes only its non-overlapping share. Inspect the seams for missing returns before reducing overlap.</p>
+<div id="tools" hidden><button id="copy" type="button">Copy guide link</button>
+<button type="button" id="print">Print / PDF</button>
+<span role="status" id="message"></span></div></article>
+<aside><div class="kicker">NASA source records</div>
+<ol><li><a href="https://technology.nasa.gov/patent/GSC-TOPS-352" target="_blank" rel="noreferrer"><small>GSC-TOPS-352 ↗</small><span lang="en">3D Lidar for Improved Rover Traversal and Imagery</span></a></li><li><a href="https://technology.nasa.gov/patent/GSC-TOPS-382" target="_blank" rel="noreferrer"><small>GSC-TOPS-382 ↗</small><span lang="en">LiDAR with Reduced-Length Linear Detector Array</span></a></li><li><a href="https://technology.nasa.gov/patent/LAR-TOPS-168" target="_blank" rel="noreferrer"><small>LAR-TOPS-168 ↗</small><span lang="en">Super Resolution 3D Flash LIDAR</span></a></li></ol>
+<div class="fine">Catalog snapshot 2026-12-24</div>
+<div class="handoff"><h2>Compare these three</h2>
+<p>Open the free preview with these IDs. A custom worksheet costs $49 once and includes seven days of access.</p>
+<a class="button" id="workbook" href="/workbook/?ids=GSC-TOPS-352,GSC-TOPS-382,LAR-TOPS-168&amp;lang=en">Open workbook →</a></div>
+</aside></div>
+<a class="more" href="/guides/glare-detail/"><small>Related guide</small><span>Will a scratch survive glare and sampling? →</span></a></main>
+<footer><div>Independent analysis by BoardX. TOPS IDs identify technology listings. Licensing and patent status require separate review.</div>
+<a href="/guides/feed.xml">RSS</a></footer></body></html>

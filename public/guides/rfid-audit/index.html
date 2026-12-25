@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer">
+<title>How much manual work follows an RFID scan? | IPAgent</title>
+<meta name="description" content="NASA describes proximity tags, a container that senses fill level and a distributed antenna system. A bin reading may tell you how full it is while leaving individual tools unaccounted for.">
+<link rel="canonical" href="https://ipagent.boardx.workers.dev/guides/rfid-audit/">
+<link rel="alternate" hreflang="en" href="https://ipagent.boardx.workers.dev/guides/rfid-audit/"><link rel="alternate" hreflang="zh" href="https://ipagent.boardx.workers.dev/guides/zh/rfid-audit/">
+<link rel="alternate" type="application/rss+xml" title="IPAgent" href="/guides/feed.xml">
+<link rel="icon" href="/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/guides/style.css"><script type="module" src="/guides/reader.js"></script></head>
+<body><header><nav>
+<a class="brand" href="/?lang=en"><img src="/mark.svg" width="28" height="28" alt="">IPAgent <small>by BoardX</small></a>
+<a href="/guides/">All guides</a>
+<a href="/plans/?lang=en">Plans</a>
+<a id="alternate" href="/guides/zh/rfid-audit/" lang="zh" hreflang="zh">中文</a></nav></header>
+<main><section class="intro">
+<div><div class="kicker">01 &nbsp; / &nbsp; Operations &nbsp; / &nbsp; Warehouse lead</div>
+<h1>How much manual work follows an RFID scan?</h1><p>NASA describes proximity tags, a container that senses fill level and a distributed antenna system. A bin reading may tell you how full it is while leaving individual tools unaccounted for.</p></div><img src="/art/sensor.svg" alt="" width="150" height="120"></section>
+<div class="frame"><article>
+<div class="toolbar"><h2>Try your numbers</h2><button type="button" id="reset" hidden>Reset example</button></div>
+<p class="fine">The inputs are hypothetical. They stay in this tab and do not describe NASA performance.</p>
+<div id="numbers" data-rule="rfid-audit"><label><span><b>A</b>Expected IDs</span><input type="number" autocomplete="off" step="1" min="1" max="1000000000" required value="200" readonly></label><label><span><b>B</b>Correct IDs</span><input type="number" autocomplete="off" step="1" min="0" max="1000000000" required value="184" readonly></label><label><span><b>C</b>Minutes per miss</span><input type="number" autocomplete="off" step="any" min="0" max="1000000000" required value="3" readonly></label></div>
+<div class="answer"><span>Manual search</span><output id="answer" data-unit="min">48 min</output>
+<code>(A − B) × C</code></div>
+<h2>Before you decide</h2><p>Use a known manifest. Count each correct ID once, separate unexpected reads and time the manual search for every missing tool. Check the busiest shelf before adding readers.</p>
+<div id="tools" hidden><button id="copy" type="button">Copy guide link</button>
+<button type="button" id="print">Print / PDF</button>
+<span role="status" id="message"></span></div></article>
+<aside><div class="kicker">NASA source records</div>
+<ol><li><a href="https://technology.nasa.gov/patent/MSC-TOPS-124" target="_blank" rel="noreferrer"><small>MSC-TOPS-124 ↗</small><span lang="en">RFID Tag System for Precise Asset Tracking &amp; Localization</span></a></li><li><a href="https://technology.nasa.gov/patent/MSC-TOPS-36" target="_blank" rel="noreferrer"><small>MSC-TOPS-36 ↗</small><span lang="en">Passive Smart Container</span></a></li><li><a href="https://technology.nasa.gov/patent/MSC-TOPS-111" target="_blank" rel="noreferrer"><small>MSC-TOPS-111 ↗</small><span lang="en">Hyper-Distributed RFID Antenna (HYDRA) System</span></a></li></ol>
+<div class="fine">Catalog snapshot 2026-12-24</div>
+<div class="handoff"><h2>Compare these three</h2>
+<p>Open the free preview with these IDs. A custom worksheet costs $49 once and includes seven days of access.</p>
+<a class="button" id="workbook" href="/workbook/?ids=MSC-TOPS-124,MSC-TOPS-36,MSC-TOPS-111&amp;lang=en">Open workbook →</a></div>
+</aside></div>
+<a class="more" href="/guides/field-kits/"><small>Related guide</small><span>How many sensor kits does a field class need? →</span></a></main>
+<footer><div>Independent analysis by BoardX. TOPS IDs identify technology listings. Licensing and patent status require separate review.</div>
+<a href="/guides/feed.xml">RSS</a></footer></body></html>

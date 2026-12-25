@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer">
+<title>What thermal resistance can the board afford? | IPAgent</title>
+<meta name="description" content="A NASA thermal switch changes the board heat path. Louvers regulate external dissipation. A conductive polymer changes the material in the path. Each acts on a different part of the assembly.">
+<link rel="canonical" href="https://ipagent.boardx.workers.dev/guides/board-cooling/">
+<link rel="alternate" hreflang="en" href="https://ipagent.boardx.workers.dev/guides/board-cooling/"><link rel="alternate" hreflang="zh" href="https://ipagent.boardx.workers.dev/guides/zh/board-cooling/">
+<link rel="alternate" type="application/rss+xml" title="IPAgent" href="/guides/feed.xml">
+<link rel="icon" href="/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/guides/style.css"><script type="module" src="/guides/reader.js"></script></head>
+<body><header><nav>
+<a class="brand" href="/?lang=en"><img src="/mark.svg" width="28" height="28" alt="">IPAgent <small>by BoardX</small></a>
+<a href="/guides/">All guides</a>
+<a href="/plans/?lang=en">Plans</a>
+<a id="alternate" href="/guides/zh/board-cooling/" lang="zh" hreflang="zh">中文</a></nav></header>
+<main><section class="intro">
+<div><div class="kicker">06 &nbsp; / &nbsp; Design &nbsp; / &nbsp; Electronics designer</div>
+<h1>What thermal resistance can the board afford?</h1><p>A NASA thermal switch changes the board heat path. Louvers regulate external dissipation. A conductive polymer changes the material in the path. Each acts on a different part of the assembly.</p></div><img src="/art/sensor.svg" alt="" width="150" height="120"></section>
+<div class="frame"><article>
+<div class="toolbar"><h2>Try your numbers</h2><button type="button" id="reset" hidden>Reset example</button></div>
+<p class="fine">The inputs are hypothetical. They stay in this tab and do not describe NASA performance.</p>
+<div id="numbers" data-rule="board-cooling"><label><span><b>A</b>Allowed rise in K</span><input type="number" autocomplete="off" step="any" min="0.000001" max="1000000000" required value="24" readonly></label><label><span><b>B</b>Heat load in watts</span><input type="number" autocomplete="off" step="any" min="0.000001" max="1000000000" required value="8" readonly></label></div>
+<div class="answer"><span>Total steady-state resistance budget</span><output id="answer" data-unit="K/W">3 K/W</output>
+<code>A ÷ B</code></div>
+<h2>Before you decide</h2><p>Use a steady heat load and the temperature rise above the chosen sink. Measure the assembled path including contacts. Recheck startup separately because this ratio excludes transients.</p>
+<div id="tools" hidden><button id="copy" type="button">Copy guide link</button>
+<button type="button" id="print">Print / PDF</button>
+<span role="status" id="message"></span></div></article>
+<aside><div class="kicker">NASA source records</div>
+<ol><li><a href="https://technology.nasa.gov/patent/MFS-TOPS-134" target="_blank" rel="noreferrer"><small>MFS-TOPS-134 ↗</small><span lang="en">Passive PCB-Mounted Thermal Switch</span></a></li><li><a href="https://technology.nasa.gov/patent/GSC-TOPS-40" target="_blank" rel="noreferrer"><small>GSC-TOPS-40 ↗</small><span lang="en">CubeSat Form Factor Thermal Control Louvers</span></a></li><li><a href="https://technology.nasa.gov/patent/LAR-TOPS-175" target="_blank" rel="noreferrer"><small>LAR-TOPS-175 ↗</small><span lang="en">Highly Thermal Conductive Polymeric Composites</span></a></li></ol>
+<div class="fine">Catalog snapshot 2026-12-24</div>
+<div class="handoff"><h2>Compare these three</h2>
+<p>Open the free preview with these IDs. A custom worksheet costs $49 once and includes seven days of access.</p>
+<a class="button" id="workbook" href="/workbook/?ids=MFS-TOPS-134,GSC-TOPS-40,LAR-TOPS-175&amp;lang=en">Open workbook →</a></div>
+</aside></div>
+<a class="more" href="/guides/joint-clearance/"><small>Related guide</small><span>Is there enough alignment margin for a fixture? →</span></a></main>
+<footer><div>Independent analysis by BoardX. TOPS IDs identify technology listings. Licensing and patent status require separate review.</div>
+<a href="/guides/feed.xml">RSS</a></footer></body></html>
