@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Can heat release validate a battery screening signal? | IPAgent</title>
+  <meta name="description" content="Decide whether an existing dataset can support a claim about early detection, the severity of failure or both.">
+  <link rel="canonical" href="https://ipagent.boardx.workers.dev/field-notes/heat-release/">
+  <meta property="og:title" content="Can heat release validate a battery screening signal?">
+  <meta property="og:type" content="article">
+  <meta property="og:description" content="Decide whether an existing dataset can support a claim about early detection, the severity of failure or both.">
+  <meta property="og:url" content="https://ipagent.boardx.workers.dev/field-notes/heat-release/">
+  <meta property="og:site_name" content="IPAgent">
+  <link rel="icon" href="/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/field-notes/notes.css">
+  <script defer src="/field-notes/view.js"></script>
+  <script type="module" src="/field-notes/calculator.js"></script>
+</head>
+<body>
+<header>
+  <nav class="wrap" aria-label="Main">
+    <a class="logo" href="/?lang=en"><img src="/mark.svg" width="32" height="32" alt="">IPAgent</a>
+    <a class="nav-link" href="/field-notes/">Field notes</a>
+    <a class="button" href="/research?lang=en&amp;topic=battery&amp;case=heat-release">Preview research <span aria-hidden="true">→</span></a>
+  </nav>
+</header>
+<main>
+  <article>
+    <div class="hero">
+    <div class="wrap lead">
+      <div>
+        <p class="eyebrow">Battery inspection <span>/</span> Note 05</p>
+        <h1>Can heat release validate a battery screening signal?</h1>
+        <p class="summary">Decide whether an existing dataset can support a claim about early detection, the severity of failure or both.</p>
+      </div>
+      <img class="art" src="/art/cell.svg" alt="">
+    </div>
+  </div>
+    <div class="wrap article-grid">
+      <div class="prose">
+        <section>
+          <h2>What NASA reports</h2>
+          <p>NASA’s fractional calorimeter measures energy released during thermal runaway and collects expelled material separately. The Battery Failure Databank describes experimental outcomes and radiographic video. These records can help characterize the consequences of failure.</p>
+        </section>
+        <section>
+          <h2>What still needs verification</h2>
+          <p>An image taken during failure may already reveal the outcome. To assess an earlier screening signal, the archive needs time-stamped observations from before the event, a defined observation window and cells with known outcomes across the relevant population.</p>
+        </section>
+        <section>
+          <h2>How to evaluate it</h2>
+          <ol>
+            <li><h3>Define the outcome</h3><p>Separate a continuous outcome such as released energy from a yes-or-no event observed over a specified period. Decide which question the model is meant to answer.</p></li>
+            <li><h3>Audit the timeline</h3><p>Join records by cell ID. Exclude images and measurements obtained after the prediction cutoff from model inputs. Document missing follow-up separately.</p></li>
+            <li><h3>Check who is represented</h3><p>Count cells with and without the event. Keep all observations of each cell together when evaluating performance, so repeated images cannot leak between training and evaluation sets.</p></li>
+          </ol>
+        </section>
+      </div>
+      <div class="side">
+        <aside class="example" aria-label="Hypothetical calculation">
+          <h2 class="eyebrow">Worked example</h2>
+          <strong>0 controls</strong>
+          <h3>A missing denominator</h3>
+          <p>An archive of 100 confirmed failures and no event-free observations can describe severity among those failures. Specificity remains undefined because its denominator is the number of event-free observations.</p>
+          <small>All values in this example are illustrative.</small>
+        </aside>
+        <section class="sources">
+          <h2>NASA sources</h2>
+          <ul>
+            <li><a href="https://technology.nasa.gov/patent/MSC-TOPS-77"><span class="ref">MSC-TOPS-77</span>Fractional thermal runaway calorimeter <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://ntrs.nasa.gov/citations/20205010312"><span class="ref">NTRS 20205010312</span>Battery Failure Databank <span aria-hidden="true">↗</span></a></li>
+          </ul>
+        </section>
+        <a class="next" href="/field-notes/ultrasound-capacity/"><span class="ref">Related note 01</span>Ultrasonic reinspection capacity <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </article>
+  <aside class="wrap offer" aria-label="Research preview">
+    <div>
+      <p class="eyebrow">Self-service research</p>
+      <h2>Explore 10 NASA technology listings</h2>
+      <p>Compare five battery and five torque projects with linked sources, evidence gaps, English and Chinese exports, and 90 days of on-site catalog tracking.</p>
+      <p class="terms">Both reports with 90 days of monitoring cost $2,500. A single 30-day report costs $490. Automated delivery without human review.</p>
+      <p><a href="/plans/?lang=en"><u>Compare all plans</u></a> or <a href="/workbook/?lang=en"><u>try the $49 worksheet free</u></a>.</p>
+      <p><a href="/fit/?track=cell"><u>Build a free review checklist</u></a> before you buy.</p>
+    </div>
+    <a class="button" href="/research?lang=en&amp;topic=battery&amp;case=heat-release">Preview research <span aria-hidden="true">→</span></a>
+  </aside>
+</main>
+<footer>
+  <div class="wrap">
+    <a href="/field-notes/">All field notes</a>
+    <a href="/guides/">Engineering guides</a>
+    <p>IPAgent is independent of NASA. Verify current licensing terms with NASA.</p>
+  </div>
+</footer>
+</body>
+</html>

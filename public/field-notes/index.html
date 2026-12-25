@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Battery inspection and torque sensing field notes | IPAgent</title>
+  <meta name="description" content="Seven engineering questions about battery inspection and torque sensing, with NASA sources, worked examples and practical checks for each design decision.">
+  <link rel="canonical" href="https://ipagent.boardx.workers.dev/field-notes/">
+  <meta property="og:title" content="Battery inspection and torque sensing field notes">
+  <meta property="og:type" content="website">
+  <meta property="og:description" content="Seven engineering questions about battery inspection and torque sensing, with NASA sources, worked examples and practical checks for each design decision.">
+  <meta property="og:url" content="https://ipagent.boardx.workers.dev/field-notes/">
+  <meta property="og:site_name" content="IPAgent">
+  <link rel="icon" href="/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/field-notes/notes.css">
+  <script defer src="/field-notes/view.js"></script>
+  <script type="module" src="/field-notes/calculator.js"></script>
+</head>
+<body>
+<header>
+  <nav class="wrap" aria-label="Main">
+    <a class="logo" href="/?lang=en"><img src="/mark.svg" width="32" height="32" alt="">IPAgent</a>
+    <a class="nav-link" href="/field-notes/" aria-current="page">Field notes</a>
+    <a class="button" href="/research?lang=en">Preview research <span aria-hidden="true">→</span></a>
+  </nav>
+</header>
+<main>
+  <div class="hero">
+    <div class="wrap lead">
+      <div>
+        <p class="eyebrow">Engineering field notes</p>
+        <h1>Battery inspection and torque sensing</h1>
+        <p class="summary">Seven engineering questions about battery inspection and torque sensing, with NASA sources, worked examples and practical checks for each design decision.</p>
+      </div>
+      <img class="art" src="/art/sensor.svg" alt="">
+    </div>
+  </div>
+  <div class="wrap groups">
+    <section class="group" id="battery">
+      <h2>Battery inspection <small>5 notes</small></h2>
+      <ul>
+        <li><a href="/field-notes/ultrasound-capacity/"><span class="num">01</span><div><h3>Can ultrasound keep up with flagged battery cells?</h3><p>Size a second inspection station from the number of cells flagged at peak load, the full scan cycle and the cost of false rejects.</p></div><span aria-hidden="true">→</span></a></li>
+        <li><a href="/field-notes/ct-alignment/"><span class="num">02</span><div><h3>Is that change in a battery CT scan real?</h3><p>Estimate how far a feature can appear to move when a pouch cell is repositioned, then compare that error with the smallest change you need to detect.</p></div><span aria-hidden="true">→</span></a></li>
+        <li><a href="/field-notes/paired-imaging/"><span class="num">03</span><div><h3>What would ultrasound add to battery CT?</h3><p>Count additional confirmed defects and extra false alarms on the same cells before adding a second imaging method.</p></div><span aria-hidden="true">→</span></a></li>
+        <li><a href="/field-notes/cycle-matching/"><span class="num">04</span><div><h3>Which cycle record belongs to this cell image?</h3><p>Check cell identity, clock drift and missing records before linking a voltage excursion to a physical change in a battery image.</p></div><span aria-hidden="true">→</span></a></li>
+        <li><a href="/field-notes/heat-release/"><span class="num">05</span><div><h3>Can heat release validate a battery screening signal?</h3><p>Decide whether an existing dataset can support a claim about early detection, the severity of failure or both.</p></div><span aria-hidden="true">→</span></a></li>
+      </ul>
+    </section>
+    <section class="group" id="torque">
+      <h2>Torque sensing <small>2 notes</small></h2>
+      <ul>
+        <li><a href="/field-notes/optical-travel/"><span class="num">06</span><div><h3>Will a 180° torque sensor fit a 150° joint?</h3><p>Budget travel at each mechanical stop before choosing a low-profile sensor that combines torque and angular position.</p></div><span aria-hidden="true">→</span></a></li>
+        <li><a href="/field-notes/joint-deflection/"><span class="num">07</span><div><h3>Should you measure reaction torque or joint deflection?</h3><p>Trace the load path from a fixed housing to a moving output, then decide which reading can support a torque specification.</p></div><span aria-hidden="true">→</span></a></li>
+      </ul>
+    </section>
+  </div>
+  <aside class="wrap offer" aria-label="Research preview">
+    <div>
+      <p class="eyebrow">Self-service research</p>
+      <h2>Explore 10 NASA technology listings</h2>
+      <p>Compare five battery and five torque projects with linked sources, evidence gaps, English and Chinese exports, and 90 days of on-site catalog tracking.</p>
+      <p class="terms">Both reports with 90 days of monitoring cost $2,500. A single 30-day report costs $490. Automated delivery without human review.</p>
+      <p><a href="/plans/?lang=en"><u>Compare all plans</u></a> or <a href="/workbook/?lang=en"><u>try the $49 worksheet free</u></a>.</p>
+      <p><a href="/fit/"><u>Build a free review checklist</u></a> before you buy.</p>
+    </div>
+    <a class="button" href="/research?lang=en">Preview research <span aria-hidden="true">→</span></a>
+  </aside>
+</main>
+<footer>
+  <div class="wrap">
+    <a href="/field-notes/">All field notes</a>
+    <a href="/guides/">Engineering guides</a>
+    <p>IPAgent is independent of NASA. Verify current licensing terms with NASA.</p>
+  </div>
+</footer>
+</body>
+</html>

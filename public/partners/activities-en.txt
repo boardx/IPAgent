@@ -1,0 +1,143 @@
+IPAgent · Free discussion materials
+
+——————————
+
+https://ipagent.boardx.workers.dev/partners/?lang=en
+
+——————————
+
+1 / Course syllabus
+
+Assign in pairs. Give each person a blank sheet and ten minutes.
+
+What does the evidence actually say?
+
+Read the NASA entries on ultrasound and X-ray image alignment. Each partner covers one source. What can that method observe in a cell?
+
+1. Write one observation in your own words. Add the source ID and the link.
+
+2. Exchange notes. Underline any claim about speed or accuracy that lacks a test condition.
+
+3. Propose one measurement that would resolve a disagreement. Specify the unit and the comparison sample.
+
+Score one point each for a verifiable source, a missing condition and a measurable next step. Three points possible.
+
+https://technology.nasa.gov/patent/LAR-TOPS-395
+
+https://technology.nasa.gov/patent/LAR-TOPS-378
+
+https://ipagent.boardx.workers.dev/guides/
+
+——————————
+
+2 / Workshop
+
+Prepare three source links. Assign a reader, a skeptic and a recorder. No purchase required.
+
+Screen three ideas in 25 minutes
+
+A team wants to locate an internal defect in a cell. Which source should they read first? Use only public evidence.
+
+1. 0–5 min · Choose a cell format. Define a useful location estimate in millimeters.
+
+2. 5–15 min · Compare ultrasound, X-ray image alignment and electrical monitoring. For each, list the signal and the missing evidence.
+
+3. 15–22 min · Ask what would change the ranking. Check whether each source reports the same format and reference measurement.
+
+4. 22–25 min · Vote to investigate one method or defer all three. Record the reason.
+
+Record one decision and one question that could overturn it on paper. The workbook link opens a public shortlist. Custom comparison is optional and paid.
+
+https://technology.nasa.gov/patent/LAR-TOPS-395
+
+https://technology.nasa.gov/patent/LAR-TOPS-378
+
+https://technology.nasa.gov/patent/MSC-TOPS-40
+
+https://ipagent.boardx.workers.dev/workbook/?lang=en&ids=LAR-TOPS-395,LAR-TOPS-378,MSC-TOPS-40
+
+——————————
+
+3 / Accelerator clinic
+
+Use in a campus venture clinic. One founder proposes an experiment. One reviewer asks for evidence.
+
+Decide whether to request a sample
+
+A robotics startup needs to measure torque at both stops of a joint. Before approaching a technology transfer office, prepare a one-slide decision.
+
+1. State one constraint from the intended product. Use a hypothetical dimension if the actual drawing is confidential.
+
+2. Find the sensor layout in the source. Identify one installation detail the description leaves open.
+
+3. Name an inexpensive check, an owner and a stop condition. Draft a question for the technology transfer office.
+
+The slide should explain when to request a sample and when to pause. Leave licensing terms for the rights holder.
+
+https://technology.nasa.gov/patent/MSC-TOPS-81
+
+https://ipagent.boardx.workers.dev/field-notes/optical-travel/
+
+https://ipagent.boardx.workers.dev/guides/
+
+——————————
+
+4 / Newsletter
+
+A short item for an editor to review. Keep the commercial disclosure and link.
+
+One question for a battery lab
+
+If an X-ray image changes between two charge cycles, did the cell change or did the camera move? NASA describes a way to align images using orientation markers.
+
+Before interpreting the difference, ask for the alignment error on an unchanged sample. Read the source and try a free exercise from BoardX IPAgent, which also sells research tools.
+
+https://technology.nasa.gov/patent/LAR-TOPS-378
+
+https://ipagent.boardx.workers.dev/guides/
+
+——————————
+
+5 / Hardware meetup
+
+Ask for two answers before revealing the calculation. Keep personal designs and drawings private.
+
+A joint with 30° to spare
+
+Consider a hypothetical joint with 150° travel inside a 180° optical window. Its center is offset by 8°. Assume rigid motion. Would both stops meet a 10° clearance requirement?
+
+1. Split the total 30° margin equally. Transfer 8° from one end to the other.
+
+2. Check the tighter end. It has 7° while the other has 23°. The smaller gap falls short by 3°.
+
+3. Find the largest center offset that passes. What happens if the joint flexes under load?
+
+Under these assumptions the offset must stay within 5°. Compare another example in the free IPAgent calculator from BoardX.
+
+https://ipagent.boardx.workers.dev/field-notes/optical-travel/
+
+https://technology.nasa.gov/patent/MSC-TOPS-81
+
+——————————
+
+6 / Client review
+
+Use this public prompt at an internal review. Keep client details and paid files private.
+
+Separate the measurement from the claim
+
+A supplier offers cell balancing and a client asks if that proves a defect can be located. Prepare a scope note before approving research.
+
+1. Name the signal the supplier actually measures. Cite the source and record the measurement location.
+
+2. State the evidence needed to infer a defect location. Ask whether location was checked against a known reference.
+
+3. Separate a public comparison from a lab test. Recommend only the work that would change the client’s next decision.
+
+If the client needs measured error on a real cell, seek test results first. BoardX IPAgent offers public research tools only.
+
+https://technology.nasa.gov/patent/MSC-TOPS-40
+
+https://technology.nasa.gov/patent/LAR-TOPS-395
+
+https://ipagent.boardx.workers.dev/plans/?lang=en

@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Is that change in a battery CT scan real? | IPAgent</title>
+  <meta name="description" content="Estimate how far a feature can appear to move when a pouch cell is repositioned, then compare that error with the smallest change you need to detect.">
+  <link rel="canonical" href="https://ipagent.boardx.workers.dev/field-notes/ct-alignment/">
+  <meta property="og:title" content="Is that change in a battery CT scan real?">
+  <meta property="og:type" content="article">
+  <meta property="og:description" content="Estimate how far a feature can appear to move when a pouch cell is repositioned, then compare that error with the smallest change you need to detect.">
+  <meta property="og:url" content="https://ipagent.boardx.workers.dev/field-notes/ct-alignment/">
+  <meta property="og:site_name" content="IPAgent">
+  <link rel="icon" href="/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/field-notes/notes.css">
+  <script defer src="/field-notes/view.js"></script>
+  <script type="module" src="/field-notes/calculator.js"></script>
+</head>
+<body>
+<header>
+  <nav class="wrap" aria-label="Main">
+    <a class="logo" href="/?lang=en"><img src="/mark.svg" width="32" height="32" alt="">IPAgent</a>
+    <a class="nav-link" href="/field-notes/">Field notes</a>
+    <a class="button" href="/research?lang=en&amp;topic=battery&amp;case=ct-alignment">Preview research <span aria-hidden="true">→</span></a>
+  </nav>
+</header>
+<main>
+  <article>
+    <div class="hero">
+    <div class="wrap lead">
+      <div>
+        <p class="eyebrow">Battery inspection <span>/</span> Note 02</p>
+        <h1>Is that change in a battery CT scan real?</h1>
+        <p class="summary">Estimate how far a feature can appear to move when a pouch cell is repositioned, then compare that error with the smallest change you need to detect.</p>
+      </div>
+      <img class="art" src="/art/battery.svg" alt="">
+    </div>
+  </div>
+    <div class="wrap article-grid">
+      <div class="prose">
+        <section>
+          <h2>What NASA reports</h2>
+          <p>NASA describes placing X-ray markers on thin pouch prototypes to assemble tiled radiographs across cycles. The listing reports about five minutes for image assembly. A related registration study used digital radiography on batteries and CT on titanium specimens.</p>
+        </section>
+        <section>
+          <h2>What still needs verification</h2>
+          <p>A stitched two-dimensional radiograph leaves uncertainty about alignment through the depth of a CT volume. The five-minute figure also excludes the time needed to acquire a full volume. Unmarked cells require a separate check.</p>
+        </section>
+        <section>
+          <h2>How to evaluate it</h2>
+          <ol>
+            <li><h3>Set the smallest relevant change</h3><p>Define the minimum displacement in physical units and record voxel spacing along all three axes. A one-voxel change can mean different distances along each axis.</p></li>
+            <li><h3>Estimate repositioning error</h3><p>Use repeat scans of an unchanged specimen after remounting. Measure alignment error at landmarks excluded from the fit, including some near the edges.</p></li>
+            <li><h3>Check the weakest region</h3><p>Map the 95th percentile error by region and direction. Flag measurements close to that error for additional review before using them to compare cycles.</p></li>
+          </ol>
+        </section>
+      </div>
+      <div class="side">
+        <aside class="example" aria-label="Hypothetical calculation">
+          <h2 class="eyebrow">Worked example</h2>
+          <strong>60 µm</strong>
+          <h3>Apparent displacement</h3>
+          <p>With 20 µm spacing along one axis, a three-voxel offset equals 60 µm. If repeat scans of an unchanged cell show offsets that large, a 50 µm shift along that axis is ambiguous.</p>
+          <small>All values in this example are illustrative.</small>
+        </aside>
+        <section class="sources">
+          <h2>NASA sources</h2>
+          <ul>
+            <li><a href="https://technology.nasa.gov/patent/LAR-TOPS-378"><span class="ref">LAR-TOPS-378</span>X-ray markers for pouch cells <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://ntrs.nasa.gov/citations/20230001996"><span class="ref">NTRS 20230001996</span>Multimodal image registration <span aria-hidden="true">↗</span></a></li>
+          </ul>
+        </section>
+        <a class="next" href="/field-notes/cycle-matching/"><span class="ref">Related note 04</span>Battery logs and image matching <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </article>
+  <aside class="wrap offer" aria-label="Research preview">
+    <div>
+      <p class="eyebrow">Self-service research</p>
+      <h2>Explore 10 NASA technology listings</h2>
+      <p>Compare five battery and five torque projects with linked sources, evidence gaps, English and Chinese exports, and 90 days of on-site catalog tracking.</p>
+      <p class="terms">Both reports with 90 days of monitoring cost $2,500. A single 30-day report costs $490. Automated delivery without human review.</p>
+      <p><a href="/plans/?lang=en"><u>Compare all plans</u></a> or <a href="/workbook/?lang=en"><u>try the $49 worksheet free</u></a>.</p>
+      <p><a href="/fit/?track=cell"><u>Build a free review checklist</u></a> before you buy.</p>
+    </div>
+    <a class="button" href="/research?lang=en&amp;topic=battery&amp;case=ct-alignment">Preview research <span aria-hidden="true">→</span></a>
+  </aside>
+</main>
+<footer>
+  <div class="wrap">
+    <a href="/field-notes/">All field notes</a>
+    <a href="/guides/">Engineering guides</a>
+    <p>IPAgent is independent of NASA. Verify current licensing terms with NASA.</p>
+  </div>
+</footer>
+</body>
+</html>

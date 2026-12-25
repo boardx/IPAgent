@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Which cycle record belongs to this cell image? | IPAgent</title>
+  <meta name="description" content="Check cell identity, clock drift and missing records before linking a voltage excursion to a physical change in a battery image.">
+  <link rel="canonical" href="https://ipagent.boardx.workers.dev/field-notes/cycle-matching/">
+  <meta property="og:title" content="Which cycle record belongs to this cell image?">
+  <meta property="og:type" content="article">
+  <meta property="og:description" content="Check cell identity, clock drift and missing records before linking a voltage excursion to a physical change in a battery image.">
+  <meta property="og:url" content="https://ipagent.boardx.workers.dev/field-notes/cycle-matching/">
+  <meta property="og:site_name" content="IPAgent">
+  <link rel="icon" href="/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/field-notes/notes.css">
+  <script defer src="/field-notes/view.js"></script>
+  <script type="module" src="/field-notes/calculator.js"></script>
+</head>
+<body>
+<header>
+  <nav class="wrap" aria-label="Main">
+    <a class="logo" href="/?lang=en"><img src="/mark.svg" width="32" height="32" alt="">IPAgent</a>
+    <a class="nav-link" href="/field-notes/">Field notes</a>
+    <a class="button" href="/research?lang=en&amp;topic=battery&amp;case=cycle-matching">Preview research <span aria-hidden="true">→</span></a>
+  </nav>
+</header>
+<main>
+  <article>
+    <div class="hero">
+    <div class="wrap lead">
+      <div>
+        <p class="eyebrow">Battery inspection <span>/</span> Note 04</p>
+        <h1>Which cycle record belongs to this cell image?</h1>
+        <p class="summary">Check cell identity, clock drift and missing records before linking a voltage excursion to a physical change in a battery image.</p>
+      </div>
+      <img class="art" src="/art/battery.svg" alt="">
+    </div>
+  </div>
+    <div class="wrap article-grid">
+      <div class="prose">
+        <section>
+          <h2>What NASA reports</h2>
+          <p>NASA describes voltage monitoring and balancing in a battery string. Its separate X-ray marker technology helps align pouch-cell images over time. Together these suggest a useful question for a data audit. Can each image be traced back to one electrical history?</p>
+        </section>
+        <section>
+          <h2>What still needs verification</h2>
+          <p>An electrical flag can narrow the search to a cell. It leaves the position of a physical defect unresolved. Neither listing establishes that a cycler export and an imaging archive share the same identifiers or clock.</p>
+        </section>
+        <section>
+          <h2>How to evaluate it</h2>
+          <ol>
+            <li><h3>Resolve the physical cell first</h3><p>Build a history of cell serial numbers, fixture positions and channel assignment intervals. A channel number can refer to several cells during a test campaign.</p></li>
+            <li><h3>Bound the time error</h3><p>Convert timestamps to a common time base. Use logged events to estimate clock offset and drift. Include the whole image acquisition interval in the match.</p></li>
+            <li><h3>Keep ambiguous matches visible</h3><p>Label each image as uniquely matched, ambiguous or unmatched. Report the counts before comparing electrical histories, especially around cycle transitions and data gaps.</p></li>
+          </ol>
+        </section>
+      </div>
+      <div class="side">
+        <aside class="example" aria-label="Hypothetical calculation">
+          <h2 class="eyebrow">Worked example</h2>
+          <strong>2 candidates</strong>
+          <h3>One ambiguous image</h3>
+          <p>An image timestamp falls 10 seconds after a cycle boundary. With a possible clock offset of ±15 seconds, the true time could lie in either cycle. Preserve both candidates until another event resolves the timing.</p>
+          <small>All values in this example are illustrative.</small>
+        </aside>
+        <section class="sources">
+          <h2>NASA sources</h2>
+          <ul>
+            <li><a href="https://technology.nasa.gov/patent/MSC-TOPS-40"><span class="ref">MSC-TOPS-40</span>Battery management and monitoring <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://technology.nasa.gov/patent/LAR-TOPS-378"><span class="ref">LAR-TOPS-378</span>Tracking changes in pouch-cell images <span aria-hidden="true">↗</span></a></li>
+          </ul>
+        </section>
+        <a class="next" href="/field-notes/heat-release/"><span class="ref">Related note 05</span>Heat release and screening evidence <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </article>
+  <aside class="wrap offer" aria-label="Research preview">
+    <div>
+      <p class="eyebrow">Self-service research</p>
+      <h2>Explore 10 NASA technology listings</h2>
+      <p>Compare five battery and five torque projects with linked sources, evidence gaps, English and Chinese exports, and 90 days of on-site catalog tracking.</p>
+      <p class="terms">Both reports with 90 days of monitoring cost $2,500. A single 30-day report costs $490. Automated delivery without human review.</p>
+      <p><a href="/plans/?lang=en"><u>Compare all plans</u></a> or <a href="/workbook/?lang=en"><u>try the $49 worksheet free</u></a>.</p>
+      <p><a href="/fit/?track=cell"><u>Build a free review checklist</u></a> before you buy.</p>
+    </div>
+    <a class="button" href="/research?lang=en&amp;topic=battery&amp;case=cycle-matching">Preview research <span aria-hidden="true">→</span></a>
+  </aside>
+</main>
+<footer>
+  <div class="wrap">
+    <a href="/field-notes/">All field notes</a>
+    <a href="/guides/">Engineering guides</a>
+    <p>IPAgent is independent of NASA. Verify current licensing terms with NASA.</p>
+  </div>
+</footer>
+</body>
+</html>

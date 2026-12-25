@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Should you measure reaction torque or joint deflection? | IPAgent</title>
+  <meta name="description" content="Trace the load path from a fixed housing to a moving output, then decide which reading can support a torque specification.">
+  <link rel="canonical" href="https://ipagent.boardx.workers.dev/field-notes/joint-deflection/">
+  <meta property="og:title" content="Should you measure reaction torque or joint deflection?">
+  <meta property="og:type" content="article">
+  <meta property="og:description" content="Trace the load path from a fixed housing to a moving output, then decide which reading can support a torque specification.">
+  <meta property="og:url" content="https://ipagent.boardx.workers.dev/field-notes/joint-deflection/">
+  <meta property="og:site_name" content="IPAgent">
+  <link rel="icon" href="/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/field-notes/notes.css">
+  <script defer src="/field-notes/view.js"></script>
+  <script type="module" src="/field-notes/calculator.js"></script>
+</head>
+<body>
+<header>
+  <nav class="wrap" aria-label="Main">
+    <a class="logo" href="/?lang=en"><img src="/mark.svg" width="32" height="32" alt="">IPAgent</a>
+    <a class="nav-link" href="/field-notes/">Field notes</a>
+    <a class="button" href="/research?lang=en&amp;topic=torque&amp;case=joint-deflection">Preview research <span aria-hidden="true">→</span></a>
+  </nav>
+</header>
+<main>
+  <article>
+    <div class="hero">
+    <div class="wrap lead">
+      <div>
+        <p class="eyebrow">Torque sensing <span>/</span> Note 07</p>
+        <h1>Should you measure reaction torque or joint deflection?</h1>
+        <p class="summary">Trace the load path from a fixed housing to a moving output, then decide which reading can support a torque specification.</p>
+      </div>
+      <img class="art" src="/art/robotics.svg" alt="">
+    </div>
+  </div>
+    <div class="wrap article-grid">
+      <div class="prose">
+        <section>
+          <h2>What NASA reports</h2>
+          <p>NASA’s Robonaut 2 arm uses a planar torsion spring and two angle sensors. The patent places the spring between the gear output and joint output. With a calibrated spring response, the relative angle provides a way to estimate transmitted torque.</p>
+        </section>
+        <section>
+          <h2>What still needs verification</h2>
+          <p>A transducer on a fixed housing measures the reaction at its mounting point. During motion, inertia and other load paths can separate that reading from the torque transmitted at the joint. A motor control update rate alone cannot establish the torque measurement bandwidth.</p>
+        </section>
+        <section>
+          <h2>How to evaluate it</h2>
+          <ol>
+            <li><h3>Draw the measurement boundary</h3><p>Mark the stationary support, gearbox, compliant element and output. Label which side of each bearing or alternate load path the reference measurement observes.</p></li>
+            <li><h3>Compare the static records</h3><p>Use matched calibration records in both directions. Check zero drift, hysteresis and fitted stiffness across the intended load range.</p></li>
+            <li><h3>Inspect dynamic agreement</h3><p>Compare synchronized output and reference traces under changing load. Report amplitude error and phase lag across the intended frequency range, alongside allowable joint compliance.</p></li>
+          </ol>
+        </section>
+      </div>
+      <div class="side">
+        <aside class="example" aria-label="Hypothetical calculation">
+          <h2 class="eyebrow">Worked example</h2>
+          <strong>0.57°</strong>
+          <h3>Illustrative joint deflection</h3>
+          <p>A linear spring with stiffness 200 N·m/rad twists 0.01 rad, about 0.57°, at 2 N·m. If the joint allows only 0.3° of added twist, this example exceeds the compliance budget.</p>
+          <small>All values in this example are illustrative.</small>
+        </aside>
+        <section class="sources">
+          <h2>NASA sources</h2>
+          <ul>
+            <li><a href="https://technology.nasa.gov/patent/MSC-TOPS-101"><span class="ref">MSC-TOPS-101</span>Robonaut 2 arm assembly <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://ntrs.nasa.gov/citations/20120016330"><span class="ref">NTRS 20120016330</span>Series elastic actuator patent <span aria-hidden="true">↗</span></a></li>
+          </ul>
+        </section>
+        <a class="next" href="/field-notes/optical-travel/"><span class="ref">Related note 06</span>Optical torque sensor travel <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </article>
+  <aside class="wrap offer" aria-label="Research preview">
+    <div>
+      <p class="eyebrow">Self-service research</p>
+      <h2>Explore 10 NASA technology listings</h2>
+      <p>Compare five battery and five torque projects with linked sources, evidence gaps, English and Chinese exports, and 90 days of on-site catalog tracking.</p>
+      <p class="terms">Both reports with 90 days of monitoring cost $2,500. A single 30-day report costs $490. Automated delivery without human review.</p>
+      <p><a href="/plans/?lang=en"><u>Compare all plans</u></a> or <a href="/workbook/?lang=en"><u>try the $49 worksheet free</u></a>.</p>
+      <p><a href="/fit/?track=joint"><u>Build a free review checklist</u></a> before you buy.</p>
+    </div>
+    <a class="button" href="/research?lang=en&amp;topic=torque&amp;case=joint-deflection">Preview research <span aria-hidden="true">→</span></a>
+  </aside>
+</main>
+<footer>
+  <div class="wrap">
+    <a href="/field-notes/">All field notes</a>
+    <a href="/guides/">Engineering guides</a>
+    <p>IPAgent is independent of NASA. Verify current licensing terms with NASA.</p>
+  </div>
+</footer>
+</body>
+</html>
