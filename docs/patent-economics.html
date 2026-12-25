@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>IPAgent · 2027 专利业务经营测算</title>
+<style>
+*{box-sizing:border-box}
+:root{color:#172f32;background:#f2f5f3;font:16px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;font-variant-numeric:tabular-nums}
+body{max-width:1130px;margin:auto;padding:30px 4% 60px}
+header,.top,.actions{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+header{border-bottom:1px solid #cad9d3;padding-bottom:16px}
+strong{font-size:1.2rem}i{color:#ed6d32;font-style:normal}
+h1{font-size:clamp(26px,4vw,40px);margin:26px 0 2px;letter-spacing:-.04em}
+p{margin:5px 0 12px} small,.note{color:#536966;font-size:.86rem}
+h2{font-size:1.12rem;margin:0 0 12px}h2 span{font:600 .8rem ui-monospace,monospace;color:#007365;margin-right:10px}
+section{background:white;padding:22px 24px;border:1px solid #dae3df;border-radius:12px;margin-top:16px;min-width:0}
+.hero{background:#113e3c;color:white;border:0}
+.tiles,.fields,.split{display:grid;gap:14px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.split{grid-template-columns:1fr 1fr;gap:16px}
+.hero small{color:#bbd9d2}
+b{font-size:clamp(1.2rem,2.5vw,1.85rem);display:block;line-height:1.25;overflow-wrap:anywhere}
+progress{display:block;margin:17px 0 8px;width:100%;height:10px;accent-color:#80dfb2}
+#distance{font-size:.9rem;margin:0;color:#d9f2e8}
+input,button{font:inherit;color:inherit;border:1px solid #aabbba;background:white;border-radius:6px;padding:7px 10px}
+input{width:100%;min-width:0;text-align:right;font-weight:600;margin-top:4px;appearance:textfield}
+input:invalid{border-color:#be3a16;background:#fff1e9}
+button{cursor:pointer;font-size:.85rem;font-weight:600}
+button:hover{background:#e1efea}button:last-child{background:#006b60;color:white}
+:focus-visible{outline:3px solid #008374;outline-offset:3px}
+label,th{font-size:.85rem;font-weight:500}
+.fields{grid-template-columns:repeat(2,minmax(0,1fr));margin-bottom:14px}
+.row{display:grid;grid-template-columns:1.45fr repeat(3,1fr) 1.25fr;align-items:center;gap:12px;padding:10px 0;border-top:1px solid #dde7e2}
+.row>div:last-child{text-align:right;font-weight:600;overflow-wrap:anywhere}
+.row input{margin:0}
+.colhead{color:#536966;font-size:.85rem;text-align:right;border:0;padding:0 0 6px}
+.colhead div:first-child{text-align:left}
+.row small{display:block}.mobile{display:none}
+dl{margin:0}dt,dd{margin:0;padding:5px 0}dt{float:left}dd{text-align:right;font-weight:650;border-bottom:1px solid #eff2f0;overflow-wrap:anywhere}
+#funnel,#observation{font-weight:600;color:#00695e;margin-top:14px}
+table{width:100%;border-collapse:collapse}th,td{border-bottom:1px solid #e0e7e4;text-align:right;padding:9px 4px;overflow-wrap:anywhere}th:first-child,td:first-child{text-align:left}
+tr:nth-child(2) td{background:#e5f3ee}
+#warning{background:#ffeddc;padding:10px;color:#8c3200}
+footer{margin:18px 2px}
+@media screen and (max-width:735px){
+body{padding:16px 4%}section{padding:16px}.tiles,.split{grid-template-columns:1fr}.split{gap:0}
+.row{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.colhead{display:none}
+.row>div:first-child{grid-column:1/3;grid-row:1}.row>div:last-child{grid-column:3;grid-row:1}
+.mobile{display:block;font-size:.78rem;color:#536966}
+input{padding:7px 5px;font-size:16px}
+th,td{font-size:.75rem}table{table-layout:fixed}.row small{display:inline;margin-left:6px}
+}
+@media print{
+:root{font-size:11px;background:white}body{padding:0;max-width:none}
+section{padding:10px;margin-top:8px;break-inside:avoid}.actions,progress{display:none}
+.hero,.hero small,#distance{color:#172f32;background:white}
+input{padding:2px;border:none}h1{margin-top:8px;font-size:22px}.row{padding:3px 0}
+.tiles{grid-template-columns:repeat(3,1fr)}.split{grid-template-columns:1fr 1fr}
+}
+</style>
+</head>
+<body>
+<header><strong>IPAgent<i>.</i> <small>专利业务 / 2027</small></strong><div class="actions"><button id="reset">恢复示例</button><button id="print">打印或存为 PDF</button></div></header>
+<main>
+<h1>怎样达到 100 万美元销售额<i>？</i></h1>
+<p>调整四条业务线的价格、销量和获客条件，同时看销售额和经营利润。金额均为美元。</p>
+<p class="note">内部假设，尚未验证。此处为新专利服务的试算，与在售 NASA 目录产品分开。离线计算，刷新后恢复示例。</p>
+<p id="warning" role="alert" hidden></p>
+<section class="hero" aria-label="年度情景" aria-live="polite">
+<div class="tiles"><div><small>年度销售额 · 退款前</small><b id="gross"></b></div><div><small>扣除退款后</small><b id="net"></b></div><div><small>税前经营利润估算</small><b id="profit"></b></div></div>
+<progress id="bar" max="1000000" value="0" aria-label="销售目标进度"></progress>
+<p id="distance"></p>
+</section>
+<section><h2><span>01</span>哪些交付产生销售额</h2>
+<div class="row colhead" aria-hidden="true"><div>产品与计量口径</div><div>单价</div><div>全年数量</div><div>单位交付成本</div><div>销售额</div></div>
+<div id="products"></div>
+<p id="equiv"></p>
+<p class="note">订阅按 2027 年实际提供服务的付费月数测算。一个客户付费 3 个月记 3 个客户月。年价只作参照，不重复相加。已抵扣到其他产品的试点不计独立销售，相关成本仍计入全年费用。</p>
+</section>
+<div class="split">
+<section><h2><span>02</span>预留哪些成本</h2>
+<div class="fields" id="costs"></div>
+<dl><dt>退款及拒付本金</dt><dd id="lost"></dd><dt>支付相关费用</dt><dd id="fees"></dd><dt>交付开支</dt><dd id="delivery"></dd><dt>获客开支</dt><dd id="acquire"></dd><dt>扣除变动开支后的贡献</dt><dd id="margin"></dd></dl>
+<p id="breakpoint"></p>
+<small>两项比率均按销售额计算。单位成本应计入数据、计算及交付工时。固定开支包括其余人员、系统和管理成本。未计算所得税或融资费用。</small></section>
+<section><h2><span>03</span>需要多少合格商机</h2>
+<div class="fields" id="factors"></div>
+<dl><dt>团队购买主体</dt><dd id="teams"></dd><dt>机构购买主体</dt><dd id="orgs"></dd><dt>需获取的付费主体</dt><dd id="buyers"></dd><dt>需接触的合格商机</dt><dd id="leads"></dd></dl>
+<p id="funnel"></p>
+<small>单次订单默认各为一位新买家。订阅主体数按客户月除以平均付费月数向上取整。重购、跨档重叠和已有客户通过扣减项排除。合格商机需明确问题、决策人和时间节点。</small>
+</section>
+</div>
+<section><h2><span>04</span>如果销量发生变化</h2>
+<table><thead><tr><th scope="col">销量</th><th scope="col">销售额</th><th scope="col">合格商机</th><th scope="col">经营利润</th></tr></thead><tbody id="scenarios"></tbody></table>
+<p id="observation"></p>
+<small>各档数量分别按比例取整，重叠扣减同比调整，固定费用不变。盈亏平衡点以相同销售组合和单位贡献率近似估算。销售额按服务量估计，实际会计收入、现金回款及签约额须分别核对。</small>
+</section>
+</main>
+<footer class="note">决策顺序 · 先验证客户是否付费和复购，再核对交付成本、成交率及增量获客成本。示例不代表预算批准或业绩承诺。</footer>
+<script id="model">
+const SKUS=[
+ ['pack','单项目材料','份',199,1500,35],
+ ['team','团队订阅','客户月',399,1200,95],
+ ['pilot','独立部门试点','未抵扣的单数',2500,18,650],
+ ['org','机构订阅','客户月',1500,120,390]
+];
+const costs=[
+ ['refund','退款损失率 %',4,0,100],['fee','支付成本率 %',3.2,0,100],
+ ['fixed','全年固定开支',240000,0,10000000],['leadCost','每条合格商机成本',0,0,100000]
+];
+const funnel=[
+ ['teamLife','团队平均付费月数',6,1,12],['orgLife','机构平均付费月数',10,1,12],
+ ['repeat','重购、重叠与存量扣减数',0,0,1000000,1],['rate','商机成交率 %',5,0.01,100]
+];
+const fields=[
+ ...SKUS.flatMap(([id,label,unit,p,q,c])=>[[id+'P',label+'单价',p,0,100000],[id+'Q',label+'数量',q,0,100000,1],[id+'C',label+'单位成本',c,0,100000]]),
+ ...costs,...funnel
+];
+const initial=Object.fromEntries(fields.map(([id,,v])=>[id,v]));
+function calculate(v,factor=1){
+  for(const [key,,,min,max,increment=.01] of fields){
+    const x=v[key];
+    if(!Number.isFinite(x)||x<min||x>max||Math.abs(x/increment-Math.round(x/increment))>1e-6)throw Error('请检查数值范围。数量须为整数，金额和比例最多两位小数。');
+  }
+  const amounts={},qty={};
+  let gross=0,delivery=0;
+  for(const [key] of SKUS){
+    const q=qty[key]=Math.round(v[key+'Q']*factor);
+    amounts[key]=q*Math.round(v[key+'P']*100);
+    gross+=amounts[key];
+    delivery+=q*Math.round(v[key+'C']*100);
+  }
+  const accounts=(q,life)=>Math.ceil(q*100/Math.round(life*100));
+  const teams=accounts(qty.team,v.teamLife),orgs=accounts(qty.org,v.orgLife);
+  const total=qty.pack+qty.pilot+teams+orgs;
+  if(factor===1&&v.repeat>total)throw Error('扣减数超过购买主体总数，请检查重复购买与已有客户。');
+  const buyers=Math.max(0,total-Math.round(v.repeat*factor));
+  const leads=Math.ceil(buyers*10000/Math.round(v.rate*100));
+  const acquire=leads*Math.round(v.leadCost*100);
+  if(!Number.isSafeInteger(acquire)||acquire>8e15)throw Error('成本过大，请调整商机成本或成交率。');
+  const reserve=rate=>{
+    const basis=Math.round(rate*100);
+    return Math.floor(gross/10000)*basis+Math.round((gross%10000)*basis/10000);
+  };
+  const fees=reserve(v.fee),lost=reserve(v.refund);
+  const net=gross-lost,margin=net-fees-delivery-acquire,profit=margin-Math.round(v.fixed*100);
+  const breakEven=v.fixed===0?0:margin>0?Math.ceil(Math.round(v.fixed*100)*gross/margin):null;
+  return {amounts,qty,gross,lost,fees,delivery,acquire,net,profit,margin,teams,orgs,buyers,leads,breakEven};
+}
+</script>
+<script>
+const id=key=>document.getElementById(key);
+const show=(k,x)=>id(k).textContent=x;
+const format=new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',minimumFractionDigits:0,maximumFractionDigits:2});
+const money=cents=>format.format(cents/100);
+const amount=n=>n.toLocaleString('en-US',{maximumFractionDigits:2});
+function input([k,label,v,min,max,step=.01]){
+  const field=document.createElement('input');
+  Object.assign(field,{id:k,type:'number',step,min,max,value:v,required:true});
+  field.setAttribute('aria-label',label);
+  return field;
+}
+for(const [key,name,unit] of SKUS){
+  const row=document.createElement('div');
+  row.className='row';
+  const title=document.createElement('div');
+  title.textContent=name;
+  const detail=document.createElement('small');
+  detail.textContent=unit;
+  title.append(detail);
+  row.append(title);
+  for(const [i,suffix] of ['P','Q','C'].entries()){
+    const label=document.createElement('label'),caption=document.createElement('span');
+    caption.className='mobile';
+    caption.textContent=['单价','全年数量','单位成本'][i];
+    label.append(caption,input(fields.find(x=>x[0]===key+suffix)));
+    row.append(label);
+  }
+  const sum=document.createElement('div');
+  sum.id=key+'Sum';
+  row.append(sum);
+  id('products').append(row);
+}
+for(const [where,settings] of [['costs',costs],['factors',funnel]]){
+  for(const field of settings){
+    const label=document.createElement('label');
+    label.append(field[1],input(field));
+    id(where).append(label);
+  }
+}
+const metrics=['gross','net','profit','lost','fees','delivery','acquire','margin'];
+const counts=['teams','orgs','buyers','leads'];
+const target=100000000;
+function update(){
+  try{
+    const v=Object.fromEntries(fields.map(([k])=>[k,id(k).valueAsNumber]));
+    const variations=[.8,1,1.2].map(multiplier=>calculate(v,multiplier));
+    const base=variations[1];
+    id('warning').hidden=true;
+    for(const k of metrics)show(k,money(base[k]));
+    for(const k of counts)show(k,amount(base[k]));
+    for(const [k] of SKUS)show(k+'Sum',money(base.amounts[k]));
+    id('bar').value=base.gross/100;
+    show('distance','年度目标完成 '+amount(base.gross*100/target)+'% · '+(base.gross>=target?'超过或达到目标，余量 ':'距离目标还差 ')+money(Math.abs(target-base.gross)));
+    show('equiv','年内月均付费团队 '+amount(v.teamQ/12)+' 家，月均付费机构 '+amount(v.orgQ/12)+' 家。机构按整年折算每家 '+money(Math.round(v.orgP*100)*12)+'。');
+    const be=base.breakEven;
+    show('breakpoint',base.margin<0?'变动开支已超过销售额，扩大同一组合将增加亏损。':be===null?'当前贡献无法覆盖固定开支。':'保本销售额约 '+money(be)+'，'+(base.gross>=be?'已覆盖固定开支。':'尚差 '+money(be-base.gross)+'。'));
+    show('funnel','月均需 '+amount(base.leads/12)+' 条合格商机。'+(base.leads>0?'若要保本，每条商机'+(base.profit+base.acquire>=0?'最多可投入 '+money(Math.floor((base.profit+base.acquire)/base.leads))+'。':'即使免费取得也无法覆盖全部开支。'):'无需额外获客。'));
+    id('scenarios').replaceChildren(...variations.map((s,i)=>{
+      const row=document.createElement('tr');
+      for(const value of [['减少 20%','当前情景','增加 20%'][i],money(s.gross),amount(s.leads),money(s.profit)]){
+        const td=document.createElement('td');td.textContent=value;row.append(td);
+      }
+      return row;
+    }));
+    show('observation',base.profit>=target?'按当前假设，经营利润也达到 100 万美元。':'若以经营利润 100 万美元为目标，当前仍差 '+money(target-base.profit)+'。');
+  }catch(error){
+    show('warning',error.message);
+    id('warning').hidden=false;
+    id('scenarios').replaceChildren();
+    id('bar').value=0;
+    for(const key of [...metrics,...counts,...SKUS.map(([k])=>k+'Sum'),'distance','equiv','breakpoint','funnel','observation'])show(key,'—');
+  }
+}
+document.addEventListener('input',update);
+id('reset').onclick=()=>{
+  for(const [key,value] of Object.entries(initial))id(key).value=value;
+  update();
+};
+id('print').onclick=()=>window.print();
+update();
+</script>
+</body>
+</html>

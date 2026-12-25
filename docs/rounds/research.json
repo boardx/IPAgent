@@ -1,0 +1,86 @@
+[
+  {
+    "problem": "旧样例、采购摘要与公开链接都指向原研究包。",
+    "change": "未指定方案的访客仍能直接查看双课题及九十天监测。",
+    "check": "01 在旧版商品响应下从关节样例进入，核对价格、条款与采购摘要。",
+    "evidence": "test/research-tiers.test.mjs"
+  },
+  {
+    "problem": "单一结账入口无法展示适合不同预算的购买范围。",
+    "change": "中英文页面可直接切换工作表、单课题与双课题，另可比较免费方案。",
+    "check": "02 两种语言下检查三个价格与方案对比链接。",
+    "evidence": "test/research-tiers.test.mjs"
+  },
+  {
+    "problem": "自选工作表与研究报告的交付物容易混淆。",
+    "change": "工作表展示光纤传感示例、三项锁定规则、本地评分与七天期限。",
+    "check": "03 打开工作表方案并切换中文，确认免费示例和范围且无双课题采购链接。",
+    "evidence": "test/research-tiers.test.mjs"
+  },
+  {
+    "problem": "课题参数与所购商品可能互相冲突。",
+    "change": "单课题入口以商品课题选择样例、订单和对应期限。",
+    "check": "04 用关节报告链接附带电芯参数，确认页面只展示关节方案。",
+    "evidence": "test/research-tiers.test.mjs"
+  },
+  {
+    "problem": "同价的两份单课题报告可能发生误选。",
+    "change": "切换课题时同步更新地址、样例、订单和购买条款。",
+    "check": "05 从关节切到电芯，检查页面内容与模拟结账请求。",
+    "evidence": "test/research-tiers.test.mjs"
+  },
+  {
+    "problem": "用户切换价格后可能沿用旧的条款同意状态。",
+    "change": "变更购买范围后重建确认表单，保留已选择的预览课题。",
+    "check": "06 切换到工作表后验证未确认时不会请求结账，再返回原课题。",
+    "evidence": "test/research-tiers.test.mjs"
+  },
+  {
+    "problem": "失效推广链接可能把访客误导到最高价商品。",
+    "change": "无法识别方案时显示重新选购入口，禁止直接结账。",
+    "check": "07 输入空值、未知代码和对象原型属性名，验证请求被阻止。",
+    "evidence": "test/research-tiers.test.mjs"
+  },
+  {
+    "problem": "前端展示与实际商品价格、天数可能暂时不同步。",
+    "change": "逐项核对商品配置，不一致时只关闭对应结账入口。",
+    "check": "08 模拟支付停用、金额错误、期限错误及旧版响应。",
+    "evidence": "test/research-tiers.test.mjs"
+  },
+  {
+    "problem": "更换价位后仍需防止错误跳转、重复提交和超范围归因。",
+    "change": "仅提交所选方案，拦截重复提交和站外伪装跳转，保留隐私开关。",
+    "check": "09 模拟四个商品分别连续点击两次，检查隐私模式和仿冒收银台地址。",
+    "evidence": "test/research-tiers.test.mjs"
+  },
+  {
+    "problem": "已购买用户再次查看其他价位时可能被旧订单遮挡。",
+    "change": "显式方案链接独立打开选购页，并提醒先保存原订单私密链接。",
+    "check": "10 用本地凭证打开工作表选购页，核对原凭证保留且没有写入页面。",
+    "evidence": "test/research-tiers.test.mjs"
+  },
+  {
+    "problem": "访问私密链接时，公开参数或上次课题可能与购买权益不一致。",
+    "change": "先向服务端核对订单，再打开唯一可用的单课题报告。",
+    "check": "11 模拟电芯订单携带双课题公开参数，确认无法切换到未购买的关节课题。",
+    "evidence": "test/research-tiers.test.mjs"
+  },
+  {
+    "problem": "工作表购买后需要独立的交付入口和恢复方式。",
+    "change": "付款确认后打开工作表编辑器，提供到期时间、私密链接、语言切换与本机凭证清除。",
+    "check": "12 用本地模拟结账返回值检查工作表加载、链接复制、切换中文和清除凭证。",
+    "evidence": "test/research-tiers.test.mjs"
+  },
+  {
+    "problem": "无效链接与临时网络错误可能让买家误以为需要重购。",
+    "change": "失效链接与编辑器加载失败分别处理，保留可恢复的访问路径。",
+    "check": "13 模拟失效凭证与编辑器不可用，检查旧凭证、复制和重试入口。",
+    "evidence": "test/research-tiers.test.mjs"
+  },
+  {
+    "problem": "单课题报告若沿用原标题会错误承诺九十天监测。",
+    "change": "按订单更新双语报告及离线 HTML 共用的监测标题，保留双课题切换。",
+    "check": "14 模拟原订单切换课题，运行实际报告渲染函数核对三十天和九十天标题。",
+    "evidence": "test/research-tiers.test.mjs"
+  }
+]

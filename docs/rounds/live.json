@@ -1,0 +1,62 @@
+[
+  {
+    "problem": "旧页面只接收一种付款",
+    "change": "四条收款路径分开配置，防止同价不同课题串单",
+    "check": "将四个支付链接与三档价格逐项比对",
+    "evidence": "test/iteration.test.mjs"
+  },
+  {
+    "problem": "低价成交可能提前结束原首单目标",
+    "change": "金额按美分汇总，双课题付款单独触发目标",
+    "check": "模拟 49、490、490 三单，再加入双课题订单",
+    "evidence": "test/iteration.test.mjs"
+  },
+  {
+    "problem": "只检查高价套餐可能漏报低价套餐不可用",
+    "change": "完整核验四个商品的金额与期限",
+    "check": "把模拟工作表期限从 7 改为 90 天，核验告警",
+    "evidence": "test/iteration.test.mjs"
+  },
+  {
+    "problem": "已收藏的技术不能直接开始对比",
+    "change": "三项收藏可带入免费试用，不转发搜索词",
+    "check": "检查双语入口和三项目录编号限制",
+    "evidence": "test/iteration.test.mjs"
+  },
+  {
+    "problem": "新内容没有统一的搜索入口",
+    "change": "整合静态页面、双语指南与每日练习的站点地图",
+    "check": "检查 60 个规范地址及生成文件的唯一性",
+    "evidence": "test/iteration.test.mjs"
+  },
+  {
+    "problem": "定时触发重叠可能重复发布",
+    "change": "按 UTC 日原子发布，漏跑不伪造历史",
+    "check": "并发同日请求，迟到重试和隔日恢复",
+    "evidence": "test/iteration.test.mjs"
+  },
+  {
+    "problem": "单一算例无法覆盖不同决策人",
+    "change": "20 项案例轮换 5 类任务，满 100 期即止",
+    "check": "模拟 102 个日期，逐条校验 200 份双语输出",
+    "evidence": "test/iteration.test.mjs"
+  },
+  {
+    "problem": "低样本容易让偶然点击主导推荐",
+    "change": "数据不足时按顺序轮换，达到门槛后参考前一期点击调整入口",
+    "check": "测试同票、稀疏、异常、领先和固定探索日",
+    "evidence": "test/iteration.test.mjs"
+  },
+  {
+    "problem": "历史分享可能干扰新一期观察",
+    "change": "归档使用固定地址，关闭归档计数，拒绝未来期号",
+    "check": "测试未发布地址、读写方法和响应内容",
+    "evidence": "test/iteration.test.mjs"
+  },
+  {
+    "problem": "合作方无法订阅连续更新",
+    "change": "提供中英文 RSS 与固定练习链接",
+    "check": "核验双语订阅条数、唯一地址和无私有指标",
+    "evidence": "test/iteration.test.mjs"
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "problem": "RFID 扫描后还要花多少时间人工盘点？",
+    "change": "仓库主管可计算人工查找。按已知清单逐件核对，正确编号去重，串读另计。记录每件漏读工具的查找用时，优先复核最拥挤的货架再决定是否增设读写器。",
+    "check": "已交叉核对目录条目 MSC-TOPS-124、MSC-TOPS-36、MSC-TOPS-111。假设输入 200、184、3，算得 48 分钟。",
+    "evidence": "public/guides/zh/rfid-audit/index.html"
+  },
+  {
+    "problem": "打印缺陷能提前多久发现？",
+    "change": "打印服务商可计算最多可节省机时。根据终检结果回放失败工单，每次只计首次足以行动的告警。用算出的工时上限减去误停损失后再给试点估价。",
+    "check": "已交叉核对目录条目 MFS-TOPS-70、LAR-TOPS-406、LAR-TOPS-265。假设输入 12、7.5、4，算得 18 小时。",
+    "evidence": "public/guides/zh/print-intervention/index.html"
+  },
+  {
+    "problem": "固化监测会错过短暂变化吗？",
+    "change": "复合材料工艺工程师可计算等间距采样间隔。等间距取样并计入起止两点。比较实际最大采样间隔与最短关注事件的时长，用同块层板的独立检测结果复核波形。",
+    "check": "已交叉核对目录条目 LAR-TOPS-327、LAR-TOPS-271、LAR-TOPS-357。假设输入 10、31，算得 20 s。",
+    "evidence": "public/guides/zh/cure-window/index.html"
+  },
+  {
+    "problem": "紧凑阻尼器能覆盖漂移的峰值吗？",
+    "change": "机械设计师可计算频率偏移幅度。在同一安装点记录空载与有载频谱，将两处峰值与实测衰减频带比较。相对频移本身无法说明振幅高低。",
+    "check": "已交叉核对目录条目 LAR-TOPS-290、LAR-TOPS-189、MFS-TOPS-135。假设输入 50、54，算得 8 %。",
+    "evidence": "public/guides/zh/vibration-drift/index.html"
+  },
+  {
+    "problem": "一个收纳模块能容纳多长的伸展臂？",
+    "change": "便携设备创业者可计算展开与收纳长度比。取收纳后的最大外形尺寸并计入外壳。用相同试验载荷测量展开挠度，排除仅靠牺牲刚度达到收纳目标的方案。",
+    "check": "已交叉核对目录条目 LAR-TOPS-341、LAR-TOPS-328、LAR-TOPS-372。假设输入 1800、120、30，算得 12 ×。",
+    "evidence": "public/guides/zh/folded-boom/index.html"
+  },
+  {
+    "problem": "电路板的热阻预算是多少？",
+    "change": "电子产品设计师可计算稳态总热阻预算。选取稳定热负荷和相对指定散热端的温升。实测整条路径并计入接触界面。该比值未包含瞬态，启动阶段需另行评估。",
+    "check": "已交叉核对目录条目 MFS-TOPS-134、GSC-TOPS-40、LAR-TOPS-175。假设输入 24、8，算得 3 K/W。",
+    "evidence": "public/guides/zh/board-cooling/index.html"
+  },
+  {
+    "problem": "眩光下图像能分辨划痕吗？",
+    "change": "机器视觉集成商可计算划痕名义像素宽度。将带已知划痕的试片分别置于中央和边缘，在不同照明角度统计漏检。眩光冲淡对比度时，跨越多个像素的划痕也可能消失。",
+    "check": "已交叉核对目录条目 LAR-TOPS-347、LAR-TOPS-398、MFS-TOPS-133。假设输入 2400、120、0.15，算得 3 像素。",
+    "evidence": "public/guides/zh/glare-detail/index.html"
+  },
+  {
+    "problem": "包覆隔热层实际有多重？",
+    "change": "工业采购员可计算包覆层安装质量。称量含覆面的成品平方米质量，按净面积比例增加搭接。按相同压缩量和隔热目标比较包覆样件，再询问批量报价。",
+    "check": "已交叉核对目录条目 LEW-TOPS-133、LEW-TOPS-20、LEW-TOPS-141。假设输入 12、300、10，算得 3.96 kg。",
+    "evidence": "public/guides/zh/aerogel-wrap/index.html"
+  },
+  {
+    "problem": "一件合格光伏组件的成本是多少？",
+    "change": "光伏中试经理可计算每件合格品直接支出。统一检测门槛和生产计量单位，将不合格件计入支出。比较批次前单列废料回收和返工成本。",
+    "check": "已交叉核对目录条目 LEW-TOPS-143、LEW-TOPS-50、MFS-TOPS-105。假设输入 100、80、12，算得 15 美元。",
+    "evidence": "public/guides/zh/solar-yield/index.html"
+  },
+  {
+    "problem": "光纤传感试验会装满记录仪吗？",
+    "change": "试验室负责人可计算单通道原始数据。假定每个数值占四字节，GB 采用十进制。采集一分钟完整文件核对估算，采购存储前另计时间戳、附加通道与备份。",
+    "check": "已交叉核对目录条目 DRC-TOPS-26、DRC-TOPS-37、LAR-TOPS-79。假设输入 1000、50、2，算得 1.44 GB。",
+    "evidence": "public/guides/zh/fiber-storage/index.html"
+  },
+  {
+    "problem": "清洁后光学信号能恢复多少？",
+    "change": "光学仪器制造商可计算损失信号恢复比例。固定光照和曝光，洁净读数须高于积尘读数。若恢复超过 100% 或低于零，先排查仪器漂移或基线变化。",
+    "check": "已交叉核对目录条目 MSC-TOPS-143、KSC-TOPS-99、GSC-TOPS-262。假设输入 100、60、90，算得 75 %。",
+    "evidence": "public/guides/zh/dust-recovery/index.html"
+  },
+  {
+    "problem": "印刷湿度传感器有多大回滞？",
+    "change": "可穿戴原型团队可计算单点回滞占量程。保持温度一致，从升湿和降湿两个方向到达同一参考湿度。用输出满量程跨度归一化差值，弯折后再测同一试样。",
+    "check": "已交叉核对目录条目 MFS-TOPS-117、MFS-TOPS-132、MSC-TOPS-92。假设输入 610、590、800，算得 2.5 %。",
+    "evidence": "public/guides/zh/printed-humidity/index.html"
+  },
+  {
+    "problem": "野外观测课需要几套传感器？",
+    "change": "科学课程教师可计算需预留套数。一轮必须包含设备复位时间。假设每组需独占一套设备使用一轮。如需所有小组同步测量，将轮数设为一。",
+    "check": "已交叉核对目录条目 GSC-TOPS-394、LEW-TOPS-19、GSC-TOPS-386。假设输入 17、4、1，算得 6 套。",
+    "evidence": "public/guides/zh/field-kits/index.html"
+  },
+  {
+    "problem": "涂层减少的是哪一类污染？",
+    "change": "材料许可分析师可计算单位面积沉积减少量。相同暴露条件下，比较等面积裸片和涂层试片的净增重。负值说明处理后的试片积聚了更多物质。",
+    "check": "已交叉核对目录条目 GSC-TOPS-19、GSC-TOPS-28、KSC-TOPS-105。假设输入 8、3、25，算得 0.2 mg/cm²。",
+    "evidence": "public/guides/zh/coating-control/index.html"
+  },
+  {
+    "problem": "试验场地需要几条扫描带？",
+    "change": "测绘产品经理可计算所需平行扫描带数。首条按全宽计，之后每条平行扫描带仅增加未重叠部分。降低重叠率前先检查接缝是否缺失回波。",
+    "check": "已交叉核对目录条目 GSC-TOPS-352、GSC-TOPS-382、LAR-TOPS-168。假设输入 10、3、25，算得 5 条。",
+    "evidence": "public/guides/zh/lidar-overlap/index.html"
+  },
+  {
+    "problem": "增加一台机器人能缩短装配时间吗？",
+    "change": "自动化顾问可计算理想用时。先假设任务等长且互相独立。比较一台和两台的用时，再加上实测交接和等待时间。若协调成本超过理论节省时间，优先调整工序。",
+    "check": "已交叉核对目录条目 LAR-TOPS-345、TOP2-321、LAR-TOPS-359。假设输入 21、2、4，算得 44 分钟。",
+    "evidence": "public/guides/zh/assembly-time/index.html"
+  },
+  {
+    "problem": "加装衬层后机箱声压降低多少？",
+    "change": "声学原型实验室可计算测点声压级降幅。采用同一频带的线性均方根声压，单位为帕。固定传声器位置和声源强度。负值说明实测频带的声压升高。",
+    "check": "已交叉核对目录条目 LEW-TOPS-194、LEW-TOPS-109、LAR-TOPS-314。假设输入 0.2、0.1，算得 6.0206 dB。",
+    "evidence": "public/guides/zh/sound-pressure/index.html"
+  },
+  {
+    "problem": "夹具还剩多少对准余量？",
+    "change": "工装工程师可计算最不利对准余量。取同一轴向最大绝对误差，假设两项同向叠加。余量为负时应重新评估夹具。角度误差另行检查。",
+    "check": "已交叉核对目录条目 MSC-TOPS-152、LAR-TOPS-401、TOP2-310。假设输入 1.2、0.5、0.4，算得 0.3 mm。",
+    "evidence": "public/guides/zh/joint-clearance/index.html"
+  },
+  {
+    "problem": "再做一批还需多少新原料？",
+    "change": "循环制造投资人可计算所需新料。假定两批规模相等且无其他库存。先看上批投入量中回收的比例，再看回收物中的回用合格率。另查再生料掺量限制。",
+    "check": "已交叉核对目录条目 LAR-TOPS-337、MFS-TOPS-41、LAR-TOPS-368。假设输入 80、75、80，算得 32 kg。",
+    "evidence": "public/guides/zh/feedstock-return/index.html"
+  },
+  {
+    "problem": "小团队能处理完传感器告警吗？",
+    "change": "运维软件创业者可计算每班审核工时。仅将确认来自同一事件的告警算作重复项。比较剩余审核工时与排班工时，抽查合并工单中是否混入无关故障。",
+    "check": "已交叉核对目录条目 SSC-TOPS-1、TOP2-175、TOP2-306。假设输入 96、36、4，算得 4 小时。",
+    "evidence": "public/guides/zh/alert-review/index.html"
+  }
+]

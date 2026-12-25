@@ -1,0 +1,98 @@
+[
+  {
+    "problem": "固定研究包只能演示电芯和关节，难判断其他领域是否适用。",
+    "change": "用三项真实光纤传感技术制作免费可编辑实例，附 NASA 原文入口。",
+    "check": "01 核实三个编号、原文链接和 HTML 实体解码。",
+    "evidence": "test/workbook.test.mjs"
+  },
+  {
+    "problem": "跨领域用户未必知道技术的英文全称。",
+    "change": "按中文词、英文标题或摘要和目录编号检索，兼容 TOP2 和 TOP8 编号。",
+    "check": "02 比对中英文、两类特殊编号、无结果和空查询。",
+    "evidence": "test/workbook.test.mjs"
+  },
+  {
+    "problem": "读完一份行业指南后要重新查找三个条目。",
+    "change": "支持从指南预填一组三项候选，拒绝重复、虚构或多余编号。",
+    "check": "03 用三项电芯案例和边界输入核对预选结果。",
+    "evidence": "test/workbook.test.mjs"
+  },
+  {
+    "problem": "从浏览器跳到购买页面可能丢失候选项。",
+    "change": "在本机保留有序清单，允许替换条目，并可筛选已收藏内容。",
+    "check": "04 核对三项上限、删除、换项和本机存储路径。",
+    "evidence": "test/workbook.test.mjs"
+  },
+  {
+    "problem": "一旦下单，候选不应因预填而直接锁定。",
+    "change": "付款后明确提示确认即不可更换。改动候选后需重新勾选。",
+    "check": "05 检查更换后清空同意状态，锁定前再次核对数量和勾选。",
+    "evidence": "test/workbook.test.mjs"
+  },
+  {
+    "problem": "用户不希望把项目约束、评分和备注上传。",
+    "change": "工作表接口仅读取访问凭证和确认的三个目录编号。",
+    "check": "06 截取模拟请求，核对路径、方法、载荷与重定向策略。",
+    "evidence": "test/workbook.test.mjs"
+  },
+  {
+    "problem": "确认过程中网络中断，浏览器无法得知服务器是否已锁定。",
+    "change": "恢复时先重新读取现有订单，不重放写入操作。",
+    "check": "07 模拟四种非成功响应，检查调用次数与恢复入口。",
+    "evidence": "test/workbook.test.mjs"
+  },
+  {
+    "problem": "评审人员难快速定位摘要中的证据。",
+    "change": "按应用、实测和集成提取英文线索句，缺少线索时提示查原文，评分留空。",
+    "check": "08 逐条验证目录线索均来自原摘要，并检测未命中情形。",
+    "evidence": "test/workbook.test.mjs"
+  },
+  {
+    "problem": "不同项目的评审重点不同。",
+    "change": "为三个维度独立设置一至五倍权重，统一换算为百分制。",
+    "check": "09 用不同权重对照结果，并遍历 125 种权重组合的满分上限。",
+    "evidence": "test/workbook.test.mjs"
+  },
+  {
+    "problem": "未读的证据容易被误当为零分。",
+    "change": "未评项按最低与最高可能值显示区间，完整评估后再给单一分数。",
+    "check": "10 核对全空、部分评分、全零和未评计数。",
+    "evidence": "test/workbook.test.mjs"
+  },
+  {
+    "problem": "得分较低后用户仍不清楚该问什么。",
+    "change": "按加权缺口选出优先追问的维度，结合本地目标生成问题。",
+    "check": "11 核对目标值、缺口排序与无剩余缺口时的复核指引。",
+    "evidence": "test/workbook.test.mjs"
+  },
+  {
+    "problem": "换一组权重可能改变结论。",
+    "change": "综合评分后与等权结果对比，保留并列项并提醒复核敏感结论。",
+    "check": "12 以领先项逆转及并列示例核对两种排序。",
+    "evidence": "test/workbook.test.mjs"
+  },
+  {
+    "problem": "刷新或切换语言可能丢掉评分。",
+    "change": "在当前标签页按订单保留草稿，重载时校验权重、评分及文字长度。",
+    "check": "13 核对有效草稿恢复与越界、损坏数据的回退。",
+    "evidence": "test/workbook.test.mjs"
+  },
+  {
+    "problem": "团队希望在表格软件中继续分析。",
+    "change": "导出九条证据记录和备注，处理单元格公式前缀、引号和中文编码。",
+    "check": "14 核对 CSV 行数、公式前缀防护、来源链接与凭证隔离。",
+    "evidence": "test/workbook.test.mjs"
+  },
+  {
+    "problem": "离线评审需要可打印正文，同时要避免泄露访问链接。",
+    "change": "输出独立静态 HTML，转义备注，打印时把表单值呈现为正文。",
+    "check": "15 检查导出不带订单凭证、脚本或接口地址，保留三项正文和评分。",
+    "evidence": "test/workbook.test.mjs"
+  },
+  {
+    "problem": "公开演示和私人评审容易混淆。",
+    "change": "中英文输出分别标明免费实例，正式工作表使用订单实际选项。",
+    "check": "16 逐语言核对免费标识、未评分文案与分数区间。",
+    "evidence": "test/workbook.test.mjs"
+  }
+]

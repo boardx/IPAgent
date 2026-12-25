@@ -1,0 +1,86 @@
+[
+  {
+    "problem": "不同预算需要明确的购买范围。",
+    "change": "在同一页并列免费目录、工作表、单课题及双课题的费用和期限。",
+    "check": "01 核对每项美元定价、天数和监测权限。",
+    "evidence": "test/chooser.test.mjs"
+  },
+  {
+    "problem": "中英切换时容易错选产品。",
+    "change": "切换语言后保留选择，由固定产品编号生成方案入口。",
+    "check": "02 逐项验证双语描述、语言参数和合法路由。",
+    "evidence": "test/chooser.test.mjs"
+  },
+  {
+    "problem": "仅需发现创意的读者没有购买理由。",
+    "change": "探索与固定报告未覆盖的主题默认引导到免费目录。",
+    "check": "03 即使提供充足预算，两类需求都返回免费路径。",
+    "evidence": "test/chooser.test.mjs"
+  },
+  {
+    "problem": "自选对比可能被误解为无限更换技术。",
+    "change": "在工作表说明及购买建议中明确三项锁定，并提供免费体验。",
+    "check": "04 验证选择锁定和无监测的说明。",
+    "evidence": "test/chooser.test.mjs"
+  },
+  {
+    "problem": "单一工程任务需要区分电芯与关节报告。",
+    "change": "为两种课题设置独立入口和对应的评审问题。",
+    "check": "05 核对两种任务各自唯一的 490 美元产品。",
+    "evidence": "test/chooser.test.mjs"
+  },
+  {
+    "problem": "双课题短期用户可能多付费用。",
+    "change": "展示两笔 30 天订单共 980 美元的可选路径及分开保存链接的提醒。",
+    "check": "06 复算两份报告总价及与 90 天方案的差额。",
+    "evidence": "test/chooser.test.mjs"
+  },
+  {
+    "problem": "预算不足或录入错误可能误导选择。",
+    "change": "加入预算上限，超额时只建议免费资料，保留原任务。",
+    "check": "07 验证零、边界值、留空、小数精度和无效字符。",
+    "evidence": "test/chooser.test.mjs"
+  },
+  {
+    "problem": "实测和许可需求无法用报告解决。",
+    "change": "根据需求列出实验数据索取步骤或权利人沟通方向。",
+    "check": "08 两种语言下均不为实测和许可需求推荐付费项。",
+    "evidence": "test/chooser.test.mjs"
+  },
+  {
+    "problem": "不同购置者需要不同的评审问题。",
+    "change": "提供七个可分享的角色入口，分别呈现教学、创业、转移、尽调、工程、咨询和研发提示。",
+    "check": "09 逐一检查角色片段及双语提示的独立性。",
+    "evidence": "test/chooser.test.mjs"
+  },
+  {
+    "problem": "项目负责人需要了解价格、限制和查看方式。",
+    "change": "按需生成可复制的内部采购说明，含一次性费用和公开预览，排除私密凭证与预算。",
+    "check": "10 验证所有任务的采购说明和公开链接数，超预算时不生成。",
+    "evidence": "test/chooser.test.mjs"
+  },
+  {
+    "problem": "难以判断购买成本相当于多少内部工时。",
+    "change": "提供本地工时测算，注明结果只是回本门槛。",
+    "check": "11 核对向上取整规则、精确小数和零时薪处理。",
+    "evidence": "test/chooser.test.mjs"
+  },
+  {
+    "problem": "需要知道各价位入口使用情况并尊重隐私选择。",
+    "change": "仅汇总页面查看与选项点击，启用 GPC 或 DNT 时跳过。",
+    "check": "12 模拟请求检查五种允许的事件及隐私开关。",
+    "evidence": "test/chooser.test.mjs"
+  },
+  {
+    "problem": "分享方案链接时需避免带出预算及私密信息。",
+    "change": "分享链接仅含语言与可选的公开角色，复制不会自动发送。",
+    "check": "13 检查有效角色、异常片段与私密字段不能拼接到链接。",
+    "evidence": "test/chooser.test.mjs"
+  },
+  {
+    "problem": "不同角色缺少可立即使用的免费下一步。",
+    "change": "为每类角色匹配专属案例或练习，补全表单标签与打印样式。",
+    "check": "14 验证十四条双语练习路径、控件标签、打印隐藏输入及后端计价一致性。",
+    "evidence": "test/chooser.test.mjs"
+  }
+]
