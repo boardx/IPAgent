@@ -1,0 +1,30 @@
+[
+  {
+    "case": "ultrasound-capacity",
+    "topic": "battery"
+  },
+  {
+    "case": "optical-travel",
+    "topic": "torque"
+  },
+  {
+    "case": "ct-alignment",
+    "topic": "battery"
+  },
+  {
+    "case": "paired-imaging",
+    "topic": "battery"
+  },
+  {
+    "case": "cycle-matching",
+    "topic": "battery"
+  },
+  {
+    "case": "heat-release",
+    "topic": "battery"
+  },
+  {
+    "case": "joint-deflection",
+    "topic": "torque"
+  }
+]
