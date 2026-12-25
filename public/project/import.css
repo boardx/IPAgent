@@ -1,0 +1,17 @@
+#importer{padding:14px 18px;border:1px solid var(--line);border-radius:12px;background:#f5f8f3;margin:15px 0;min-width:0}
+#importer[open]>summary{margin-bottom:12px}
+#importer input[type=file]{width:100%;padding:9px;background:white}
+#importer input[type=file]::file-selector-button{font:inherit;color:var(--green);border:0;background:#e4eee8;padding:6px 10px;border-radius:5px;margin-right:10px;cursor:pointer}
+#importer textarea{background:white}
+#importer #importError:empty,#importer #importStatus:empty{margin:0}
+#importRows{max-height:23rem;overflow:auto;overscroll-behavior:contain;border:1px solid var(--line);background:white;border-radius:9px;scrollbar-gutter:stable}
+#importRows article{padding:12px 14px;font-size:15px}
+#importRows article+article{border-top:1px solid var(--line)}
+#importRows article:has(input:checked){background:#f1f7f4}
+#importRows label{display:flex;align-items:flex-start;gap:10px;margin:0;cursor:pointer}
+#importRows b{font-family:ui-monospace,monospace;color:var(--green);display:block}
+#importRows small{display:block;font-size:13px;color:#94401a}
+#importRows details{padding:6px 0 0 28px;font-size:14px}
+#importRows p{margin:6px 0;color:var(--muted)}
+#importCount{font-weight:650;color:var(--green)}
+@media(max-width:520px){#importer{padding:12px}#importRows article{padding:10px}#importer button{width:100%}}

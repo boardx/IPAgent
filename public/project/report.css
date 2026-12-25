@@ -1,0 +1,19 @@
+.project-report{display:block;color:#1b302a;font:16px/1.64 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;overflow-wrap:anywhere;max-width:100%;text-align:left}
+.project-report :is(h2,h3,h4,p){margin:0;letter-spacing:normal;line-height:inherit;max-width:none}
+.project-report .pr-head{padding:24px 0 14px}
+.project-report .pr-mark{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:#0e5d49;font-weight:700}
+.project-report .pr-head h2{font-size:clamp(25px,3vw,38px);line-height:1.21;margin:12px 0;letter-spacing:-.03em;text-wrap:balance}
+.project-report .pr-section{display:block;box-shadow:none;background:transparent;color:inherit;border:0;border-top:1px solid #becfc4;margin:24px 0 0;border-radius:0;padding:21px 0 0}
+.project-report h3{font-size:clamp(20px,2vw,24px);margin-bottom:14px;line-height:1.3}
+.project-report h3 span{font:600 16px ui-monospace,monospace;margin-right:14px;color:#a53e16}
+.project-report h4{font-size:18px;margin-bottom:4px}
+.project-report small{display:inline-block;font-size:13px;font-weight:500;color:#155845;background:#e7f1e6;padding:2px 9px;border-radius:6px}
+.project-report a{color:#10634f;text-decoration:underline;text-underline-offset:3px}
+.project-report .pr-meta{font-size:14px;color:#54665f;margin:8px 0}
+.project-report .pr-note{font-size:15px;background:#edf2e9;color:#25483a;border-left:3px solid #91ac9a;padding:13px 18px;margin-top:12px}
+.project-report .pr-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:12px;margin:14px 0}
+.project-report .pr-field{display:block;margin:14px 0 0}
+.project-report .pr-field b{color:#1c5745;font-size:14px;display:block;margin-bottom:4px}
+.project-report .pr-card,.project-report .pr-grid .pr-field{display:block;background:#fff;border:1px solid #d5dfd6;border-radius:12px;padding:18px;margin:0;box-shadow:none}
+.project-report .pr-card+.pr-card{margin-top:16px}
+@media print{.project-report{font-size:10pt}.project-report :is(h2,h3,h4,b){break-after:avoid}.project-report :is(.pr-card,.pr-field){break-inside:avoid}.project-report .pr-section{break-inside:auto}.project-report .pr-grid{display:block}}

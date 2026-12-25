@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 300" fill="none"
+     stroke="#104b40" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <pattern id="paper" width="15" height="15" patternUnits="userSpaceOnUse">
+      <circle cx="7.5" cy="7.5" r=".75" fill="#cddece" stroke="none"/>
+    </pattern>
+    <pattern id="damping" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(36)">
+      <rect width="7" height="7" fill="#ffe5cb" stroke="none"/>
+      <path d="M0 0V7" stroke="#d65427" stroke-width="3"/>
+    </pattern>
+    <g id="joint">
+      <path d="M0 254l36-18h5L5 254v11H0z" fill="#678f80" stroke-width="1.3"/>
+      <path d="M0 254h5" stroke-width="1.2"/>
+    </g>
+    <g id="caster">
+      <path d="M-12 -21h24v8H-12z" fill="#80b5a5"/>
+      <rect x="-6" y="-13" width="12" height="11" rx="2" fill="#b7dacb"/>
+      <path d="M0 -11l7-3a11 11 0 0 1 0 22L0 11" fill="#709f90"/>
+      <circle r="11" fill="#164f42"/>
+      <circle r="7.5" fill="#b5d9c8"/>
+      <circle r="3" fill="#f6faf3" stroke-width="1.5"/>
+    </g>
+    <g id="tube">
+      <path d="M0 32h7v59H0z" fill="#93bbae"/>
+      <path d="M2 34v53" stroke="#f5f9ef" stroke-width="1.5"/>
+      <path d="M-1 65h9v20h-9z" fill="#c6ddcf"/>
+      <path d="M-1 69h9" stroke-width="1.2"/>
+    </g>
+    <g id="rib">
+      <rect width="8" height="103" rx="4" fill="#c2ded2" stroke="#7caf9e" stroke-width="1"/>
+      <path d="M2 5v93" stroke="#fffefa" stroke-width="1.4"/>
+    </g>
+  </defs>
+
+  <rect width="460" height="300" rx="16" fill="#edf4eb" stroke="none"/>
+  <rect x="12" y="12" width="436" height="276" fill="url(#paper)" stroke="none"/>
+  <path d="M18 37V18h19m386 0h19v19M18 263v19h19m386 0h19v-19"
+        stroke="#8cb19e" stroke-width="1.2"/>
+
+  <path d="M24 254l36-18h377l-36 18z" fill="#fafcf6"/>
+  <path d="M24 254h377v11H24z" fill="#c5d9cb"/>
+  <path d="M401 254l36-18v11l-36 18z" fill="#98bbae"/>
+  <use href="#joint" x="79"/>
+  <use href="#joint" x="150"/>
+  <use href="#joint" x="221"/>
+  <use href="#joint" x="292"/>
+  <use href="#joint" x="363"/>
+  <path d="M53 248l46-9h115l-24 10z" fill="#699b88" opacity=".26" stroke="none"/>
+
+  <use href="#caster" x="111" y="227"/>
+  <use href="#caster" x="182" y="227"/>
+  <use href="#caster" x="98" y="235"/>
+  <use href="#caster" x="169" y="235"/>
+  <use href="#tube" x="120"/>
+  <use href="#tube" x="168"/>
+  <rect x="115" y="24" width="65" height="13" rx="6" fill="#165747"/>
+  <path d="M124 27h47" stroke="#8fbfae" stroke-width="1.5"/>
+  <path d="M201 31h103" stroke-width="2.7"/>
+  <path d="M293 25l13 6-13 6z" fill="#104b40"/>
+  <path d="M211 26h15m-27 10h19" stroke-width="1.3" stroke="#75998e"/>
+
+  <path d="M83 87l20-10q4-2 11-2h79q15 0 15 16v101q0 12-9 17l-19 10H93z" fill="#96c5b4"/>
+  <path d="M83 87l20-10q4-2 11-2h79q7 0 11 5l-22 12z" fill="#f8fbf5"/>
+  <path d="M91 86h84q15 0 15 16v103q0 15-15 15H91q-15 0-15-15V102q0-16 15-16z" fill="#e1eee5"/>
+  <path d="M186 83q13 0 13 15v106q0 6-3 7" stroke-width="1.25"/>
+  <path d="M194 119v27l-4 6" stroke-width="2.8"/>
+  <rect x="85" y="95" width="96" height="116" rx="11" stroke="#84b29f" stroke-width="1.3"/>
+  <use href="#rib" x="96" y="101"/>
+  <use href="#rib" x="118" y="101"/>
+  <use href="#rib" x="140" y="101"/>
+  <use href="#rib" x="162" y="101"/>
+  <rect x="96" y="120" width="74" height="32" rx="5" fill="#f8fbf6"/>
+  <rect x="84" y="162" width="52" height="49" rx="5" fill="#fff9ef" stroke-dasharray="4 4" stroke-width="1.5"/>
+  <rect x="90" y="168" width="40" height="37" rx="3" fill="url(#damping)" stroke="#d65427" stroke-width="2.3"/>
+  <g stroke="#d65427" stroke-width="2.7">
+    <path d="M85 231l-8-5m7 11H70m15 6-9 4"/>
+    <path d="M67 209q-13-22 0-45m-9 49q-17-28 0-53"/>
+  </g>
+  <path d="M223 125q13 12 0 24m9-32q21 20 0 40m10-48q29 28 0 56" stroke="#568f7f" stroke-width="2.2"/>
+
+  <path d="M368 247l29-5 30 2-21 6z" fill="#c7ded0" stroke="none"/>
+  <path d="M393 151h6v77h-6z" fill="#afcfc1"/>
+  <path d="M396 222l-28 25m28-25 27 22m-27-22v28" stroke-width="3.5"/>
+  <path d="M389 218h14v8h-14zM390 158h12v8h-12z" fill="#417a6b"/>
+  <path d="M358 132h19l7-4h29v18h-29l-7-4h-19z" fill="#b9d9cb"/>
+  <rect x="351" y="130" width="10" height="14" rx="2" fill="#165747"/>
+  <path d="M367 135h10m31-3v10" stroke-width="1.2"/>
+  <path d="M413 137q17 0 17 17v49q0 17-13 18" stroke-width="1.5"/>
+  <path d="M387 136v9q0 8 9 8t9-8v-9" stroke-width="3"/>
+  <circle cx="396" cy="149" r="4" fill="#f2faf3"/>
+  <path d="M262 137h80" stroke="#648c7d" stroke-dasharray="5 5" stroke-width="1.3"/>
+
+  <g stroke-width="1.4">
+    <path d="M208 201v16m143-63v63" stroke="#719687"/>
+    <path d="M209 210h141"/>
+    <path d="M210 210l9-4v8zm139 0-9-4v8z" fill="#104b40"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="bold" fill="#104b40" stroke="none">
+    <text x="133" y="143" text-anchor="middle">15 kg</text>
+    <text x="320" y="38">1 m/s</text>
+    <text x="280" y="201" text-anchor="middle">1 m</text>
+  </g>
+</svg>

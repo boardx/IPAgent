@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>专利对比报告样例 · 行李箱滚轮降噪 | IPAgent</title>
+<meta name="description" content="免费读完五篇专利的路线对比，核对原文位置，用十组示例读数判断滚轮降噪方案是否值得继续。附 CSV 工作表。">
+<link rel="canonical" href="https://ipagent.boardx.workers.dev/project/sample/zh/">
+<link rel="alternate" hreflang="en" href="https://ipagent.boardx.workers.dev/project/sample/">
+<link rel="alternate" hreflang="zh-CN" href="https://ipagent.boardx.workers.dev/project/sample/zh/">
+<meta property="og:title" content="专利对比报告样例 · 行李箱滚轮降噪">
+<meta property="og:description" content="免费读完五篇专利的路线对比，核对原文位置，用十组示例读数判断滚轮降噪方案是否值得继续。附 CSV 工作表。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ipagent.boardx.workers.dev/project/sample/zh/">
+<link rel="icon" href="/mark.svg">
+<link rel="stylesheet" href="/project/sample/page.css">
+<link rel="stylesheet" href="/project/report.css">
+<link rel="stylesheet" href="/project/sample/trial.css">
+<script type="module" src="/project/sample/page.js"></script>
+</head>
+<body>
+<header><div class="wrap top">
+ <a class="brand" href="/?lang=zh"><img src="/mark.svg" alt="" width="31" height="31">IPAgent</a>
+ <nav><a href="#projects">定制研究包</a>
+ <a id="language" href="/project/sample/" lang="en">English</a></nav>
+</div></header>
+<main class="wrap" id="top">
+<section class="intro">
+ <div><div class="stamp">专利对比报告样例 · 免费全文</div>
+ <h1>行李箱静音了，拉起来更费力吗？</h1>
+ <p>五篇专利给出了不同的减振思路。先分清声音从哪里传来，再用一组对照试验判断是否值得改轮架。</p>
+ <div class="actions"><a class="primary" href="#full-report">阅读完整报告 ↓</a>
+ <a href="#trial">试算 10 组读数</a></div></div>
+ <figure><img src="/project/sample/rig.svg" width="460" height="300" alt="以每秒一米牵引 15 千克拉杆箱过砖缝，在一米处记录声级。">
+ <figcaption>图 01　试验构想，橙色区域为箱壳内侧贴片。未按比例绘制。</figcaption></figure>
+</section>
+<div class="filebar" aria-label="样例工具">
+ <a id="worksheet" download="ipagent-sample-zh.csv" href="/project/sample/zh/wheel-comparison.csv">下载文献与试验表 · CSV ↓</a>
+ <button type="button" hidden id="print-sample">打印报告</button>
+ <button type="button" hidden id="copy-sample">复制公开样例链接</button>
+ <span role="status" id="copy-result"></span>
+</div>
+<div class="reading">
+ <nav class="contents" aria-label="报告目录">
+ <b>报告目录</b>
+ <a href="#part-01"><span>01</span> 线索对比</a>
+ <a href="#part-02"><span>02</span> 目标对照</a>
+ <a href="#part-03"><span>03</span> 五篇文献</a>
+ <a href="#part-04"><span>04</span> 设计假设</a>
+ <a href="#part-05"><span>05</span> 试验条件</a>
+ <a href="#part-06"><span>06</span> 扩展检索</a>
+ <a href="#part-07"><span>07</span> 咨询清单</a>
+ <a class="lab" href="#trial">用示例数据试算 ↓</a>
+ <a href="#projects">研究包适合我吗？</a>
+ </nav>
+ <article id="full-report"><div class="project-report" lang="zh-CN">
+    <div class="pr-head">
+      <p class="pr-mark">IPAgent / BoardX · 单项目专利研究 · V1</p>
+      <h2>拉杆箱脚轮降噪与拉力</h2><p>怎样让拉杆箱过地砖缝时更安静，又不增加拉力？</p>
+      <p class="pr-meta">原型取舍 · 美国 · 5 篇文献 · 5 个已标记专利族</p>
+    </div>
+    <p class="pr-note">采用固定文献集与预编技术注释。下列选择用于安排核查顺序，不能说明性能或授权概率。 本报告未实时检索全球专利、核验法律状态或开展实测。</p>
+    <section class="pr-section" id="part-01"><h3><span>01</span>先核查哪两条线索</h3><div class="pr-grid"><div class="pr-field"><b>A · 转向轴隔振</b><p><a href="https://patents.google.com/patent/EP2590531A1/de" target="_blank" rel="noopener noreferrer">EP2590531A1 ↗</a> · 改装兼容、性能<br>满载时弹性件会压缩多少？还要测转向间隙和噪声。</p></div><div class="pr-field"><b>B · 轮轴周围的开孔弹性件</b><p><a href="https://patents.google.com/patent/US12263698B2/en" target="_blank" rel="noopener noreferrer">US12263698B2 ↗</a> · 改装兼容、成本<br>现有轮架是否留得下定位结构与轴套？开孔边缘受载后会不会逐渐撕裂？</p></div></div><div class="pr-field"><b>首要目标 · 性能</b><p>先区分冲击源和传声路径。用同一直径与胎面分别改变轮辐、轮架或箱体连接，每轮只改一项。拉力上升时，降噪结果不能单独支持定型。</p></div><div class="pr-field"><b>次要约束 · 改装兼容</b><p>先量现有轴径、安装孔距、轮架剩余空间和满载间隙。优先验证可装入现有轮架的样件，须改箱壳或模具的路线单独报价。</p></div><div class="pr-field"><b>双目标证据</b><p><a href="https://patents.google.com/patent/EP2590531A1/de" target="_blank" rel="noopener noreferrer">EP2590531A1 ↗</a><br>两项目标在这些文献中都有线索。逐一检查这些特征是否出现在同一实施方式中。若只是不同实施方式各支持一项，先分开验证。</p></div><div class="pr-field"><b>敏感性</b><p>交换两项优先级后，首篇仍为 <a href="https://patents.google.com/patent/EP2590531A1/de" target="_blank" rel="noopener noreferrer">EP2590531A1 ↗</a>。按预先标注的技术问题分组。 优先阅读同时匹配两项的文献，再看只匹配首要目标、只匹配次要约束和未匹配的文献。同档按原顺序。B 从交换优先级后的列表中选另一篇，尽量选不同的已知同族。</p></div></section>
+    <section class="pr-section" id="part-02"><h3><span>02</span>目标与文献对照</h3><div class="pr-grid"><div class="pr-field"><b>性能</b><p><a href="https://patents.google.com/patent/EP2590531A1/de" target="_blank" rel="noopener noreferrer">EP2590531A1 ↗</a> · <a href="https://patents.google.com/patent/US7195322B2/en" target="_blank" rel="noopener noreferrer">US7195322B2 ↗</a> · <a href="https://patents.google.com/patent/US20250346067A1/en" target="_blank" rel="noopener noreferrer">US20250346067A1 ↗</a></p></div><div class="pr-field"><b>改装兼容</b><p><a href="https://patents.google.com/patent/EP2590531A1/de" target="_blank" rel="noopener noreferrer">EP2590531A1 ↗</a> · <a href="https://patents.google.com/patent/US12263698B2/en" target="_blank" rel="noopener noreferrer">US12263698B2 ↗</a></p></div><div class="pr-field"><b>可靠性</b><p><a href="https://patents.google.com/patent/US7195322B2/en" target="_blank" rel="noopener noreferrer">US7195322B2 ↗</a> · <a href="https://patents.google.com/patent/US20250346067A1/en" target="_blank" rel="noopener noreferrer">US20250346067A1 ↗</a> · <a href="https://patents.google.com/patent/US4707881A/en" target="_blank" rel="noopener noreferrer">US4707881A ↗</a></p></div><div class="pr-field"><b>成本</b><p><a href="https://patents.google.com/patent/US12263698B2/en" target="_blank" rel="noopener noreferrer">US12263698B2 ↗</a> · <a href="https://patents.google.com/patent/US4707881A/en" target="_blank" rel="noopener noreferrer">US4707881A ↗</a></p></div></div></section>
+    <section class="pr-section" id="part-03"><h3><span>03</span>逐篇核对特征与验证方法</h3><article class="pr-card">
+      <h4>1 · 转向轴隔振 <small>改装兼容、性能</small></h4>
+      <p><a href="https://patents.google.com/patent/EP2590531A1/de" target="_blank" rel="noopener noreferrer">EP2590531A1 ↗</a> · Lenkrolle für Koffer, Gepäckstücke, Transportbehälter od.dgl.</p>
+      <p class="pr-meta">公开日 2013-05-15 · 优先权日期 2010-07-09 · 专利族 44486908</p>
+      <div class="pr-field"><b>原文定位</b><p><a href="https://patents.google.com/patent/EP2590531A1/de" target="_blank" rel="noopener noreferrer">权利要求 1、4，部件 3、6、7 ↗</a></p></div>
+
+      <div class="pr-field"><b>技术特征与原理解读</b><p>在脚轮转向轴靠近箱体的一端与安装座之间放置弹性件，隔开振动传到箱体的路径。</p></div>
+      <div class="pr-field"><b>证据缺口</b><p>满载时弹性件会压缩多少？还要测转向间隙和噪声。</p></div>
+      <div class="pr-field"><b>建议的单因素验证</b><p>沿用轮子和箱壳，各装刚性座和带弹性件的座。总重 15 kg，各过同一砖缝 10 次。若峰值声级均值未降低 3 dB(A)，或满载转向扭矩升高，暂停改座。</p></div>
+    </article><article class="pr-card">
+      <h4>2 · 斜槽引导弹簧 <small>可靠性、性能</small></h4>
+      <p><a href="https://patents.google.com/patent/US7195322B2/en" target="_blank" rel="noopener noreferrer">US7195322B2 ↗</a> · Vibration-proof wheels for wheeled luggage</p>
+      <p class="pr-meta">公开日 2007-03-27 · 优先权日期 2003-08-04 · 专利族 34324491</p>
+      <div class="pr-field"><b>原文定位</b><p><a href="https://patents.google.com/patent/US7195322B2/en" target="_blank" rel="noopener noreferrer">权利要求 1–2，上下两组斜槽 ↗</a></p></div>
+
+      <div class="pr-field"><b>技术特征与原理解读</b><p>轮轴与销钉分别沿两组斜槽移动，轮座内的弹簧吸收越过障碍时的冲击。</p></div>
+      <div class="pr-field"><b>证据缺口</b><p>细砂进入斜槽后会不会卡滞或产生新的撞击声？</p></div>
+      <div class="pr-field"><b>建议的单因素验证</b><p>在同一轮座上先测干净斜槽，再加入定量细砂。各做 100 次等行程压缩。若有一次无法自由回位，或回位时间中位数增幅超过 20%，先验证防尘方案。</p></div>
+    </article><article class="pr-card">
+      <h4>3 · 轮辐自身弹性变形 <small>性能、可靠性</small></h4>
+      <p><a href="https://patents.google.com/patent/US20250346067A1/en" target="_blank" rel="noopener noreferrer">US20250346067A1 ↗</a> · Suspension wheel for luggage cases</p>
+      <p class="pr-meta">公开日 2025-11-13 · 优先权日期 2024-05-13 · 专利族 91076737</p>
+      <div class="pr-field"><b>原文定位</b><p><a href="https://patents.google.com/patent/US20250346067A1/en" target="_blank" rel="noopener noreferrer">权利要求 1、4，C 形轮辐段与两个变形方向 ↗</a></p></div>
+
+      <div class="pr-field"><b>技术特征与原理解读</b><p>在轮毂与外圈之间，至少一根轮辐带有朝转轴内凹的 C 形段，冲击时可弹性挠曲。权利要求 4 还描述径向与轴向变形。</p></div>
+      <div class="pr-field"><b>证据缺口</b><p>轮辐变软后，斜向撞击是否造成侧摆或轮缘擦碰，抵消减振效果？</p></div>
+      <div class="pr-field"><b>建议的单因素验证</b><p>固定轮径、胎面和轮架，对照两种轮辐，各做直行与斜向过缝 10 次。若平均峰值声级未降低 3 dB(A)、平均拉力上升或出现擦碰，不进入耐久样机阶段。</p></div>
+    </article><article class="pr-card">
+      <h4>4 · 轮轴周围的开孔弹性件 <small>改装兼容、成本</small></h4>
+      <p><a href="https://patents.google.com/patent/US12263698B2/en" target="_blank" rel="noopener noreferrer">US12263698B2 ↗</a> · Shock absorbing luggage wheel</p>
+      <p class="pr-meta">公开日 2025-04-01 · 优先权日期 2021-08-17 · 专利族 85228112</p>
+      <div class="pr-field"><b>原文定位</b><p><a href="https://patents.google.com/patent/US12263698B2/en" target="_blank" rel="noopener noreferrer">权利要求 1、3，中心轴孔、周围开孔和轴套 ↗</a></p></div>
+
+      <div class="pr-field"><b>技术特征与原理解读</b><p>弹性圆件在轴孔周围布置可变形的开孔，外缘与轮架的互补凹凸结构配合定位。另一项权利要求加入不可压缩的轴套。</p></div>
+      <div class="pr-field"><b>证据缺口</b><p>现有轮架是否留得下定位结构与轴套？开孔边缘受载后会不会逐渐撕裂？</p></div>
+      <div class="pr-field"><b>建议的单因素验证</b><p>以相同材料、外径和轴套对照实心与开孔圆件。加载相同行程 1,000 次，测峰值传递力与装配时间。若开孔件开裂、峰值力未下降或须改轮架，重新核算改造收益。</p></div>
+    </article><article class="pr-card">
+      <h4>5 · 法兰隔振与行程限制 <small>成本、可靠性</small></h4>
+      <p><a href="https://patents.google.com/patent/US4707881A/en" target="_blank" rel="noopener noreferrer">US4707881A ↗</a> · Luggage case and wheel roller or caster assembly therefor</p>
+      <p class="pr-meta">公开日 1987-11-24 · 优先权日期 1984-09-06 · 专利族 8192748</p>
+      <div class="pr-field"><b>原文定位</b><p><a href="https://patents.google.com/patent/US4707881A/en" target="_blank" rel="noopener noreferrer">权利要求 1–2，短轴法兰和箱壳凹槽 ↗</a></p></div>
+
+      <div class="pr-field"><b>技术特征与原理解读</b><p>短轴法兰通过弹性材料连接安装板。大冲击下，轮子会碰到凹槽上方的箱壳，限制行程。</p></div>
+      <div class="pr-field"><b>证据缺口</b><p>要确认常见砖缝是否也会触发碰壳，并测量接触瞬间的噪声。</p></div>
+      <div class="pr-field"><b>建议的单因素验证</b><p>用现有壳体制作间隙样件，在轮子上方贴接触指示膜。15 kg 总重过普通砖缝 20 次。出现碰壳印迹即复核间隙和改模费用，再比较独立限位件的单件成本。</p></div>
+    </article></section>
+    <section class="pr-section" id="part-04"><h3><span>04</span>可单独验证的设计变化</h3><div class="pr-grid"><div class="pr-field"><b>假设 1</b><p>把振动分为轮缘输入和箱壳放大。保留原轮组，在箱内加等重、不同阻尼的可拆材料，检查箱壳加速度是否随噪声同步变化。</p></div><div class="pr-field"><b>假设 2</b><p>把直行和斜向过缝分开。若只在斜向出现噪声峰，先查横向间隙和接触痕迹，再改变竖向刚度。</p></div></div><p>先用已有数据或模型比较现状、单改 A、单改 B。只有两项可独立控制时，才加入 A 与 B 组合。组合效应减去两项单独效应即为交互项。偏差大于基线波动时，先解释冲突或协同再考虑组合。</p></section>
+    <section class="pr-section" id="part-05"><h3><span>05</span>试验与停止条件</h3><div class="pr-field"><b>准备</b><p>先用基线模型复现问题。分别只改变 A 或 B 的一个作用因素，记录其余接口不变的证据。若基线问题不能重现，暂停制作新样件。</p></div><div class="pr-field"><b>建议对照 · 目标值待确认</b><p>试验设想：保留原轮和轮架，仅在箱壳内侧贴局部阻尼片。与等重对照箱各以 15 kg 总重、1 m/s 过同一段砖缝 10 次。目标为 1 m 处平均峰值声级下降至少 3 dB(A)，平均拉力不增加。再核验贴片老化后的效果。</p></div><div class="pr-field"><b>记录</b><p>每次保留版本、固定条件、唯一变化、单位、主指标、次要指标和异常。按同一量纲比较最差值和中位数。先锁定改善门槛与可接受的副作用。两组工况不一致或差异小于测量波动时重测。</p></div><div class="pr-field"><b>取舍规则</b><p>保留同时满足首要目标和次要约束的方案。若两者都通过，再按改动的接口数选择下一版原型。记录一个足以推翻选择的结果。</p></div><p class="pr-meta">记录模板 · 日期 / 样件 / 对照 / 变量 / 主指标 / 次指标 / 偏差 / 继续或暂停 / 负责人</p></section>
+    <section class="pr-section" id="part-06"><h3><span>06</span>下一轮检索</h3><div class="pr-field"><b>检索词起点</b><p>行李箱 脚轮 减振</p></div><div class="pr-field"><b>建议试查式 · 尚未执行</b><p><code>(caster OR castor OR wheel) AND (elastomer OR damping) AND (swivel OR axle)</code><br><code>(trolley OR cart OR suitcase) AND (vibration OR noise) AND (mount OR spoke)</code><br>按所用数据库的布尔查询语法调整。</p></div><div class="pr-field"><b>先扩大，再收窄</b><p>先逐个检索功能词与近义词，再去掉产品名称，用 A 和 B 对应部件名称分别交叉检索。沿两篇的分类号、引证与被引文献扩展到相邻行业。记录数据库、检索式、日期和排除原因。另查非专利资料。</p></div><div class="pr-field"><b>同族与版本</b><p>分别以 A 和 B 的公开号为起点，核对优先权及其同族成员。记录拟进入市场的申请号、文献种类、最新文本、登记簿状态与查询日。缺失的信息写待核。</p></div></section>
+    <section class="pr-section" id="part-07"><h3><span>07</span>交给专业人士核实 · 美国</h3><div class="pr-field"><b>同前缀文献</b><p><a href="https://patents.google.com/patent/US7195322B2/en" target="_blank" rel="noopener noreferrer">US7195322B2 ↗</a> · <a href="https://patents.google.com/patent/US20250346067A1/en" target="_blank" rel="noopener noreferrer">US20250346067A1 ↗</a> · <a href="https://patents.google.com/patent/US12263698B2/en" target="_blank" rel="noopener noreferrer">US12263698B2 ↗</a> · <a href="https://patents.google.com/patent/US4707881A/en" target="_blank" rel="noopener noreferrer">US4707881A ↗</a><br>仅按公开号前缀分组。不能由此判断同族覆盖、权利状态或实施风险。</p></div><div class="pr-field"><b>地区范围</b><p>请核对美国同族中的申请、授权文本和相关继续申请。拟在美国发生的制造、进口和销售行为分别需要复核哪些权利要求？</p></div><div class="pr-field"><b>自由实施分析</b><p>请按实际产品版本、行为、地区和日期，将每个必要特征对应到当地有效权利要求，另列在审申请、未知项和需要补查的同族。哪些结论需要书面意见？</p></div><div class="pr-field"><b>许可与申请</b><p>若需要许可，谁能证明授权资格？地域、用途、改进归属和费用如何界定？若另有自己的改进，请在披露前核实贡献、归属、首次申请安排与期限。</p></div><p class="pr-note">本报告仅作研发初筛，不提供法律意见、权利要求解释、可专利性或自由实施结论。公开不代表获得许可。</p></section>
+  </div></article>
+</div>
+<p class="try-lead">以下是针对第 05 节的免费练习。保留原轮组，只在箱壳贴片，测试箱壳振动是否值得继续研究。这项试验不比较两项专利的实测表现。</p>
+<section id="trial" data-lang="zh" aria-labelledby="trial-title">
+  <h2 id="trial-title">降噪达标，贴片就值得保留吗？</h2>
+  <p>原轮和轮架不变，仅在箱壳内侧加阻尼片。对照箱和贴片箱各重 15 kg，以 1 m/s 通过同一段砖缝，各测 10 次。在 1 m 处记录峰值声级，同时记录拉力。</p>
+  <div class="trial-controls" hidden>
+    <button type="button" id="trial-hold">例一 · 拉力上升</button>
+    <button type="button" id="trial-pass">例二 · 拉力下降</button>
+    <button type="button" id="trial-clear">清空数据</button>
+  </div>
+  <div class="trial-grid"><div>
+    <table aria-label="十组配对数据">
+      <thead><tr><th rowspan="2" scope="col">#</th><th colspan="2" scope="colgroup">峰值 · dB(A)</th><th colspan="2" scope="colgroup">拉力 · N</th></tr>
+      <tr><th scope="col">对照</th><th scope="col">贴片</th><th scope="col">对照</th><th scope="col">贴片</th></tr></thead>
+      <tbody><tr><th scope="row">1</th><td>68.8</td><td>65.5</td><td>7.9</td><td>8.0</td></tr><tr><th scope="row">2</th><td>68.1</td><td>65.1</td><td>7.6</td><td>7.9</td></tr><tr><th scope="row">3</th><td>68.6</td><td>65.2</td><td>7.8</td><td>8.1</td></tr><tr><th scope="row">4</th><td>68.3</td><td>65.0</td><td>7.7</td><td>7.9</td></tr><tr><th scope="row">5</th><td>68.4</td><td>65.3</td><td>8.0</td><td>8.2</td></tr><tr><th scope="row">6</th><td>68.7</td><td>65.6</td><td>7.9</td><td>8.1</td></tr><tr><th scope="row">7</th><td>68.2</td><td>64.9</td><td>7.8</td><td>7.9</td></tr><tr><th scope="row">8</th><td>68.5</td><td>65.4</td><td>7.6</td><td>7.8</td></tr><tr><th scope="row">9</th><td>68.0</td><td>64.8</td><td>7.8</td><td>8.0</td></tr><tr><th scope="row">10</th><td>68.4</td><td>65.2</td><td>7.9</td><td>8.1</td></tr></tbody>
+    </table>
+    <p class="trial-edit" hidden>点击表格修改，或粘贴无表头的 10 行 4 列制表符数据。限 0–200，最多两位小数。切换示例会替换表内数据。仅本页计算。</p>
+  </div><div>
+    <div id="trial-result" data-state="hold" role="status" aria-atomic="true"><div class="trial-metrics">
+    <div class="trial-metric">
+    <span>平均峰值下降量</span><strong>3.2 dB(A)</strong>
+    <small>68.4 → 65.2 dB(A) · 达到目标</small></div>
+    <div class="trial-metric">
+    <span>平均拉力变化量</span><strong>+0.2 N</strong>
+    <small>7.8 → 8.0 N · 未达到目标</small></div>
+  </div><b>暂停，复核方案</b><p>平均拉力增加。核对载荷、速度和轮组后复测。</p></div>
+    <p><b>取舍规则</b> · 对照减贴片，平均峰值至少下降 3 dB(A)。贴片减对照，平均拉力变化不大于 0 N。</p>
+    <p class="trial-note">示例数据为教学假设，未使用实测值或专利测量值。各列取算术平均，声级不作声能平均。结果仅供初筛。若差值在测量波动内，或条件不一致，请重测。</p>
+  </div></div>
+</section>
+<section id="projects">
+ <div class="stamp">下一个项目 · BoardX</div>
+ <h2>决定下一笔打样费花在哪里</h2>
+ <p>如果本页能回答你的问题，直接使用免费报告和表格即可。换一个工程问题时，可以选用下列固定文献集，或自带 3–8 篇可分享的公开文献摘录。</p>
+ <div class="options"><a id="cup-project" href="/project/?lang=zh&amp;src=sample&amp;topic=cup"><span>随行杯侧漏与饮用流量</span><small>5 篇预选文献 →</small></a>
+ <a id="solar-project" href="/project/?lang=zh&amp;src=sample&amp;topic=solar"><span>缺水地区的光伏板除尘</span><small>5 篇预选文献 →</small></a>
+ <a id="battery-project" href="/project/?lang=zh&amp;src=sample&amp;topic=battery"><span>电芯超声检测</span><small>5 篇预选文献 →</small></a>
+ <a id="torque-project" href="/project/?lang=zh&amp;src=sample&amp;topic=torque"><span>机器人关节扭矩传感</span><small>5 篇预选文献 →</small></a></div>
+ <div class="buy"><div>
+ <h3>单项目研究包 · US$199 一次性</h3>
+ <p>双语报告含路线对照、试验方案和咨询清单。先免费报价，经 Stripe 确认付款后交付，可在 30 天内下载 HTML 和 CSV。</p>
+ </div><a id="own-project" class="primary" href="/project/?lang=zh&amp;src=sample&amp;topic=custom">自带文献，准备报价 →</a></div>
+ <p class="scope">固定课题按选项调整核查顺序和咨询问题，文献集不变。自带摘录按用词归类，原文须自行核对。无实时全球检索、专利申请、法律意见或实测。</p>
+</section>
+</main>
+<footer><div class="wrap"><b>BoardX · IPAgent</b>
+ <a href="/evidence/?lang=zh">免费文献工作台</a>
+ <a href="/project/help/#zh">交付与售后</a>
+ <a href="#top">回到顶部 ↑</a>
+</div></footer>
+</body></html>
